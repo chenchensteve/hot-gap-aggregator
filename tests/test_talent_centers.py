@@ -151,6 +151,15 @@ def test_chengdu_official_sichuan_exam_link_is_not_dropped_as_unverified():
     assert item is not None and assess_gongkao(item, profile="feishu").action == "keep"
 
 
+def test_publisher_location_is_not_a_workplace_and_only_explicit_cohort_is_used():
+    row = {"title": "四川某科技有限公司2027届校园招聘公告", "url": "https://rc114.com/html/a.htm", "published_at": "2026-11-20"}
+    item = route(row, source("chengdu"), TODAY, 30)
+    assert item["location"] == "" and item["extra"]["city"] == ""
+    assert item["extra"]["source_city"] == "成都" and item["cohort"] == "2027届"
+    item = route({**row, "title": row["title"].replace("2027届", "2027年度"), "location": "苏州"}, source("chengdu"), TODAY, 30)
+    assert item["location"] == "苏州" and item["cohort"] == ""
+
+
 @pytest.mark.parametrize("title", ["2027年度内蒙古自治区机关考试录用公务员公告", "内蒙古自治区人民政府办公厅所属事业单位竞争性比选工作人员的公告"])
 def test_non_recruit_wording_is_still_an_open_recruitment(title):
     row = route({"title": title, "url": "https://www.nmrc.com.cn/Home/News?articleId=test", "published_at": "2026-11-30"}, source("neimenggu"), TODAY, 30)

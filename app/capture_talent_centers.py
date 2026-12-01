@@ -168,7 +168,8 @@ def route(row: dict[str, str], source: dict[str, Any], today: date, days: int) -
         "talent_source_name": source["name"], "subsource": "talent_centers",
         "upstream_source": "talent_centers", "source_label": label,
         "province": explicit_province or source["province"], "source_province": source["province"],
-        "city": source.get("city", ""),
+        "source_city": source.get("city", ""),
+        "city": str(row.get("location") or "") if kind == "秋招" else source.get("city", ""),
         "announcement_url": url, "issueTime": published.isoformat(),
         "record_kind": kind, "company": company, "unit": company,
         "has_announcement_structure": True, "source_site": "gov",
@@ -177,7 +178,10 @@ def route(row: dict[str, str], source: dict[str, Any], today: date, days: int) -
     return {"source": "gongkao" if kind == "公考" else "jobs", "title": title,
             "title_zh": title, "position": title, "company_name": company,
             "company_type": company_type, "url": url, "apply_url": url,
-            "location": explicit_province or source.get("city", ""),
+            # A publisher's province/city is provenance, not proof of a job's
+            # workplace. Never turn a provincial company name into a city tag.
+            "location": str(row.get("location") or ""),
+            "cohort": (match.group(0) if (match := re.search(r"20\d{2}届", title)) else ""),
             "published_at": published.isoformat(), "source_label": label, "extra": extra}
 
 
