@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+cd /opt/hot-gap-aggregator
+exec .venv/bin/python -m app.resource_guard "$@"

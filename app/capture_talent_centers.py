@@ -343,6 +343,10 @@ def atomic_json(path: Path, value: Any) -> None:
 
 
 def main() -> int:
+    from app.resource_guard import production_cli_guard
+    guarded = production_cli_guard('talent')
+    if guarded is not None:
+        return guarded
     load_dotenv(Path(__file__).resolve().parents[1] / ".env")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=Path(os.getenv("SITE_DATA_DIR", "/var/www/hot-gap/data")))

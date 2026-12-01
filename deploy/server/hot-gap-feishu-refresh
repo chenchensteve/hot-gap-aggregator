@@ -2,6 +2,10 @@
 set -Eeuo pipefail
 
 project=/opt/hot-gap-aggregator
+if [[ "${HOT_GAP_RESOURCE_GUARDED:-}" != "1" ]]; then
+  cd "$project"
+  exec .venv/bin/python -m app.resource_guard refresh
+fi
 persistent_dir=/var/lib/hot-gap
 data_dir=/var/www/hot-gap/data
 refresh_stage=startup
