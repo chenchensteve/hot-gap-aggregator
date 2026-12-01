@@ -1,4 +1,8 @@
 window_days: 30
+expansion_policy:
+  confirmed_at: '2026-12-01'
+  priority: 机关事业单位、国央企和校招公告
+  ordinary_social_recruitment: 暂不扩大收录，不追溯删除已接入来源的数据
 sources:
 - id: beijing
   name: 北京市人才服务中心
@@ -72,10 +76,10 @@ sources:
 - id: liaoning
   name: 辽宁省人力资源市场
   province: 辽宁
-  list_url: http://rlzy.lnrc.com.cn/
+  list_url: https://www.lnrc.com.cn/
   evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
   enabled: false
-  note: HTTP 504
+  note: 旧rlzy入口504；新版官网可访问，通知公告近期非招聘，尚待验证招聘专栏
 - id: jilin
   name: 吉林省人才市场
   province: 吉林
@@ -130,7 +134,7 @@ sources:
   list_url: https://www.jssrcfwypt.org.cn/rcfwypt/?areaCode=320000
   evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
   enabled: false
-  note: 已核验入口；尚无经过日期和链接验证的列表适配器
+  note: 事业单位栏目为SPA，网页声明SM2加密XHR；尚待验证可自动读取的真实日期/原文接口
 - id: zhejiang
   name: 浙江省人才市场
   province: 浙江
@@ -144,7 +148,7 @@ sources:
   list_url: https://www.ahggzp.gov.cn/ww/b/a/wwba_graduates.html
   evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
   enabled: false
-  note: 已核验入口；尚无经过日期和链接验证的列表适配器
+  note: 国企毕业生栏目可访问但实测列表为空；尚待验证有真实日期和招聘记录的栏目
 - id: fujian
   name: 中国海峡人才市场
   province: 福建
@@ -164,7 +168,7 @@ sources:
   list_url: https://www.jxrcfw.com/
   evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
   enabled: false
-  note: 已核验入口；尚无经过日期和链接验证的列表适配器
+  note: 已定位articles/list公开接口但返回编码文本；尚待核验解码、日期和原文结构
 - id: shandong
   name: 山东公共招聘网
   province: 山东
@@ -320,8 +324,18 @@ sources:
   province: 云南
   list_url: https://www.ynhr.com/
   evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
-  enabled: false
-  note: 已核验入口；尚无经过日期和链接验证的列表适配器
+  enabled: true
+  priority_only: true
+  item_selector: .newsLi.more
+  title_selector: .newsTitle
+  title_from_text: true
+  date_selector: .newsTitle
+  date_attribute: title
+  date_prefix: 发布日期：
+  fixture: yunnan.html
+  detail_hosts:
+  - www.ynhr.com
+  scope_note: 主页公开招聘栏目；源站article/id/3.html当前404，未遍历完整历史列表
 - id: xizang
   name: 西藏人力资源市场管理服务中心
   province: 西藏

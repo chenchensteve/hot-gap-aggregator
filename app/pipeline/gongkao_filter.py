@@ -67,6 +67,7 @@ OFFICIAL_HOSTS = {
     "www.nmrc.com.cn",
     "rc114.com", "www.rc114.com", "www.gzrc.com.cn",
     "scpta.com.cn", "www.scpta.com.cn",
+    "www.ynhr.com", "www.yxrc.cn",
 }
 
 

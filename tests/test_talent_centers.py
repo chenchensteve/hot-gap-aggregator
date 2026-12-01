@@ -184,3 +184,43 @@ async def test_neimenggu_month_day_requires_api_detail_full_timestamp():
     assert report["status"] == "ok" and len(items) == 1
     assert items[0]["published_at"] == "2026-12-01"
     assert "消防员岗位" in items[0]["title"]
+
+
+def test_yunnan_real_homepage_has_separate_title_and_attribute_publication_date():
+    config = source("yunnan")
+    rows, count = parse_html((FIXTURES / config["fixture"]).read_text(encoding="utf-8"), config)
+    items = [item for row in rows if (item := route(row, config, TODAY, 30))]
+    assert count == 21 and len(items) == 3
+    assert {item["published_at"] for item in items} == {"2026-11-27", "2026-11-20", "2026-11-19"}
+    assert all("发布日期" not in item["title"] and item["source"] == "gongkao" for item in items)
+    hospital = next(item for item in items if "体育医院" in item["title"])
+    assert assess_gongkao(hospital, profile="feishu").action == "keep"
+    yuxi = next(item for item in items if "玉溪市卫生" in item["title"])
+    assert assess_gongkao(yuxi, profile="feishu").action == "keep"
+    assert next(item for item in items if "消防" in item["title"])["url"].startswith("https://mp.weixin.qq.com/")
+    # A public site's link does not bypass verification of an unknown WeChat account.
+    assert assess_gongkao(items[0], profile="feishu").action == "review"
+
+
+def test_publication_label_does_not_confuse_an_event_date_with_source_date():
+    config = source("yunnan")
+    html = '<div class="newsLi more" onclick="window.open(\'/article/1.html\')"><span class="newsTitle" title="2026-12-25面试安排 发布日期：2026-11-27">某大学公开招聘公告</span></div>'
+    rows, _ = parse_html(html, config)
+    assert rows[0]["published_at"] == "2026-11-27"
+    rows, _ = parse_html(html.replace("发布日期：", "更新时间："), config)
+    assert rows[0]["published_at"] == ""  # Missing evidence does not become an event date.
+
+
+@pytest.mark.parametrize("title,accepted", [
+    ("某大学2026年公开招聘工作人员公告", True),
+    ("某国有企业2026年公开招聘公告", True),
+    ("某科技有限公司2027届校园招聘公告", True),
+    ("某集团公司销售人员招聘公告", False),
+    ("某科技有限公司普工招聘公告", False),
+])
+def test_subsequent_sources_follow_confirmed_priority_without_guessing_ownership(title, accepted):
+    row = {"title": title, "url": "https://www.ynhr.com/article/1.html", "published_at": "2026-11-27"}
+    assert (route(row, source("yunnan"), TODAY, 30) is not None) == accepted
+    if not accepted:
+        # The answer concerned subsequent expansion; do not delete earlier feed data.
+        assert route(row, source("hebei"), TODAY, 30) is not None

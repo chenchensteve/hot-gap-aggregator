@@ -1,0 +1,2892 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="renderer" content="webkit">
+<title>云南人才网-云南人才市场唯一官网(政府机构 专业服务 诚信招聘)</title>
+<meta name="keywords" content="云南人才网,云南人才市场,云南招聘网,云南求职,云南简历网,云南人才服务网,云南现场招聘会,云南人才招聘网,云南省人才市场网,云南人事人才网">
+<meta name="description" content="云南人才网-云南人才市场是云南省人力资源和社会保障厅直属人才服务事业单位,唯一官方域名www.ynhr.com,云南省最大的政府级招聘求职平台;最大规模的现场招聘会;为企事业单位提供人才招聘,人才选拔,人才测评,人才派遣,人事代理,职称报名,考试考务,事业单位招考等服务。(招聘用人,选择云南人才网,选择专业,选择诚信!)">
+<meta property="og:type" content="招聘求职网" />
+<meta property="og:title" content="云南人才网" />
+<meta property="og:url" content="https://www.ynhr.com/" />
+<meta property="og:site_name" content="云南人才网" />
+<meta property="og:description" content="为求职者提供免费注册、求职指导、简历管理等服务，职位真实可靠，上云南人才网，找到满意工作" />
+<meta name="author" content="CMS" />
+<meta name="copyright" content="ynhr.com" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<script type="text/javascript" src="/assets/js/polyfill.7.11.5.min.js"></script>
+<script type="text/javascript" src="/assets/js/vue.js"></script>
+<script type="text/javascript" src="/assets/js/axios.min.js"></script>
+<link rel="stylesheet" type="text/css" href="/assets/css/element-ui.css" />
+<script type="text/javascript" src="/assets/js/element-ui.js"></script>
+<script type="text/javascript" src="/assets/js/jquery.min.js"></script>
+<script type="text/javascript" src="/assets/js/jquery.dropdown.js"></script>
+<script type="text/javascript" src="/assets/js/jquery.listitem.js"></script>
+<script type="text/javascript" src="/assets/js/utils.js"></script>
+<script type="text/javascript" src="/assets/js/js.cookie.min.js"></script>
+
+<script>
+    var qscms = {
+        subsiteid: "",
+        sitedomain: "https://www.ynhr.com",
+        subsite_open: "0",
+        subsite_domain: "",
+        sitedir: "/",
+        mobiledomain: "https://www.ynhr.com/m/",
+        memberDirname: "member",
+        apiUrl: "https://www.ynhr.com/v1_0",
+        captcha_open: "1",
+        captcha_type: "picture",
+        captcha_tencent_appid: "",
+        captcha_vaptcha_vid: "",
+        captcha_qscms_appkey:"",
+        wechat_login_open: "1",
+        wechat_open_appid: "wx55c38123db01e17e",
+        wechat_open: "1",
+        account_qqlogin_open: "0",
+        guide_open: "0",
+        guide_qrcode: "",
+        closereg: "0",
+        wechat_qrcode: "/MMediaFs/files/20230306/8451370100daa8104eec98ec02464a46.jpg",
+        wechat_miniprogram_qrcode: "/MMediaFs/files/20230920/44e8330380fb83b30f7c359688138d12.jpg",
+        douyin_miniprogram_qrcode: "/MMediaFs/files/20231012/d4e73aeb422138f59aed5ebcb829e2bb.jpg",
+        app_android_download_url: "",
+        app_ios_download_url: "",
+        map_type: "1",
+        is_open_map: "0",
+        isLogin: false,
+        loginUtype: 0,
+        userToken: '',
+        platform: "web",
+        imToken:'',
+        reConnectTime:0,
+        websocketOk:false,
+    }
+</script>
+<script type="text/javascript" src="/assets/js/global.js"></script>
+<script type="text/javascript" src="/assets/js/error.js"></script>
+<script type="text/javascript" src="/assets/js/http.js"></script>
+<script type="text/javascript" src="/assets/js/globalMethods.js"></script>
+
+	<link rel="stylesheet" type="text/css" href="/assets/css/base.css" />
+	<link rel="stylesheet" type="text/css" href="/assets/css/layout.css" />
+	<link rel="stylesheet" type="text/css" href="/assets/css/public.css" />
+</head>
+
+<body>
+	<div>
+		<!-- header -->
+		<div class="brw_tip">
+	<div class="t_con">
+		系统检测到您的浏览器版本过低，无法获得最佳的使用体验，建议您更换其他浏览器或 <a href="https://www.google.cn/intl/zh-CN/chrome/"
+			target="_blank">升级您的浏览器</a>。(使用360浏览器访问请选择极速模式)
+		<div class="b_close J_bw_close">关闭</div>
+	</div>
+</div>
+<div id="headerContent">
+	<div class="header_wrapper" v-cloak>
+		<div class="header clearfix">
+			<div class="header_left clearfix">
+				<div class="subsite_btn left" v-if="subsite_open==1&&subsite_list.length<10" @click.stop="subsite_sel = 1">
+					<a class="current_city">总站</a>
+					<span class="switch_city">[切换城市]</span>
+				</div>
+				<a class="subsite_btn left" v-if="subsite_open==1&&subsite_list.length>9" href="https://www.ynhr.com/subsitelist.html">
+					<span class="current_city">总站</span>
+					<span class="switch_city">[切换城市]</span>
+				</a>
+				<a class="left_item homeImg" href="https://www.ynhr.com/" v-if="subsite_open==0">网站首页</a>
+				<a class="left_item" href="javascript:;" @click="AddFavorite" v-if="subsite_open==0">设为收藏</a>
+				<a class="left_item" href="https://www.ynhr.com/index/shortcut/index.html" v-if="subsite_open==0">保存桌面</a>
+				<a href="https://www.ynhr.com/job.html" v-if="subsite_open==0">搜职位</a>
+			</div>
+			<div class="header_right clearfix">
+				<span class="right_item" v-if="isLogin===true">
+					<span>欢迎 <span class="header_color1 member_center"
+							@click="handlerMemberCenter">{{loginUsername}}</span> <span>登录，</span><span
+							class="header_color2" @click="handlerLogout">退出</span></span>
+				</span>
+				<span class="im" :class="imUnreaded?'point':''" @click="locationTo" v-if="isLogin===true">职聊</span>
+				<el-dropdown class="drop" @command="handleManageClick" v-if="isLogin===true">
+					<a class="right_item header_login" href="javascript:;" @click="handlerMemberCenter">管理中心<i
+							class="el-icon-arrow-down el-icon--right"></i></a>
+					<el-dropdown-menu slot="dropdown">
+						<el-dropdown-item v-if="utype==2" command="handlerRefreshResume">刷新简历</el-dropdown-item>
+						<el-dropdown-item v-if="utype==2" command="handlerResumeIndex">我的简历</el-dropdown-item>
+						<el-dropdown-item v-if="utype==2" command="handlerResumePreview">简历预览</el-dropdown-item>
+						<el-dropdown-item v-if="utype==2" command="handlerPersonalRecommend">智能推荐</el-dropdown-item>
+						<el-dropdown-item v-if="utype==2" command="handlerPersonalService">增值服务</el-dropdown-item>
+						<el-dropdown-item v-if="utype==2" command="handlerPersonalPwd">修改密码</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerRefreshJob">刷新职位</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerAddJob">发布职位</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerCompanyPreview">预览主页</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerJobApplyList">收到简历</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerCompanyRecommend">智能推荐</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerCompanyService">会员服务</el-dropdown-item>
+						<el-dropdown-item v-if="utype==1" command="handlerCompanyPwd">修改密码</el-dropdown-item>
+					</el-dropdown-menu>
+				</el-dropdown>
+				<el-dropdown v-if="isLogin===false" @command="handlerLogin">
+					<a class="header_login right_item" href="javascript:;">用户登录<i
+							class="el-icon-arrow-down el-icon--right"></i></a>
+					<el-dropdown-menu slot="dropdown">
+						<el-dropdown-item command="2">求职者登录</el-dropdown-item>
+						<el-dropdown-item command="1">招聘者登录</el-dropdown-item>
+					</el-dropdown-menu>
+				</el-dropdown>
+				<el-dropdown v-if="isLogin===false" @command="handlerReg">
+					<a class="right_item" href="javascript:;">用户注册<i class="el-icon-arrow-down el-icon--right"></i></a>
+					<el-dropdown-menu slot="dropdown">
+						<el-dropdown-item command="2">求职者注册</el-dropdown-item>
+						<el-dropdown-item command="1">招聘者注册</el-dropdown-item>
+					</el-dropdown-menu>
+				</el-dropdown>
+				<span class="im" :class="imUnreaded?'point':''" @click="locationTo" v-if="isLogin===false">职聊</span>
+				<el-popover placement="bottom-end" trigger="hover">
+					<span class="top-qrcode-item">
+						<span class="img"><img :src="mobileQrcode" /></span>
+						<span class="txt">触屏版</span>
+					</span>
+					<span class="top-qrcode-item" v-if="wechatQrcode">
+						<span class="img"><img :src="wechatQrcode" /></span>
+						<span class="txt">微信公众号</span>
+					</span>
+					<span class="top-qrcode-item" v-if="wechatMiniprogramQrcode">
+						<span class="img"><img :src="wechatMiniprogramQrcode" /></span>
+						<span class="txt">微信小程序</span>
+					</span>
+					<span class="top-qrcode-item" v-if="douyin_miniprogram_qrcode">
+						<span class="img"><img :src="douyin_miniprogram_qrcode" /></span>
+						<span class="txt">抖音小程序</span>
+					</span>
+					<span class="top-qrcode-item" v-if="androidQrcode">
+						<span class="img"><img :src="androidQrcode" /></span>
+						<span class="txt">App(安卓)</span>
+					</span>
+					<span class="top-qrcode-item" v-if="iosQrcode">
+						<span class="img"><img :src="iosQrcode" /></span>
+						<span class="txt">App(苹果)</span>
+					</span>
+					<a class="item_phone right_item phon" href="javascript:;" slot="reference">手机端<i
+							class="el-icon-arrow-down el-icon--right"></i></a>
+				</el-popover>
+				<!--
+				<a class="right_item " href="https://www.ynhr.com/help.html">
+					使用帮助
+				</a>
+				-->
+				<el-popover placement="bottom-end" width="1200" trigger="hover">
+					<a class="right_item" href="javascript:;" slot="reference">网站导航<i
+							class="el-icon-arrow-down el-icon--right"></i></a>
+					<div class="nav_drop">
+						<div class="dr_g">
+							<div class="g_t">求职找工作</div>
+							<div class="g_teg">
+								<a href="javascript:;" class="g_it" @click="handlerResumeIndex">登记简历</a>
+								<a href="https://www.ynhr.com/job.html" class="g_it">找工作</a>
+								<a href="https://www.ynhr.com/company.html" class="g_it">搜企业</a>
+								<a href="https://www.ynhr.com/job.html" class="g_it">最新职位</a>
+								<a href="https://www.ynhr.com/job/listtype/emergency.html" class="g_it">紧急招聘</a>
+								<a href="javascript:;" class="g_it" @click="handlerPersonalRecommend">智能匹配</a>
+								<div class="clear"></div>
+							</div>
+						</div>
+						<div class="dr_g">
+							<div class="g_t">企业招人才</div>
+							<div class="g_teg">
+								<a href="javascript:;" class="g_it" @click="handlerCompanyIndex">企业入驻</a>
+								<a href="javascript:;" class="g_it" @click="handlerAddJob">发布职位</a>
+								<a href="https://www.ynhr.com/resume.html" class="g_it">搜索简历</a>
+								<a href="javascript:;" class="g_it" @click="handlerCompanyJoblist">职位管理</a>
+								<a href="javascript:;" class="g_it" @click="handlerCompanyRecommend">人才推荐</a>
+								<a href="javascript:;" class="g_it" @click="handlerCompanyService">会员服务</a>
+								<div class="clear"></div>
+							</div>
+						</div>
+						<div class="dr_g">
+							<div class="g_t">信息专栏</div>
+							<div class="g_teg">
+								<a href="https://www.ynhr.com/jobfair.html" class="g_it">现场招聘会</a>
+								<a href="https://www.ynhr.com/jobfairol.html" class="g_it">网络招聘会</a>
+								<a href="https://www.ynhr.com/campus.html" class="g_it">校园招聘</a>
+								<a href="https://www.ynhr.com/article.html" class="g_it">职场资讯</a>
+								<div class="clear"></div>
+							</div>
+						</div>
+						<div class="dr_g">
+							<div class="g_t">自助工具</div>
+							<div class="g_teg">
+								<a href="javascript:;" class="g_it" @click="handlerPersonalLogin">求职登录</a>
+								<a href="javascript:;" class="g_it" @click="handlerCompanyLogin">招聘登录</a>
+								<a href="javascript:;" class="g_it" @click="handlerForget">忘记密码</a>
+								<a href="javascript:;" class="g_it" @click="handlerAppeal">账号申诉</a>
+								<!--<a href="https://www.ynhr.com/help.html" class="g_it">帮助中心</a>-->
+								<div class="clear"></div>
+							</div>
+						</div>
+					</div>
+				</el-popover>
+			</div>
+		</div>
+	</div>
+
+		<!-- 头部下拉广告位 -->
+		<!-- 弹窗居中广告位 -->
+	
+	<div class="handle_wrapper">
+		<div class="handle clearfix">
+			<div class="logo">
+				<a class="logo_link" href="https://www.ynhr.com/">
+					<img class="handLe_img" src="/MMediaFs/files/20230306/4662244996d16d3c37554691da5fa1d4.png" />
+				</a>
+			</div>
+			<div class="handle_search handle_search_new clearfix">
+				<div class="search_box clearfix">
+
+					<div class="search_select">
+						<div class="select_con" v-cloak>
+							{{searchAliasCn}}
+							<ul class="search_hover">
+								<li @click="changeSearchType('joblist','找工作')">找工作</li>
+								<li @click="changeSearchType('companylist','找企业')">找企业</li>
+								<li @click="changeSearchType('resumelist','找人才')">找人才</li>
+								<li @click="changeSearchType('articlelist','找资讯')">找资讯</li>
+							</ul>
+						</div>
+					</div>
+					<div class="search_input">
+						<input class="inputWidth inputWidth1 inputBorder top_search" v-model="keyword"
+							placeholder="请输入搜索关键字" @keyup.enter="handlerSearch" type="text" />
+					</div>
+					<div class="search_btn1" @click="handlerSearch"></div>
+				</div>
+				<div class="search_right">
+										<span><a href="https://www.ynhr.com/job.html" style="line-height: 44px">高级搜索</a></span>
+									</div>
+			</div>
+			<div class="right_btn">
+				<button class="btn1" @click="handlerCompanyLogin">发布职位</button>
+				<button class="btn2" @click="handlerPersonalLogin">登记简历</button>
+			</div>
+		</div>
+	</div>
+		<div class="nav_wrapper">
+		<ul class="nav clearfix">
+			<li class="nav_item active">
+				<a class="item" href="https://www.ynhr.com/">网站首页</a>
+			</li>
+						<li class="nav_item "><a class="item"
+					href="https://www.ynhr.com/job.html" target="_self">
+					找工作				</a></li>
+						<li class="nav_item "><a class="item"
+					href="https://www.ynhr.com/resume.html" target="_self">
+					简历库				</a></li>
+						<li class="nav_item "><a class="item"
+					href="https://www.ynhr.com/article.html" target="_self">
+					人才资讯				</a></li>
+						<li class="nav_item "><a class="item"
+					href="https://peixun.ynhr.com/" target="_blank">
+					人才培训				</a></li>
+						<li class="nav_item "><a class="item"
+					href="/gxfw" target="_blank">
+					高校毕业生就业服务				</a></li>
+						<li class="nav_item "><a class="item"
+					href="https://www.ynhr.com/dailyList.html" target="_blank">
+					今日招聘				</a></li>
+						<li class="nav_item "><a class="item"
+					href="https://www.ynhr.com/explain/1" target="_self">
+					关于我们				</a></li>
+						<li class="nav_item nav_more">
+				<a class="item" href="javascript:;">更多服务</a>
+				<ul class="nav_hover">
+									</ul>
+			</li>
+						<li class="nav_item nav_right"><a class="item" href="javascript:;" @click="handlerMemberCenter">管理中心</a>
+			</li>
+		</ul>
+	</div>
+	<!-- 分站弹窗 -->
+	<div class="subsite_pupop" v-show="subsite_sel==1" v-cloak>
+		<div class="subsite_box">
+			<span class="close_icon" @click.stop="subsite_sel=0"></span>
+			<div class="subsite_title">
+				<div class="text_1">选择城市</div>
+				<div class="text_2">切换城市分站，让我们为您提供更准确的信息</div>
+			</div>
+			<hr>
+			<div class="subsite_list">
+				<div class="current_site">当前选择城市：<a class="site_link">总站</a></div>
+				<div class="lsit_box clearfix">
+					<span class="item active_item"
+						@click.stop="setSubsite(0,sitedomain)">总站</span>
+					<span class="item" :class="item.id==current_subsiteid?'active_item':''"
+						v-for="(item,index) in subsite_list" :key="index"
+						@click.stop="setSubsite(item.id,item.site_url)">{{item.sitename}}</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	function isJSON(str) {
+		if (typeof str === "string") {
+			try {
+				var obj = JSON.parse(str);
+				if (typeof obj === "object" && obj) {
+					return true;
+				} else {
+					return false;
+				}
+			} catch (e) {
+				return false;
+			}
+		}
+	}
+	$(document).ready(function() {
+		// 判断浏览器是否支持placeholder属性
+		function isSupportPlaceholder() {
+			var input = document.createElement('input');
+			return 'placeholder' in input;
+		}
+		(function() {
+			//判断是否是IE浏览器，包括Edge浏览器
+			function IEVersion() {
+				//取得浏览器的userAgent字符串
+				var userAgent = navigator.userAgent;
+				//判断是否IE浏览器
+				var isIE = userAgent.indexOf("compatible") > -1 && userAgent.indexOf("MSIE") > -1;
+				if (isIE) {
+					var reIE = new RegExp("MSIE (\\d+\\.\\d+);");
+					reIE.test(userAgent);
+					var fIEVersion = parseFloat(RegExp["$1"]);
+					if (fIEVersion <= 10 || !isSupportPlaceholder()) {
+						return true;
+					}
+				} else {
+					return false;
+				}
+			}
+			window.onload = function() {
+				if (IEVersion()) {
+					$('.brw_tip').show();
+				}
+			};
+		})();
+		$('.J_bw_close').click(function() {
+			$(this).closest('.brw_tip').remove();
+		});
+	})
+	var app = new Vue({
+		el: '#headerContent',
+		data: {
+			imUnreaded: false,
+			imToken: '',
+			isLogin: false,
+			utype: 0,
+			memberUrl: '',
+			loginUsername: '',
+			preview_id: 0,
+			keyword: '',
+			searchAlias: 'joblist',
+			searchAliasCn: '找工作',
+			mobileQrcode: '',
+			wechatQrcode: '',
+			wechatMiniprogramQrcode: '',
+			douyin_miniprogram_qrcode: '',
+			androidQrcode: '',
+			iosQrcode: '',
+			current_subsiteid: 0,
+			subsite_open: 0,
+			subsite_sel: 0,
+			subsite_list: [],
+			sitedomain: '',
+			subsite_domain: ''
+		},
+		created: function() {
+			this.keyword = ""
+			this.getUserInfo()
+			// this.mobileQrcode = qscms.apiUrl + qscms.apiList.qrcode +
+			// 	"?type=normal&url=https://www.ynhr.com/m/"
+			this.mobileQrcode = qscms.apiUrl + qscms.apiList.qrcode +
+			 	"?type=normal&url=https://www.ynhr.com/mobile"
+			this.wechatQrcode = "/MMediaFs/files/20230306/8451370100daa8104eec98ec02464a46.jpg"
+			this.wechatMiniprogramQrcode = "/MMediaFs/files/20230920/44e8330380fb83b30f7c359688138d12.jpg"
+			this.douyin_miniprogram_qrcode = "/MMediaFs/files/20231012/d4e73aeb422138f59aed5ebcb829e2bb.jpg"
+			this.androidQrcode = ""
+			if (this.androidQrcode != '') {
+				this.androidQrcode = qscms.apiUrl + qscms.apiList.qrcode + "?type=normal&url=" + this
+					.androidQrcode
+			}
+			this.iosQrcode = ""
+			if (this.iosQrcode != '') {
+				this.iosQrcode = qscms.apiUrl + qscms.apiList.qrcode + "?type=normal&url=" + this.iosQrcode
+			}
+
+			this.cronRun()
+			// 头部搜索默认选中
+			var locationArr = location.pathname.split('/');
+			/**
+			 * 【优化】顶部搜索条件默认搜索项与列表一致
+			 * zch 2022.10.9
+			 * 【新增】
+			 * .html
+			 * */
+			if (locationArr[1] === '' || locationArr[1] === 'job' || locationArr[1] === 'job.html') {
+				this.searchAliasCn = '找工作'
+				this.searchAlias = 'joblist'
+			} else if (locationArr[1] === 'resume' || locationArr[1] === 'resume.html') {
+				this.searchAliasCn = '找人才'
+				this.searchAlias = 'resumelist'
+			} else if (locationArr[1] === 'company' || locationArr[1] === 'company.html') {
+				this.searchAliasCn = '找企业'
+				this.searchAlias = 'companylist'
+			} else if (locationArr[1] === 'article' || locationArr[1] === 'article.html') {
+				this.searchAliasCn = '找资讯'
+				this.searchAlias = 'articlelist'
+			}
+			this.current_subsiteid = parseInt(qscms.subsiteid)
+			this.subsite_open = parseInt("0")
+			this.sitedomain = "https://www.ynhr.com"
+			this.subsite_domain = ""
+			this.getConfig()
+		},
+		methods: {
+			imWindowGlobal: function() {
+				var that = this
+				httpget(qscms.apiList.imGlobal, {})
+					.then(function(res) {
+						if (res.code == 200) {
+							//检测通过
+							if (res.data.next == '') {
+								that.initWebSocket()
+							}
+						} else {
+							console.log(res.message)
+						}
+					})
+					.catch(() => {});
+			},
+			initWebSocket: function() {
+				var that = this
+				httpget(qscms.apiList.imGetToken, {})
+					.then(function(res) {
+						if (res.data != '') {
+							qscms.imToken = res.data
+							window.ws = new WebSocket('wss://imserv.v2.74cms.com');
+							window.ws.onopen = that.websocketonopen;
+							window.ws.onmessage = that.websocketonmessage;
+							window.ws.onerror = that.websocketonerror;
+							window.ws.onclose = that.websocketclose;
+						}
+
+					}).catch(() => {})
+			},
+			websocketonopen: function() {
+				var that = this
+				var msgObj = {
+					controller: "Connect",
+					action: "index",
+					args: {
+						token: qscms.imToken
+					}
+				};
+				var msgStr = JSON.stringify(msgObj);
+				window.ws.send(msgStr);
+				that.getImUnreaded()
+			},
+			websocketonerror: function() {
+				console.log('client：连接websocket失败，请刷新页面重试')
+			},
+			websocketonmessage: function(e) {
+				var that = this
+				if (isJSON(e.data)) {
+					var data = JSON.parse(e.data);
+					if (data.error === undefined) {
+						that.imUnreaded = true
+					}
+				} else {
+					console.log('client：' + e.data);
+				}
+			},
+			websocketclose: function() {
+				console.log("client：关闭连接");
+			},
+			getImUnreaded: function() {
+				var that = this
+				httppost(qscms.apiList.imChatlist, {
+						token: qscms.imToken
+					})
+					.then(function(res) {
+						for (var i = 0; i < res.data.items.length; i++) {
+							if (res.data.items[i].new > 0) {
+								that.imUnreaded = true
+							}
+						}
+
+					})
+					.catch(function() {})
+			},
+			setSubsite: function(subsiteid, url = '') {
+				if (this.subsite_open === 1 && this.subsite_domain != '') {
+					Cookies.set('qscms_subsiteid', subsiteid, {
+						domain: '.' + this.subsite_domain
+					})
+				} else {
+					Cookies.set('qscms_subsiteid', subsiteid, )
+				}
+				location.replace(url);
+			},
+			getConfig: function() {
+				var that = this
+				httpget(qscms.apiList.config)
+					.then(function(res) {
+						that.subsite_list = res.data.subsite_list
+					})
+					.catch(function() {})
+			},
+			cronRun: function() {
+				httpget(qscms.apiList.cronRun)
+					.then(function() {})
+					.catch(function() {})
+			},
+			AddFavorite: function() {
+				var sURL = window.location
+				var sTitle = document.title
+				try {
+					window.external.addFavorite(sURL, sTitle);
+				} catch (e) {
+					try {
+						window.sidebar.addPanel(sTitle, sURL, "");
+					} catch (e) {
+						this.$confirm('加入收藏失败，请使用Ctrl+D进行添加', '提示', {
+							type: 'warning',
+							showCancelButton: false
+						}).then(function() {}).catch(function() {});
+					}
+				}
+			},
+			getUserInfo: function() {
+				var that = this
+				httpget(qscms.apiList.userinfo).then(function(res) {
+					if (res.data.login === true) {
+						that.isLogin = res.data.login
+						that.utype = res.data.userinfo.utype
+						if (that.utype == 1) {
+							that.memberUrl = qscms.locationList.indexCompany
+						} else {
+							that.memberUrl = qscms.locationList.indexPersonal
+						}
+						that.loginUsername = res.data.show_username
+						that.preview_id = res.data.preview_id
+						that.imWindowGlobal()
+					}
+				}).catch(function() {})
+			},
+			handlerSearch: function() {
+				var that = this
+				httpget(qscms.apiList.searchLocation, {
+					alias: that.searchAlias,
+					keyword: that.keyword
+				}).then(function(res) {
+					location.href = res.data
+				}).catch(function() {})
+			},
+			changeSearchType: function(alias, aliasCn) {
+				this.searchAlias = alias
+				this.searchAliasCn = aliasCn
+			},
+			handlerLogout: function() {
+				var that = this
+				this.$confirm('确定退出当前账号吗?', '提示', {
+					type: 'warning'
+				}).then(function() {
+					if (that.subsite_open === 1 && that.subsite_domain != '') {
+						Cookies.remove('qscms_visitor', {
+							domain: '.' + that.subsite_domain
+						})
+					}
+					Cookies.remove('qscms_visitor')
+					window.location.reload()
+				}).catch(function() {});
+			},
+			handlerLogin: function(utype) {
+				if (utype == 1) {
+					location.href = qscms.locationList.loginCompany
+				} else {
+					location.href = qscms.locationList.loginPersonal
+				}
+			},
+			handlerReg: function(utype) {
+				if (parseInt("0") === 1) {
+					this.$message.error('网站已关闭会员注册')
+					return false
+				}
+				if (utype == 1) {
+					location.href = qscms.locationList.regCompany
+				} else {
+					location.href = qscms.locationList.regPersonal
+				}
+			},
+			handleManageClick: function(func) {
+				this[func]()
+			},
+			handlerRefreshResume: function() {
+				httppost(qscms.apiList.resumeRefresh).then(function(res) {
+					if (parseInt(res.code) === 200) {
+						this.$message({
+							type: 'success',
+							message: res.message
+						})
+					} else {
+						this.$message.error(res.message)
+					}
+				}).catch(function() {})
+			},
+			handlerResumeIndex: function() {
+				location.href = qscms.locationList.personalResume
+			},
+			handlerResumePreview: function() {
+				var url = "https://www.ynhr.com/index/resume/show/id/_id_.html"
+				url = url.replace('_id_', this.preview_id)
+				window.open(url)
+			},
+			handlerPersonalRecommend: function() {
+				location.href = qscms.locationList.recommendJob
+			},
+			handlerPersonalService: function() {
+				location.href = qscms.locationList.personalService
+			},
+			handlerPersonalPwd: function() {
+				location.href = qscms.locationList.personalPassword
+			},
+			handlerRefreshJob: function() {
+				this.$confirm('确定刷新所有发布中的职位吗？', '系统提示', {
+						type: 'warning'
+					})
+					.then(function() {
+						httppost(qscms.apiList.companyJobRefreshBatch, {}).then(function(res) {
+							if (res.data.done === 0) {
+								this.$confirm(res.message, '系统提示', {
+										type: 'warning'
+									})
+									.then(function() {
+										location.href = qscms.locationList.companyJoblist
+									})
+									.catch(function() {})
+								return false
+							} else {
+								this.$message({
+									type: 'success',
+									message: res.message
+								})
+							}
+						}).catch(function() {})
+					})
+					.catch(function() {})
+			},
+			handlerAddJob: function() {
+				var that = this
+				httpget(qscms.apiList.companyCheckJobaddNum, {}).then(function(res) {
+					if (res.data.enable_addjob_num <= 0) {
+						that.$confirm('您当前是' +
+								res.data.setmeal_name +
+								'，当前可发布职位数为0，建议您立即升级套餐或将暂时不招聘的职位设为关闭！', '系统提示', {
+									confirmButtonText: '升级套餐',
+									type: 'warning'
+								})
+							.then(function() {
+								location.href = qscms.locationList.companySetmealAdd
+							})
+							.catch(function() {})
+						return false
+					} else {
+						location.href = qscms.locationList.companyJobAdd
+					}
+				}).catch(function() {})
+			},
+			handlerCompanyPreview: function() {
+				var url = "https://www.ynhr.com/company/_id_.html"
+				url = url.replace('_id_', this.preview_id)
+				window.open(url)
+			},
+			handlerJobApplyList: function() {
+				location.href = qscms.locationList.companyJobApplyList
+			},
+			handlerCompanyRecommend: function() {
+				location.href = qscms.locationList.recommendResume
+			},
+			handlerCompanyService: function() {
+				location.href = qscms.locationList.companyService
+			},
+			handlerCompanyPwd: function() {
+				location.href = qscms.locationList.companyPassword
+			},
+			handlerCompanyIndex: function() {
+				location.href = qscms.locationList.indexCompany
+			},
+			handlerCompanyLogin: function() {
+				location.href = qscms.locationList.loginCompany
+			},
+			handlerPersonalLogin: function() {
+				location.href = qscms.locationList.loginPersonal
+			},
+			handlerForget: function() {
+				location.href = qscms.locationList.forget
+			},
+			handlerAppeal: function() {
+				location.href = qscms.locationList.appeal
+			},
+			handlerCompanyJoblist: function() {
+				location.href = qscms.locationList.companyJoblist
+			},
+			handlerMemberCenter: function() {
+				if (this.utype == 1) {
+					location.href = qscms.locationList.indexCompany
+				} else {
+					location.href = qscms.locationList.indexPersonal
+				}
+			},
+			locationTo: function() {
+				if (this.utype == 1) {
+					location.href = qscms.locationList.companyIm
+				} else {
+					location.href = qscms.locationList.personalIm
+				}
+			}
+		}
+	})
+
+	$(function() {
+		// 头部下拉广告位
+		var showPopup = false
+		var current = new Date()
+		var expire_time = localStorage.getItem('index_popup_expire_time')
+		if (expire_time === undefined || !expire_time || current.getTime() > new Date(expire_time)) {
+			showPopup = true
+			expire_time = new Date(new Date(new Date().toLocaleDateString()).getTime() + 24 * 60 * 60 * 1000 - 1)
+			localStorage.setItem('index_popup_expire_time', expire_time)
+		}
+		var header_source_time = 6;
+		var header_time = null;
+		var distinguish_source = true;
+
+		if ($(".down_source")[0]) {
+			down_source();
+		} else {
+			if ($(".popup_source")[0] && showPopup === true) {
+				$('<div>').attr({
+					'class': 'mantle_box'
+				}).appendTo('body')
+				$(".popup_source").show();
+				popup_source();
+			}
+		}
+
+		function down_source() {
+			$(".source_box .img_link").animate({
+				height: "500px"
+			});
+			$(".source_box").animate({
+				height: "500px"
+			});
+			$(".down_source .source_btn").html(header_source_time);
+			header_time = setInterval(function() {
+				header_source_time--;
+				$(".down_source .source_btn").html(header_source_time);
+				if (header_source_time == 0) {
+					$(".source_box .img_link").animate({
+						height: "0px"
+					});
+					$(".source_box").animate({
+						height: "0px"
+					});
+					$(".down_source .source_btn").html("重播");
+					header_source_time = 6;
+					$(".source_btn").attr({
+						disabled: false
+					});
+					clearInterval(header_time);
+					if ($(".popup_source")[0] && showPopup === true) {
+						if (distinguish_source) {
+							$('<div>').attr({
+								'class': 'mantle_box'
+							}).appendTo('body')
+							$(".popup_source").show();
+							$(".source_btn").attr({
+								disabled: false
+							});
+							popup_source();
+						}
+					}
+				}
+			}, 1000);
+		}
+		// 重播点击事件
+		$(".down_source .source_btn").click(function() {
+			distinguish_source = false;
+			$(this).attr({
+				disabled: true
+			});
+			down_source();
+		});
+		// 关闭按钮
+		$(".down_source .source_box .img_link .close").click(function(event) {
+			var e = window.event || event;
+			e.preventDefault();
+			distinguish_source = false;
+			$(".source_box .img_link").animate({
+				height: "0px"
+			});
+			$(".source_box").animate({
+				height: "0px"
+			});
+			header_source_time = 6;
+			$(".down_source .source_btn").html("重播");
+			clearInterval(header_time);
+			$(".source_btn").attr({
+				disabled: false
+			});
+			if (distinguish_source && showPopup === true) {
+				$(".popup_source").show();
+				popup_source();
+			}
+		});
+
+		// 弹窗广告位
+		var popup_time = null;
+
+		function popup_source() {
+			popup_time = setTimeout(function() {
+				$('.mantle_box').hide()
+				$(".popup_source").hide();
+			}, 6000);
+		}
+		// 关闭
+		$(".popup_close").click(function() {
+			$(".popup_source").hide();
+			$('.mantle_box').hide()
+			clearTimeout(popup_time);
+		});
+	})
+</script>
+
+		<!-- content -->
+		
+<link rel="stylesheet" type="text/css" href="/assets/css/swiper-bundle.min.css" />
+<link rel="stylesheet" type="text/css" href="/assets/css/tpl9/index.css?v=1.0.6" />
+
+<div class="content_wrapper" id="app">
+	<div class="content">
+		<div class="home_con1 clearfix">
+			<div class="pic_nav">
+				<ul id="pic-thumbs" class="pic-thumbs">
+										<li>
+						<a href="https://www.ynhr.com/article/3474.html" title="组织国家公务员、云南省公务员、事业单位、一级建造师、二级建造师、执业药师、监理工程师等人事考试及专业技术人员资格考试。" target="_blank">
+							<img src="/MMediaFs/files/20240326/dd84c1fc1c71f06dbffd70e8384d066c.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/article/3412.html" title="开展国家职业资格全国统一考试报名、社会求职人员培训、全省农村劳动力技能和创业培训、高校毕业生技能及创业培训等工作。" target="_blank">
+							<img src="/MMediaFs/files/20231108/50dd8ed5032e80a6f0f46eb7cf30c8d3.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/article/7086.html" title="依托中国人力资源和社会保障出版集团云南代理发行站，重点围绕技工院校、职业培训机构、专业技术资格等，开展人力资源和社会保障相关图书（教材、刊物、杂志、电子出版物、音像制品等）的批发、零售服务。" target="_blank">
+							<img src="/MMediaFs/files/20230828/4e046e5e5ffbd9ebdc70fdd6863e15b8.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/article/3414.html" title="为用人单位和人才提供全方位人事事务代理服务，代办养老（工伤）保险、医疗（生育）保险、失业保险、住房公积金。" target="_blank">
+							<img src="/MMediaFs/files/20240326/1ad27878a6ea801a2b13fff50a06b068.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/article/3411.html" title="科学、规范的人才评价技术和第三方考试考核服务进行人岗匹配考核，通过精准的评定，让合适的人在合适的岗位上创造最大的成绩。" target="_blank">
+							<img src="/MMediaFs/files/20240326/7f76497cefe360b1876af434054d3335.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="http://chanetshinke.gnway.vip:10623/zsdy" title="云南省事业单位公开招聘面试考官资格证" target="_blank">
+							<img src="/MMediaFs/files/20230915/d02cb142c674ff4f9bede3d0ca038edc.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/zcyz" title="求贤若渴，尚贤任能；智力共享，共谋发展" target="_blank">
+							<img src="/MMediaFs/files/20230828/623fd87bf7ab1caec6216f64a08dc3b3.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/campus.html" title="帮助高校毕业生实现就业，帮助企业寻找适合的毕业生人才，校园招聘服务活动。" target="_blank">
+							<img src="/MMediaFs/files/20230828/ca050f2e905f3c0d9aebc22a41603e8d.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/article/cid/64.html" title="云南省就业创业政策" target="_blank">
+							<img src="/MMediaFs/files/20230828/34412ae12d987c8824798543aa306b69.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://ynsjyj.cn/#/indexZp/policyJobSearch?type=2" title="就业见习政策，就业见习岗位，帮助高校毕业生等青年群体通过见习实现就业。" target="_blank">
+							<img src="/MMediaFs/files/20230828/a4bde31ab812a2057c498dbac4725ef2.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://zwfw.yn.gov.cn/ynjg" title="云南省互联网+监督" target="_blank">
+							<img src="/MMediaFs/files/20230828/757d3d2731f146898d9fcbc3d2efa78a.png" alt="">
+						</a>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/article/cid/53.html" title="云南省国有企业招聘信息公开" target="_blank">
+							<img src="/MMediaFs/files/20230828/71e56b0a9c466df1b7da961ae17309bc.png" alt="">
+						</a>
+					</li>
+									</ul>
+			</div>
+			<div class="con1_imgbox float">
+				<!--轮播1 --- a1 -->
+				<div class="source_swiper_1">
+					<div class="swiper-container" id="J_sw1">
+						<div class="swiper-wrapper">
+														<div class="swiper-slide" style="cursor:pointer;"
+								onclick="javascript:window.open('https://peixun.ynhr.com/#/course')" >
+								<img src="/MMediaFs/files/20261201/f982ada25a5c54fef3294e043c4b84d0.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" style="cursor:pointer;"
+								onclick="javascript:window.open('https://www.ciiczhaopin.com/sdzp')" >
+								<img src="/MMediaFs/files/20261019/8c5574040ba3d82e530d15181e201e38.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" style="cursor:pointer;"
+								onclick="javascript:window.open('https://ynpxzj.zgzjzj.com/secondary')" >
+								<img src="/MMediaFs/files/20260430/cfddd95689490a88d8e500edf7408669.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" >
+								<img src="/MMediaFs/files/20231101/2bb087230ddbf12e0f467061915e9ffc.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" >
+								<img src="/MMediaFs/files/20231027/0c700fa36b569ef6f56a0fb106317723.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" style="cursor:pointer;"
+								onclick="javascript:window.open('https://www.ynhr.com/fast/job.html')" >
+								<img src="/MMediaFs/files/20231027/6f037310a5e61cb96019922eb158735d.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" style="cursor:pointer;"
+								onclick="javascript:window.open('https://www.ynhr.com/member/reg/personal')" >
+								<img src="/MMediaFs/files/20231027/80e22a9e2b718277e066fe49570fc976.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+														<div class="swiper-slide" >
+								<img src="/MMediaFs/files/20230329/e3efd529329512a61821f87b0c479228.jpg" class="img">
+                				<div class="pcd"></div>
+							</div>
+													</div>
+						<div class="swiper-pagination"></div>
+					</div>
+				</div>
+				<!--a2-->
+				<div class="source_hover">
+					<ul id="da-thumbs" class="da-thumbs">
+												<li>
+							<a href="https://ks.ynhr.com/rcpj/index.html" target="_blank">
+								<img src="/MMediaFs/files/20230310/72e63a66f34a6020b09f8909b83f1b83.jpg" alt="单位公开招考报名">
+															</a>
+						</li>
+												<li>
+							<a href="https://peixun.ynhr.com" target="_blank">
+								<img src="/MMediaFs/files/20231108/677fff576dc28826da8b4438a17d28be.jpg" alt="人才培训">
+															</a>
+						</li>
+												<li>
+							<a href="https://ynsjyj.cn/#/indexZp/policyJobSearch?type=2" target="_blank">
+								<img src="/MMediaFs/files/20251121/f94fcceb5f52c276c0fe7a3c911f7c19.jpg" alt="就业见习">
+															</a>
+						</li>
+												<li>
+							<a href="https://ynpxzj.zgzjzj.com/secondary" target="_blank">
+								<img src="/MMediaFs/files/20260430/f64d574ff43ff1ab1d4cee59c330be17.png" alt="云南专技人员培训网">
+															</a>
+						</li>
+											</ul>
+				</div>
+			</div>
+			<div class="con1_login float">
+				<!--登录  -->
+				<div class="login_wrapper" :style="!scan?'padding-top:10px;':''" v-if="loginUtype==0" v-cloak>
+	<div class="title login_title_padding" v-show="!scan">
+		{{formUtype==1?'企业登录':'求职者登录'}}
+		<a class="right_text" @click="handlerChangeUtype">{{formUtype==1?'求职者登录':'企业登录'}}&gt;</a>
+	</div>
+	<div>
+		<!-- 扫码登录 -->
+		<div class="wxLogin" v-show="scan">
+			<div class="wxQrBox" id="wxlogin"></div>
+			<div class="exitScan" @click="showScan">
+				使用帐号密码登录
+			</div>
+		</div>
+		<div v-if="!scan">
+			<div v-if="!loginByMobile">
+				<div class="logo_input">
+					<input type="text" placeholder="请输入手机号/用户名/邮箱" v-model="username" />
+				</div>
+				<div class="logo_input">
+					<input type="password" placeholder="请输入密码" v-model="password" />
+				</div>
+			</div>
+			<div v-if="loginByMobile">
+				<div class="logo_input">
+					<input type="text" placeholder="请输入手机号" v-model="mobile" />
+				</div>
+				<div class="logo_input">
+					<input type="password" placeholder="请输入验证码" v-model="code" />
+					<input type="button" class="get_bt" :value="sendSmsBtnText" @click="sendSms">
+					<div class="sf"></div>
+				</div>
+			</div>
+			<div class="clearfix">
+				<span class="left_login" @click="loginByMobile = !loginByMobile">{{loginByMobile ? '密码登录' : '验证码登录'}}</span>
+				<span class="right_pass" @click="handlerForget(formUtype)">忘记密码？</span>
+			</div>
+			<div class="home_login_btn" @click="doLogin">立即登录</div>
+			<div class="login_text">
+				<div class="register">
+					没有账号？立即 <a href="javascript:;" @click="handlerReg">注册</a>
+				</div>
+				<div class="p_group">
+					<div class="p_item" v-if="account_qqlogin_open==1"><a href="javascript:;" class="p_ico qq" @click="qqLogin"></a></div>
+					<div class="p_item" v-if="wechat_login_open==1"><a href="javascript:;" class="p_ico wx" @click="showScan"></a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- 登录成功 -->
+<div class="successful" v-if="loginUtype==1" v-cloak>
+	<div class="successful_title">欢迎登录</div>
+	<div class="resume  clearfix">
+		<div class="resume_list float" @click="handlerCompanyJobApplyList">
+			<span class="resume_number" :class="0===1?'new':''">{{statAfterLogin.jobapply}}</span>
+			<p class="resume_text">收到投递</p>
+		</div>
+		<div class="resume_list float" @click="handlerCompanyInterviewList">
+			<span class="resume_number">{{statAfterLogin.interview}}</span>
+			<p class="resume_text">面试邀请</p>
+		</div>
+		<div class="resume_list float" @click="handlerCompanyViewList">
+			<span class="resume_number">{{statAfterLogin.view}}</span>
+			<p class="resume_text">浏览记录</p>
+		</div>
+	</div>
+	
+	<div class="handle_resume clearfix">
+		<div class=" resume_list float" @click="handlerCompanyJoblist">
+			<div class="resume_icon">
+				<img src="/assets/images/login_icon4.png" />
+			</div>
+			<p class="resume_text">管理职位</p>
+		</div>
+		<div class="resume_list float" @click="handlerRefreshJob">
+			<div class="resume_icon">
+				<img src="/assets/images/login_icon2.png" />
+			</div>
+			<p class="resume_text">一键刷新</p>
+		</div>
+		<div class="resume_list float" @click="handlerCompanyService">
+			<div class="resume_icon">
+				<img src="/assets/images/login_icon5.png" />
+			</div>
+			<p class="resume_text">会员服务</p>
+		</div>
+	</div>
+	
+	<div class="resume_btn" @click="handlerMemberCenter(1)">
+		<span>进入会员中心</span>
+	</div>
+</div>
+<div class="successful" v-if="loginUtype==2" v-cloak>
+	<div class="successful_title">欢迎登录</div>
+	<div class="resume  clearfix">
+		<div class="resume_list float" @click="handlerPersonalJobApplyList">
+			<span class="resume_number">{{statAfterLogin.jobapply}}</span>
+			<p class="resume_text">我的投递</p>
+		</div>
+		<div class="resume_list float" @click="handlerPersonalInterviewList">
+			<span class="resume_number" :class="0===1?'interview_new':''">{{statAfterLogin.interview}}</span>
+			<p class="resume_text">面试邀请</p>
+		</div>
+		<div class="resume_list float" @click="handlerPersonalViewList">
+			<span class="resume_number">{{statAfterLogin.view}}</span>
+			<p class="resume_text">我的足迹</p>
+		</div>
+	</div>
+	
+	<div class="handle_resume clearfix">
+		<div class=" resume_list float" @click="handlerResumeIndex">
+			<div class="resume_icon">
+				<img src="/assets/images/login_icon1.png" />
+			</div>
+			<p class="resume_text">编辑简历</p>
+		</div>
+		<div class="resume_list float" @click="handlerRefreshResume">
+			<div class="resume_icon">
+				<img src="/assets/images/login_icon2.png" />
+			</div>
+			<p class="resume_text">刷新简历</p>
+		</div>
+		<div class="resume_list float" @click="handlerPersonalRecommend">
+			<div class="resume_icon">
+				<img src="/assets/images/login_icon3.png" />
+			</div>
+			<p class="resume_text">智能匹配</p>
+		</div>
+	</div>
+	
+	<div class="resume_btn" @click="handlerMemberCenter(2)">
+		<span>进入会员中心</span>
+	</div>
+</div>
+<style>
+	.new{
+		position: relative;
+		left: 44px;
+		top: 28px;
+		width: 7px;
+		height: 7px;
+		background-color: #ff5050;
+		border-radius: 100%;
+	}
+</style>
+				<div class="con1_notice">
+					<div class="notice_text">
+					</div>
+					<ul class="notice_list">
+												<li><a title="每月逢“8、18、28”特色专场" >每月逢“8、18、28”特色专场</a></li>
+												<li><a title="周五“基础岗位专场”" >周五“基础岗位专场”</a></li>
+												<li><a title="周二“综合专场”" >周二“综合专场”</a></li>
+											</ul>
+				</div>
+			</div>
+		</div>
+		<!--1/6-->
+		<!--通栏-->
+		<!--a4-->
+		<div class="source_1">
+						<a class="img" href="https://www.ynhr.com/jobfairol/19.html" target="_blank" >
+				<img src="/MMediaFs/files/20261126/dca62c379a6fadcdb8f1eeea69bf6542.jpg">
+				<div class="pcd"></div>
+			</a>
+						<a class="img" href="https://www.ynhr.com/article/8655.html" target="_blank" >
+				<img src="/MMediaFs/files/20261201/517f2a28a12bb3c669722dac7110ca67.jpg">
+				<div class="pcd"></div>
+			</a>
+						<div class="clear"></div>
+		</div>
+		<!-- 人才资讯 -->
+		<div class="width1200 newsBox">
+		    <div class="jobNav">
+		        <div style="height:27px ;" class="worry"><img src="/assets/images/def/icon-11.png">人才资讯</div>		        
+		        <div style="height:27px;padding:8px 16px 0 0;" class="moreNews">
+					<a class="more" href="https://www.ynhr.com/article.html">更多资讯</a>
+				</div>
+		    </div>
+		    <div class="newsListBox">
+		        <div class="newsList">
+		        	<div class="newsTabList">
+			            			            <div class="newsTab">
+			                单位公开招聘信息 			                <span class="moreNews">
+			                	<a class="pu_more" href="https://www.ynhr.com/article/cid/3.html">更多</a>
+			                <span>
+			            </div>
+			            <div class="vspDiv"></div>
+			            			            <div class="newsTab">
+			                热点关注			                <span class="moreNews">
+			                	<a class="pu_more" href="https://www.ynhr.com/article/cid/2.html">更多</a>
+			                <span>
+			            </div>
+			            <div class="vspDiv"></div>
+			            			            <div class="newsTab">
+			                综合资讯
+			                <span class="moreNews">
+			                	<a class="pu_more" href="https://www.ynhr.com/article.html">更多</a>
+			                <span>
+			            </div>
+			        </div>	
+			        		            <div class="newsLeft">
+		            			                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8757.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/one.png" class="sortImg">
+		                        		                        <span class="newsTitle" title="云南省第三人民医院2026年公开招聘高校就业见习生公告&#10;发布日期：2026-08-12">云南省第三人民医院2026年公开招聘高校就业见习生公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8701.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/two.png" class="sortImg">
+		                        		                        <span class="newsTitle" title="云南省社会科学院中国（昆明）南亚东南亚研究院2026年公开招聘工作人员笔试成绩公告&#10;发布日期：2026-08-05">云南省社会科学院中国（昆明）南亚东南亚研究院2026年公开招聘工作人员笔试成绩公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8680.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/three.png" class="sortImg">
+		                        		                        <span class="newsTitle" title="云南省社会科学院中国（昆明）南亚东南亚研究院2026年公开招聘工作人员公告&#10;发布日期：2026-07-06">云南省社会科学院中国（昆明）南亚东南亚研究院2026年公开招聘工作人员公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8679.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="昭通市实验小学2026年公开引进优秀紧缺专业技术人才面试成绩通告&#10;发布日期：2026-07-04">昭通市实验小学2026年公开引进优秀紧缺专业技术人才面试成绩通告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8674.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="云南省体育医院2026年拟招聘编外工作人员公示&#10;发布日期：2026-06-29">云南省体育医院2026年拟招聘编外工作人员公示</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8673.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="昭通市2026年事业单位公开招聘工作人员面试成绩通告&#10;发布日期：2026-06-27">昭通市2026年事业单位公开招聘工作人员面试成绩通告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8663.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="云南省机关事务管理局直属事业单位管理岗位招聘2026年安排工作退役军士和义务兵面试公告&#10;发布日期：2026-06-08">云南省机关事务管理局直属事业单位管理岗位招聘2026年安排工作退役军士和义务兵面试公告</span>
+		                    </a>
+		                </div>
+		                		            </div>
+		            <div class="vspDiv"></div>
+		            		            <div class="newsLeft">
+		            			                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8922.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/one.png" class="sortImg">
+		                        		                        <span class="newsTitle" title="应急管理部昆明康复中心2026年度公开招聘工作人员笔试成绩公告&#10;发布日期：2026-11-30">应急管理部昆明康复中心2026年度公开招聘工作人员笔试成绩公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://mp.weixin.qq.com/s/-kMDoyqB-8YHRbSpwu9OXw')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/two.png" class="sortImg">
+		                        		                        <span class="newsTitle" title="昆明市消防救援局关于增补招录政府专职消防员的公告&#10;发布日期：2026-11-27">昆明市消防救援局关于增补招录政府专职消防员的公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8920.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/three.png" class="sortImg">
+		                        		                        <span class="newsTitle" title="腾冲城乡供水有限责任公司2026年公开招聘国有企业合同制工作人员笔试成绩及拟进入资格复审人员公示&#10;发布日期：2026-11-29">腾冲城乡供水有限责任公司2026年公开招聘国有企业合同制工作人员笔试成绩及拟进入资格复审人员公示</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8919.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="应急管理部昆明康复中心2026年度公开招聘工作人员成绩查询公告&#10;发布日期：2026-11-25">应急管理部昆明康复中心2026年度公开招聘工作人员成绩查询公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8918.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="中国铁路昆明局集团有限公司2026年公开招聘工程建设专业技术人员拟进入综合考察人选公示&#10;发布日期：2026-11-25">中国铁路昆明局集团有限公司2026年公开招聘工程建设专业技术人员拟进入综合考察人选公示</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.yxrc.cn/yxrc/article.g?m=detailRc&amp;p_id=35906351&amp;cateid=3')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="玉溪市卫生健康委员会2026年公开招聘编外人员的公告&#10;发布日期：2026-11-20">玉溪市卫生健康委员会2026年公开招聘编外人员的公告</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8915.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle" title="云南省体育医院2026年编外工作人员招聘公告&#10;发布日期：2026-11-19">云南省体育医院2026年编外工作人员招聘公告</span>
+		                    </a>
+		                </div>
+		                		            </div>
+		            <div class="vspDiv"></div>
+		            		            <div class="newsLeft">
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://mp.weixin.qq.com/s/g3sqpowBLKlhZQGiuItRrQ')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/one.png" class="sortImg">
+		                        		                        <span class="newsTitle newsTitleRight" title="健康优先共建共享终结艾滋&#10;发布日期：2026-12-01">健康优先共建共享终结艾滋</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8917.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/two.png" class="sortImg">
+		                        		                        <span class="newsTitle newsTitleRight" title="云花创业入局实战训练营第三期开始招生啦&#10;发布日期：2026-11-20">云花创业入局实战训练营第三期开始招生啦</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.hh.cn/ynhhzMini/site/content/900972026110513822.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/three.png" class="sortImg">
+		                        		                        <span class="newsTitle newsTitleRight" title="弥勒市：做好“林文章”激活“林经济”&#10;发布日期：2026-11-05">弥勒市：做好“林文章”激活“林经济”</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.hh.cn/ynhhzMini/site/content/756292026101982924.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle newsTitleRight" title="弥勒市太平街道：“一库多用”激活产业“一链多收”富民&#10;发布日期：2026-10-19">弥勒市太平街道：“一库多用”激活产业“一链多收”富民</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8894.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle newsTitleRight" title="第二期云南茶企经营能力提升训练营开始招生啦！&#10;发布日期：2026-10-13">第二期云南茶企经营能力提升训练营开始招生啦！</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://mp.weixin.qq.com/s/hGvlCiFoWzfGBaazvE5tmQ')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle newsTitleRight" title="网络平台发布招聘信息，这些行为一律禁止&#10;发布日期：2026-09-17">网络平台发布招聘信息，这些行为一律禁止</span>
+		                    </a>
+		                </div>
+		                		                <div class="newsLi more" onclick="javascript:window.open('https://www.ynhr.com/article/8825.html')">
+		                    <a class="newsContent">
+		                        		                        <img src="/assets/images/def/icon-12.png" class="newsIcon">
+		                        		                        <span class="newsTitle newsTitleRight" title="第二期咖啡创业培训营开始招生啦!&#10;发布日期：2026-09-02">第二期咖啡创业培训营开始招生啦!</span>
+		                    </a>
+		                </div>
+		                		            </div>
+		        </div>			        
+		    </div>
+		</div>
+		<!--网站动态-->
+		<div class="online_box">
+			<div class="on_app">网站动态：</div>
+			<div class="app_live">
+				<ul id="J_ajax_scroll">
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415591.html" target="_blank" title="黄先生">黄先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36256.html" target="_blank" title="风电运维工程师">风电运维工程师</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415573.html" target="_blank" title="李女士">李女士</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36629.html" target="_blank" title="销售经理/高级销售经理">销售经理/高级销售经理</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415634.html" target="_blank" title="张先生">张先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/30619.html" target="_blank" title="VIP客服总监">VIP客服总监</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415634.html" target="_blank" title="张先生">张先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36636.html" target="_blank" title="地质灾害调查评估负责人">地质灾害调查评估负责人</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/company/460295.html" target="_blank" title="飞虎驼峰实业（集团）有限公司">飞虎驼峰实业（集团）有限公司</a>
+						<span class="m_text"> 发布了 </span>
+						<a href="https://www.ynhr.com/job/36403.html" target="_blank" title="地铁安保员">地铁安保员</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415381.html" target="_blank" title="梁女士">梁女士</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/31405.html" target="_blank" title="卫生监督协管员">卫生监督协管员</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415567.html" target="_blank" title="许先生">许先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36296.html" target="_blank" title="风机运维技术员">风机运维技术员</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415567.html" target="_blank" title="许先生">许先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36256.html" target="_blank" title="风电运维工程师">风电运维工程师</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415567.html" target="_blank" title="许先生">许先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36297.html" target="_blank" title="风电运行值班">风电运行值班</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415594.html" target="_blank" title="李女士">李女士</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36628.html" target="_blank" title="各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）">各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415457.html" target="_blank" title="娄先生">娄先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36605.html" target="_blank" title="区域经理">区域经理</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/414986.html" target="_blank" title="贺先生">贺先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36628.html" target="_blank" title="各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）">各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415603.html" target="_blank" title="肖先生">肖先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36297.html" target="_blank" title="风电运行值班">风电运行值班</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/414986.html" target="_blank" title="贺先生">贺先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/36631.html" target="_blank" title="技术人员">技术人员</a>
+						<div class="clear"></div>
+					</li>
+										<li>
+						<a href="https://www.ynhr.com/index/resume/show/id/415619.html" target="_blank" title="曾先生">曾先生</a>
+						<span class="m_text"> 申请了职位 </span>
+						<a href="https://www.ynhr.com/job/29124.html" target="_blank" title="C兀健养规划师">C兀健养规划师</a>
+						<div class="clear"></div>
+					</li>
+									</ul>
+			</div>
+			<div class="clear"></div>
+		</div>
+		<!--a3-->
+		<div class="source_6">
+						<div class="clear"></div>
+		</div>		
+		<!--1/2-->
+		<!--a5-->
+		<div class="source_2">
+						<div class="clear"></div>
+		</div>
+		<!--通栏-->
+		<!--a6-->
+		<div class="source_1">
+						<a class="img" href="https://www.ciiczhaopin.com/sdzp" target="_blank" >
+				<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20261019/ca16a7764af62cfeca7eb2897e481bef.gif">
+				<div class="pcd"></div>
+			</a>
+						<div class="clear"></div>
+		</div>
+		<ul class="welfare_wrapper clearfix">
+			<li class="post_wrapper">职位福利</li>
+						<li><a href="https://www.ynhr.com/job/tag/134.html">环境舒适</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/135.html">有年终奖</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/136.html">可以双休</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/137.html">五险一金</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/138.html">有加班费</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/139.html">朝九晚五</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/140.html">团队融洽</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/141.html">能在家做</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/142.html">可包食宿</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/143.html">管理规范</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/144.html">绩效提成</a></li>
+						<li><a href="https://www.ynhr.com/job/tag/145.html">有全勤奖</a></li>
+						<a class="more_welfare" href="https://www.ynhr.com/job.html">更多</a>
+		</ul>
+		<div class="home_con3 clearfix">
+			<div class="con3_left float">
+				<div class="clearfix">
+					<!--轮播2-->
+					<!--a6-->
+					<div class="source_swiper_2">
+						<div class="swiper-container" id="J_sw2">
+							<div class="swiper-wrapper">
+																<div class="swiper-slide">
+									<a href="https://www.ynhr.com/article/8458.html"
+										target="_blank" >
+										<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20260924/678f10a4fd40965b7c713309f4db0c65.jpg"></a>
+                  <div class="pcd"></div>
+								</div>
+																<div class="swiper-slide">
+									<a href="https://www.ynhr.com/resume.html"
+										target="_blank" >
+										<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20231027/131fb2e0b462d19e690862df88fcba6b.jpg"></a>
+                  <div class="pcd"></div>
+								</div>
+																<div class="swiper-slide">
+									<a href="https://www.ynhr.com/job.html"
+										target="_blank" >
+										<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20231027/d55104158598678ef41b854e332913ff.jpg"></a>
+                  <div class="pcd"></div>
+								</div>
+																<div class="swiper-slide">
+									<a href=" "
+										target="_blank" >
+										<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20230310/62b87dfa8c288e893f6b623333aa0e40.jpg"></a>
+                  <div class="pcd"></div>
+								</div>
+															</div>
+							<div class="swiper-pagination"></div>
+						</div>
+					</div>
+					<div class="post_update float">
+						<div class="title title_bottom title_padding clearfix">
+							今日更新
+							<p class="title_text">企业在线，职等你来</p>
+							<a class="pu_more" href="https://www.ynhr.com/job.html">更多</a>
+						</div>
+
+						<ul class="update_list">
+														<li class="item substring">
+								<a class="companyname substring" title="飞虎驼峰实业（集团）有限公司" href="https://www.ynhr.com/company/460295.html" target="_blank" >
+									飞虎驼峰实业（集团）有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="地铁安保员" href="https://www.ynhr.com/job/36403.html" target="_blank" >地铁安保员</a>
+																<a class="jobname" title="地铁安检员" href="https://www.ynhr.com/job/34254.html" target="_blank" >地铁安检员</a>
+																<a class="jobname" title="机关单位秩序维护员" href="https://www.ynhr.com/job/36402.html" target="_blank" >机关单位秩序维护</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="云南科鑫地质勘查有限公司" href="https://www.ynhr.com/company/462927.html" target="_blank" >
+									云南科鑫地质勘查有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal2.png" /></div>
+																<a class="jobname" title="地质灾害调查评估负责人" href="https://www.ynhr.com/job/36636.html" target="_blank" >地质灾害调查评估</a>
+																<a class="jobname" title="矿山地质勘查项目部门经理及地质技术负责人" href="https://www.ynhr.com/job/36634.html" target="_blank" >矿山地质勘查项目</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="中国太平洋人寿保险股份有限公司昆明中心支公司" href="https://www.ynhr.com/company/304477.html" target="_blank" >
+									中国太平洋人寿保险股份有限公司昆明中心支公司								</a>
+																<div class="setmeal_icon1"></div>
+																<a class="jobname" title="养老规划师" href="https://www.ynhr.com/job/19133.html" target="_blank" >养老规划师</a>
+																<a class="jobname" title="C兀健养规划师" href="https://www.ynhr.com/job/29124.html" target="_blank" >C兀健养规划师</a>
+																<a class="jobname" title="VIP客服总监" href="https://www.ynhr.com/job/30619.html" target="_blank" >VIP客服总监</a>
+																<a class="jobname" title="销售经理" href="https://www.ynhr.com/job/30618.html" target="_blank" >销售经理</a>
+																<a class="jobname" title="销售主管" href="https://www.ynhr.com/job/29126.html" target="_blank" >销售主管</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="云南昆溪建筑劳务有限公司" href="https://www.ynhr.com/company/462925.html" target="_blank" >
+									云南昆溪建筑劳务有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="建筑电工、建筑焊工、建筑安全员" href="https://www.ynhr.com/job/36633.html" target="_blank" >建筑电工、建筑焊</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="云南美宅汇装饰有限公司" href="https://www.ynhr.com/company/462924.html" target="_blank" >
+									云南美宅汇装饰有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="销售顾问   设计师    储备店长" href="https://www.ynhr.com/job/36632.html" target="_blank" >销售顾问   设</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="云南易通电气设备有限公司" href="https://www.ynhr.com/company/460384.html" target="_blank" >
+									云南易通电气设备有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="技术人员" href="https://www.ynhr.com/job/36631.html" target="_blank" >技术人员</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="昆明佳华广场酒店" href="https://www.ynhr.com/company/4350.html" target="_blank" >
+									昆明佳华广场酒店								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="工程部技术人员" href="https://www.ynhr.com/job/36630.html" target="_blank" >工程部技术人员</a>
+																<a class="jobname" title="销售经理/高级销售经理" href="https://www.ynhr.com/job/36629.html" target="_blank" >销售经理/高级销</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="云南劢合人力资源管理有限公司" href="https://www.ynhr.com/company/454438.html" target="_blank" >
+									云南劢合人力资源管理有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）" href="https://www.ynhr.com/job/36628.html" target="_blank" >各企业直招操作工</a>
+															</li>
+														<li class="item substring">
+								<a class="companyname substring" title="昆明建新园餐饮管理有限公司" href="https://www.ynhr.com/company/461371.html" target="_blank" >
+									昆明建新园餐饮管理有限公司								</a>
+																<div class="setmeal_icon1"></div>
+																<div class="setmeal_icon"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+																<a class="jobname" title="店助" href="https://www.ynhr.com/job/36627.html" target="_blank" >店助</a>
+																<a class="jobname" title="店长" href="https://www.ynhr.com/job/36626.html" target="_blank" >店长</a>
+															</li>
+													</ul>
+					</div>
+				</div>
+
+				<div class="hotJobs_wrapper clearfix">
+					<div class="hotJobs_title float">热门职位</div>
+					<div class="hotJobs_list float">
+												<span><a href="https://www.ynhr.com/job/keyword/%E6%B8%A0%E9%81%93%E9%94%80%E5%94%AE%E4%B8%93%E5%91%98.html">渠道销售专员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E9%94%80%E5%94%AE%E7%BB%8F%E7%90%86.html">销售经理</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E5%BA%97%E9%9D%A2%E9%94%80%E5%94%AE%E5%91%98.html">店面销售员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E5%B8%82%E5%9C%BA%E6%8B%93%E5%B1%95%E4%B8%93%E5%91%98.html">市场拓展专员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E4%BA%BA%E4%BA%8B%E9%83%A8%E7%BB%8F%E7%90%86.html">人事部经理</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E5%8A%A9%E7%90%86%E5%B7%A5%E7%A8%8B%E5%B8%88.html">助理工程师</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E4%B8%9A%E5%8A%A1%E4%BA%BA%E5%91%98.html">业务人员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E6%94%BF%E5%BA%9C%E4%BA%8B%E5%8A%A1%E4%B8%93%E5%91%98.html">政府事务专员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E5%89%8D%E6%9C%9F%E4%B8%BB%E7%AE%A1.html">前期主管</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E8%AE%BE%E8%AE%A1%E4%B8%93%E5%91%98.html">设计专员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E7%9C%81%E5%8C%BA%E6%8B%9B%E5%95%86%E7%BB%8F%E7%90%86.html">省区招商经理</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E7%AD%96%E5%88%92%E7%BB%8F%E7%90%86.html">策划经理</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E8%BF%90%E7%BB%B4%E7%BB%8F%E7%90%86.html">运维经理</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E7%89%A9%E6%B5%81%E4%B8%93%E5%91%98.html">物流专员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E6%8A%80%E6%9C%AF%E5%91%98.html">技术员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E6%B1%BD%E8%BD%A6%E9%94%80%E5%94%AE%E4%BA%BA%E5%91%98.html">汽车销售人员</a></span>
+												<span><a href="https://www.ynhr.com/job/keyword/%E4%BC%9A%E8%AE%A1.html">会计</a></span>
+											</div>
+				</div>
+			</div>
+
+			<div class="con3_right float">
+									
+					<img src="/assets/images/emergency_1.jpg" alt="" border="0">
+							</div>
+		</div>
+		<!--1/3-->
+		<div class="source_3">
+						<div class="sou_cell">
+				<div class="sc_ab">
+					<a href="https://ynsjyj.cn/#/indexZp/jobIndex" target="_blank" >
+						<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20250804/f12f384ac38bf7b77f7a5d0dcb20b734.jpg"></a>
+									</div>
+				<div class="pcd"></div>
+			</div>
+						<div class="sou_cell">
+				<div class="sc_ab">
+					<a href="https://www.ynhr.com/article/3414.html" target="_blank" >
+						<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20240726/ff78c94b1c2002bb5c1e61a842b990cf.jpg"></a>
+									</div>
+				<div class="pcd"></div>
+			</div>
+						<div class="sou_cell">
+				<div class="sc_ab">
+					<a href="https://www.ynhr.com/dailyList.html" target="_blank" >
+						<img class="lazy" src="/assets/images/lazy_pre.png" data-original="/MMediaFs/files/20240726/efeb52893f49f49b3ac068c116e451fd.jpg"></a>
+									</div>
+				<div class="pcd"></div>
+			</div>
+						<div class="clear"></div>
+		</div>
+		<!--1/5-->
+		<div class="source_5">
+						<div class="clear"></div>
+		</div>
+		<!--通栏-->
+		<div class="source_1">
+						<div class="clear"></div>
+		</div>
+				<!--通栏-->
+		<div class="source_1">
+						<div class="clear"></div>
+		</div>
+
+		<div class="home_con6">
+			<div class="title con6_title_padding">
+				最新职位
+				<span class="title_text">福利多，待遇好</span>
+				<a href="https://www.ynhr.com/job/famous/1.html" target="_blank" class="pu_more">更多</a>
+			</div>
+			<div class="clearfix">
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="地质灾害调查评估负责人" href="https://www.ynhr.com/job/36636.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">地质灾害调查评估负责人</p>
+							<span class="date">7小时前</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">蒙自县</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">1万~1万1</span>
+						</div>
+						<div class="post_tag clearfix">
+														<span class="sTag">可以双休</span>
+														<span class="sTag">有加班费</span>
+														<span class="sTag">团队融洽</span>
+														<span class="sTag">出差补贴</span>
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南科鑫地质勘查有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal2.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="矿山地质勘查项目部门经理及地质技术负责人" href="https://www.ynhr.com/job/36634.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">矿山地质勘查项目部门经理及地质技术负责人</p>
+							<span class="date">8小时前</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">蒙自县</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">3年</span>
+							<span class="sPayroll">1万~1万2</span>
+						</div>
+						<div class="post_tag clearfix">
+														<span class="sTag">可以双休</span>
+														<span class="sTag">有加班费</span>
+														<span class="sTag">团队融洽</span>
+														<span class="sTag">出差补贴</span>
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南科鑫地质勘查有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal2.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="建筑电工、建筑焊工、建筑安全员" href="https://www.ynhr.com/job/36633.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">建筑电工、建筑焊工、建筑安全员</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">五华区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">6千5~7千</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南昆溪建筑劳务有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="销售顾问   设计师    储备店长" href="https://www.ynhr.com/job/36632.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">销售顾问   设计师    储备店长</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">盘龙区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">5千~1万</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南美宅汇装饰有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="技术人员" href="https://www.ynhr.com/job/36631.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">技术人员</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">4千5~6千</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南易通电气设备有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="工程部技术人员" href="https://www.ynhr.com/job/36630.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">工程部技术人员</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">3千5~4千5</span>
+						</div>
+						<div class="post_tag clearfix">
+														<span class="sTag">环境舒适</span>
+														<span class="sTag">有年终奖</span>
+														<span class="sTag">五险一金</span>
+														<span class="sTag">团队融洽</span>
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								昆明佳华广场酒店</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="销售经理/高级销售经理" href="https://www.ynhr.com/job/36629.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">销售经理/高级销售经理</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">大专</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">4千~8千</span>
+						</div>
+						<div class="post_tag clearfix">
+														<span class="sTag">环境舒适</span>
+														<span class="sTag">有年终奖</span>
+														<span class="sTag">五险一金</span>
+														<span class="sTag">团队融洽</span>
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								昆明佳华广场酒店</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）" href="https://www.ynhr.com/job/36628.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">各企业直招操作工2、实习生3、高端岗位（电力、银行、烟草）</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">昆明市</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">5千~5千5</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南劢合人力资源管理有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="店助" href="https://www.ynhr.com/job/36627.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">店助</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">五华区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">4千5~5千</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								昆明建新园餐饮管理有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="店长" href="https://www.ynhr.com/job/36626.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">店长</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">五华区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">6千~1万</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								昆明建新园餐饮管理有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="电力技术员" href="https://www.ynhr.com/job/36625.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">电力技术员</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">大专</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">4千~6千</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南新才电力技术有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="便民店综合运营负责人" href="https://www.ynhr.com/job/36624.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">便民店综合运营负责人</p>
+							<span class="date">2026-11-27</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">面议</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								云南云勤餐饮管理有限责任公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="银行监控值守" href="https://www.ynhr.com/job/36623.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">银行监控值守</p>
+							<span class="date">2026-11-26</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">昆山市</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">面议</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								维度信息技术（苏州）有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="银行商务司机" href="https://www.ynhr.com/job/36622.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">银行商务司机</p>
+							<span class="date">2026-11-26</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">昆山市</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">3千~4千</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								维度信息技术（苏州）有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="人事招聘文员+前台" href="https://www.ynhr.com/job/36621.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">人事招聘文员+前台</p>
+							<span class="date">2026-11-26</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">学历不限</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">面议</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								瀚唐数智人才科技（四川）有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="招商经理（早九晚六买社保）" href="https://www.ynhr.com/job/36620.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">招商经理（早九晚六买社保）</p>
+							<span class="date">2026-11-26</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">官渡区</span>
+							<span class="sInfo">大专</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">面议</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								瀚唐数智人才科技（四川）有限公司</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="营销类管培生" href="https://www.ynhr.com/job/36619.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">营销类管培生</p>
+							<span class="date">2026-11-26</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">西山区</span>
+							<span class="sInfo">大专</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">3千5~4千</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								华耐家居集团云南分公司（云南轩特建材有限公司）</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+								<li class="post_list float">
+					<a class="l_link" target="_blank" title="装饰业务经理" href="https://www.ynhr.com/job/36618.html">
+						<div class="post_name clearfix">
+							<p class="tit substring">装饰业务经理</p>
+							<span class="date">2026-11-26</span>
+						</div>
+						<div class="post_require clearfix">
+							<span class="sInfo">西山区</span>
+							<span class="sInfo">大专</span>
+							<span class="sInfo">经验不限</span>
+							<span class="sPayroll">7千~1万</span>
+						</div>
+						<div class="post_tag clearfix">
+													</div>
+						<div class="post_company clearfix">
+							<p class="cName substring">
+								华耐家居集团云南分公司（云南轩特建材有限公司）</p>
+														<div title="企业已认证" class="cIc1"></div>
+														<div class="cIc2"><img src="https://www.ynhr.com/MMediaFs/resource/setmeal4.png" /></div>
+													</div>
+					</a>
+				</li>
+							</div>
+		</div>
+		<div class="home_con10">
+			<div class="title con10_title_padding clearfix">
+				友情链接
+        			</div>
+			<div class="link_list">
+								<a target="_blank" href="http://www.newjobs.com.cn">中国国家人才网</a>
+								<a target="_blank" href="http://chrm.mohrss.gov.cn">中国人力资源市场网</a>
+								<a target="_blank" href="http://www.job.mohrss.gov.cn">中国公共招聘网</a>
+								<a target="_blank" href="http://chinajob.mohrss.gov.cn">中国就业网</a>
+								<a target="_blank" href="https://www.jobonline.cn">就业在线</a>
+				<br/>				<a target="_blank" href="https://zwfw.yn.gov.cn/">云南政务服务网</a>
+								<a target="_blank" href="http://hrss.yn.gov.cn">云南省人力资源和社会保障网</a>
+								<a target="_blank" href="https://zwfw.hrss.yn.gov.cn/zwfw/portal-online/#/modules/home/home">云南人社一体化公共服务平台</a>
+								<a target="_blank" href="http://hrss.yn.gov.cn/jyj/">云南公共就业服务网</a>
+								<a target="_blank" href="https://hrss.yn.gov.cn/ynrsksw/Index.html">云南人事考试网</a>
+								<a target="_blank" href="http://www.ynbys.cn/">云南省高校就业平台</a>
+				<br/>				<a target="_blank" href="http://www.gdrc.com">广东人才网</a>
+								<a target="_blank" href="http://www.gxrc.com">广西人才网</a>
+								<a target="_blank" href="https://www.ynhr.com">云南人才网</a>
+								<a target="_blank" href="http://www.gzrc.com.cn">贵州人才信息网</a>
+								<a target="_blank" href="http://www.scrc168.com">四川人才网</a>
+								<a target="_blank" href="http://www.hnrcsc.com">湖南人才网</a>
+								<a target="_blank" href="http://www.jxrcw.com">江西人事人才网</a>
+								<a target="_blank" href="http://www.hnrczpw.com">海南人才招聘网</a>
+								<a target="_blank" href="http://www.hxrc.com">中国海峡人才网</a>
+				<br/>				<a target="_blank" href="http://rsj.km.gov.cn/">昆明市人社局</a>
+								<a target="_blank" href="http://www.yxrc.cn/">玉溪人才网</a>
+								<a target="_blank" href="https://www.hhzrc.cn/">红河人才网</a>
+								<a target="_blank" href="https://www.job168.com">南方人才网</a>
+								<a target="_blank" href="https://www.rc114.com/index.aspx">成都人才网</a>
+							</div>
+		</div>
+	</div>
+	<el-dialog title="验证码" :visible.sync="showPictureCaptcha" @opened="pictureCaptchaOpened" width="350px" :close-on-click-modal="false">
+		<el-form ref="captchaForm" :rules="captchaRules" :model="captchaForm" label-width="0px" :inline="true" :hide-required-asterisk="true" @submit.native.prevent>
+	<el-form-item label=" " prop="code">
+        <el-input v-model="captchaForm.code" style="width:120px;"></el-input>
+	</el-form-item>
+	<el-form-item label=" ">
+        <img class="captcha_img" :src="catpchaSrc" @click="changeImg" width="130"/>
+    </el-form-item>
+    <div class="clearfix"></div>
+	<el-form-item label=" ">
+	    <el-button type="primary" @click="submitPictureCaptcha" style="width:280px;">确定</el-button>
+	</el-form-item>
+</el-form>
+	</el-dialog>
+  <!--底部未登录引导-->
+  <div class="bottom_guide" :style="showGuide===true?'display:block;':'display:none;'">
+    <div class="btg_pop"></div>
+    <div class="btg_container">
+      <div class="btg_icon"></div>
+      <p class="btg_t1">海量职位任您选，优秀人才等你来！</p><p class="btg_t2">本地企业+本地人才库高效匹配 高效赋能</p>
+      <button class="btg_btn_1" @click="handlerMemberCenter(2)">免费注册简历</button><button class="btg_btn_2" @click="handlerMemberCenter(1)">企业发布职位</button>
+      <div class="btg_icon_1"></div>
+      <div class="btg_qr_box"><img class="qr_img" :src="guideQrcode" alt=""></div>
+      <div class="btg_close" @click="showGuide=false"></div><p class="btg_t3">微信扫码 求职更简单</p>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript" src="/assets/js/jquery.min.js"></script>
+<script type="text/javascript" src="/assets/js/jquery.hoverdir.js"></script>
+<script type="text/javascript" src="/assets/js/swiper-bundle.min.js"></script>
+<script type="text/javascript" src="/assets/js/jquery.lazyload.js"></script>
+<script>
+	function loadTencent() {
+		if (window.BMap !== undefined) {
+			return
+		}
+		var script = document.createElement('script')
+		script.type = 'text/javascript'
+		script.src = 'https://ssl.captcha.qq.com/TCaptcha.js'
+		document.body.appendChild(script)
+	}
+	function loadVaptcha() {
+		if (window.BMap !== undefined) {
+			return
+		}
+		var script = document.createElement('script')
+		script.type = 'text/javascript'
+		script.src = 'https://v.vaptcha.com/v3.js'
+		document.body.appendChild(script)
+	}
+	var captcha_open = parseInt("1");
+	var captcha_type = "picture";
+	if (captcha_open == 1) {
+		if (captcha_type == 'tencent') {
+			loadTencent()
+		} else if (captcha_type == 'vaptcha') {
+			loadVaptcha()
+		}
+	}
+	$(document).ready(function () {
+		$(function () {
+			$("img").lazyload({effect: "fadeIn"});
+			// 职位分类侧拉位置调整
+			var topArr = [10, 54, 98, 142, 186, 230, 274, 318];
+			$('.jno_item_pop').each(function (index) {
+				$(this).css('top', '-' + topArr[index] + 'px');
+			});
+			// 轮播广告位1
+			var swiper1 = new Swiper('#J_sw1', {
+				autoplay: true,
+				pagination: {
+					el: '.swiper-pagination',
+					clickable :true,
+				}
+			});
+			// 轮播广告位2
+			var swiper2 = new Swiper('#J_sw2', {
+				autoplay: true,
+				pagination: {
+					el: '.swiper-pagination',
+					clickable :true,
+				}
+			});
+			// 鼠标悬浮广告位
+			$('#da-thumbs > li').each(function () {
+				$(this).hoverdir()
+			});
+			// 网站动态滚动
+			function textSlide(liveNum, a, b) {
+				liveNum.animate({
+					marginLeft: "-360px"
+				}, "slow", function () {
+					liveNum.children().slice(a, b).remove().appendTo(liveNum);
+					liveNum.css({
+						marginLeft: 0
+					})
+				})
+			}
+			// 网站动态轮播
+			var applyLive = $(".app_live ul");
+			var myInt;
+			$('.app_live').hover(function() {
+				clearInterval(myInt);
+			}, function() {
+				myInt = setInterval(function () {
+					textSlide(applyLive, 0, 1)
+				}, 3000);
+			}).trigger("mouseleave")
+		})
+	})
+	var app = new Vue({
+		el: '#app',
+		data: {
+			isIe:false,
+			regularMobile: /^13[0-9]{9}$|14[0-9]{9}$|15[0-9]{9}$|18[0-9]{9}$|17[0-9]{9}$|16[0-9]{9}$|19[0-9]{9}$/,
+			loginUtype: 0,
+			username: '',
+			password: '',
+			mobile: '',
+			code: '',
+			formUtype: 1,
+			statAfterLogin: {},
+			loginByMobile: false,
+			sendSmsBtnDisabled: false,
+			sendSmsBtnText: '获取验证码',
+			sendSmsTimer: '',
+			sendSmsInterval: 60,
+			captcha_open: 0,
+			captcha_type: '',
+			showPictureCaptcha: false,
+			captchaForm: {
+				code: ''
+			},
+			captchaRules: {
+				code: [
+					{ required: true, message: '请输入验证码', trigger: 'blur' }
+				],
+			},
+			secret_str: '',
+			catpchaSrc: '',
+			pictureCaptchaCallback: '',
+			guideQrcode:'',
+			showGuide:false,
+			articleCategory: 3,
+			sendSmsLimit:false,
+			wechat_login_open:0,
+			scan: false,
+    },
+		created: function () {
+			this.wechat_login_open = parseInt("1")
+			this.account_qqlogin_open = parseInt("0")
+			this.getUserInfo()
+			this.captcha_open = captcha_open
+			this.captcha_type = captcha_type
+			var guide_qrcode = ""
+			if(guide_qrcode==''){
+				this.guideQrcode = qscms.apiUrl + qscms.apiList.qrcode + "?type=normal&url=https://www.ynhr.com/m/"
+			}else{
+				this.guideQrcode = guide_qrcode
+			}
+            if(navigator.userAgent.indexOf('Trident')>-1){
+				this.isIe = true
+			}
+		},
+		methods: {
+			showScan(){
+				let that = this
+				this.scan = !this.scan
+				if(this.scan===true){
+					new window.WxLogin({
+						id:"wxlogin",
+						appid: 'wx55c38123db01e17e',
+						scope: "snsapi_login",
+						redirect_uri: location.href,
+						state: "",
+						style: "",
+						href: "data:text/css;base64,LmxvZ2luUGFuZWwgewogICAgd2lkdGg6IDIyNnB4OwogICAgcGFkZGluZy10b3A6IDMxcHg7Cn0KLmltcG93ZXJCb3ggLnFyY29kZSB7CiAgd2lkdGg6IDEyMHB4Owp9Ci5pbXBvd2VyQm94IC5pbmZvIHsKICB3aWR0aDogMjAwcHg7Cn0KLmltcG93ZXJCb3ggLnN0YXR1cyB7CiAgdGV4dC1hbGlnbjogY2VudGVyOwp9Cgo="
+					});
+				}
+			},
+			qqLogin:function(){
+				location.href = qscms.locationList.oauthQq
+			},
+			handlerMemberCenter: function (utype) {
+                if (utype == 1) {
+                    location.href = qscms.locationList.indexCompany
+                } else {
+                    location.href = qscms.locationList.indexPersonal
+                }
+            },
+			getUserInfo: function () {
+				var that = this
+				httpget(qscms.apiList.userinfo).then(function (res) {
+					if (res.data.login === true) {
+						that.loginUtype = res.data.userinfo.utype
+						that.getStatAfterLogin()
+						that.showGuide = false
+					}else{
+						var guide_open = "0"
+						if(guide_open=='1'){
+							that.showGuide = true
+						}
+					}
+				}).catch(function () { })
+			},
+			getStatAfterLogin: function () {
+				var that = this
+				httpget(qscms.apiList.statAfterLogin).then(function (res) {
+					that.statAfterLogin = res.data
+				}).catch(function () { })
+			},
+			handlerChangeUtype: function () {
+				this.formUtype = this.formUtype == 1 ? 2 : 1
+			},
+			handlerChangeArticleCategory: function(cid){
+                this.articleCategory = cid
+            },
+			// 发送验证码
+			sendSms: function () {
+				var that = this
+				if (that.sendSmsBtnDisabled === true) {
+					return false
+				}
+				if (!that.mobile) {
+					that.$message.error('请输入手机号')
+					return false
+				}
+				if (!that.regularMobile.test(that.mobile)) {
+					that.$message.error('手机号格式不正确')
+					return false
+				}
+				if (that.captcha_open == 1) {
+					if (that.captcha_type == 'tencent') {
+						var captchaWindow = new TencentCaptcha('', function (res) {
+							that.doSendSms(res)
+						});
+						captchaWindow.show()
+					} else if (that.captcha_type == 'vaptcha') {
+						vaptcha({
+							vid: "", // 验证单元id
+							type: "invisible", // 显示类型 隐藏式
+							scene: 0, // 场景值 默认0
+							offline_server: "", //离线模式服务端地址，若尚未配置离线模式，请填写任意地址即可。
+						}).then(function (vaptchaObj) {
+							obj = vaptchaObj; //将VAPTCHA验证实例保存到局部变量中
+							//获取token的方式二：
+							vaptchaObj.listen("pass", function () {
+								that.doSendSms({ code: vaptchaObj.getToken() })
+							});
+							//关闭验证弹窗时触发
+							vaptchaObj.listen("close", function () {
+								//验证弹窗关闭触发
+							});
+							obj.validate();
+						});
+					} else {
+						that.showPictureCaptcha = true
+						that.pictureCaptchaCallback = 'doSendSms'
+					}
+				} else {
+					that.doSendSms(null)
+				}
+			},
+			//zdq 短信验证码重复发送修改
+			doSendSms: function (captcha) {
+				var that = this
+				if(that.sendSmsLimit){
+					return false
+				}
+				that.sendSmsLimit = true
+				httppost(qscms.apiList.getLoginCode, { mobile: that.mobile, utype: that.formUtype, captcha: captcha }).then(function (res) {
+					that.sendSmsLimit = false
+					that.$message({
+						type: 'success',
+						message: '验证码发送成功'
+					})
+					that.sendSmsTimer = setInterval(function () {
+						if (that.sendSmsInterval === 0) {
+							that.sendSmsBtnDisabled = false
+							that.sendSmsBtnText = '获取验证码'
+							that.sendSmsInterval = 60
+							clearInterval(that.sendSmsTimer)
+						} else {
+							that.sendSmsBtnDisabled = true
+							that.sendSmsBtnText = '重发 ' + that.sendSmsInterval + ' 秒'
+							that.sendSmsInterval--
+						}
+					}, 1000)
+				}).catch(function () {
+					that.sendSmsLimit = false
+				})
+			},
+			doLogin: function () {
+				var that = this
+				if (that.loginByMobile) {
+					if (!that.mobile) {
+						that.$message.error('请输入手机号')
+						return false
+					}
+					if (!that.regularMobile.test(that.mobile)) {
+						that.$message.error('手机号格式不正确')
+						return false
+					}
+					if (!that.code) {
+						that.$message.error('请输入验证码')
+						return false
+					}
+					var data = {
+						mobile: that.mobile
+					}
+					httpget(qscms.apiList.loginByCode, data).then(function (check_res) {
+						var setShow = false
+						if (check_res.data == 1) {
+							setShow = true
+						}
+						if (setShow) {
+							if (that.captcha_type == 'tencent') {
+								var captchaWindow = new TencentCaptcha('', function (res) {
+									that.doRequestLoginByCode(res)
+								});
+								captchaWindow.show()
+							} else if (that.captcha_type == 'vaptcha') {
+								vaptcha({
+									vid: "", // 验证单元id
+									type: "invisible", // 显示类型 隐藏式
+									scene: 0, // 场景值 默认0
+									offline_server: "", //离线模式服务端地址，若尚未配置离线模式，请填写任意地址即可。
+								}).then(function (vaptchaObj) {
+									obj = vaptchaObj; //将VAPTCHA验证实例保存到局部变量中
+									//获取token的方式二：
+									vaptchaObj.listen("pass", function () {
+										that.doRequestLoginByCode({ code: vaptchaObj.getToken() })
+									});
+									//关闭验证弹窗时触发
+									vaptchaObj.listen("close", function () {
+										//验证弹窗关闭触发
+									});
+									obj.validate();
+								});
+							} else {
+								that.showPictureCaptcha = true
+								that.pictureCaptchaCallback = 'doRequestLoginByCode'
+							}
+						} else {
+							that.doRequestLoginByCode(null)
+						}
+					}).catch(function () { })
+
+				} else {
+					if (!that.username) {
+						that.$message.error('请输入手机号/用户名/邮箱')
+						return false
+					}
+					if (!that.password) {
+						that.$message.error('请输入密码')
+						return false
+					}
+					var data = {
+						username: that.username
+					}
+					httpget(qscms.apiList.loginByPwd, data).then(function (check_res) {
+						var setShow = false
+						if (check_res.data == 1) {
+							setShow = true
+						}
+						if (setShow) {
+							if (that.captcha_type == 'tencent') {
+								var captchaWindow = new TencentCaptcha('', function (res) {
+									that.doRequestLoginByPwd(res)
+								});
+								captchaWindow.show()
+							} else if (that.captcha_type == 'vaptcha') {
+								vaptcha({
+									vid: "", // 验证单元id
+									type: "invisible", // 显示类型 隐藏式
+									scene: 0, // 场景值 默认0
+									offline_server: "", //离线模式服务端地址，若尚未配置离线模式，请填写任意地址即可。
+								}).then(function (vaptchaObj) {
+									obj = vaptchaObj; //将VAPTCHA验证实例保存到局部变量中
+									//获取token的方式二：
+									vaptchaObj.listen("pass", function () {
+										that.doRequestLoginByPwd({ code: vaptchaObj.getToken() })
+									});
+									//关闭验证弹窗时触发
+									vaptchaObj.listen("close", function () {
+										//验证弹窗关闭触发
+									});
+									obj.validate();
+								});
+							} else {
+								that.showPictureCaptcha = true
+								that.pictureCaptchaCallback = 'doRequestLoginByPwd'
+							}
+						} else {
+							that.doRequestLoginByPwd(null)
+						}
+					}).catch(function () { })
+				}
+			},
+			doRequestLoginByPwd: function (captcha) {
+				var that = this
+				var data = {
+					username: that.username,
+					password: that.password,
+					utype: that.formUtype,
+					captcha: captcha
+				}
+				httppost(qscms.apiList.loginByPwd, data).then(function (res) {
+					var visitor = {
+						utype: res.data.utype,
+						token: res.data.token,
+						mobile: res.data.mobile,
+						userIminfo: res.data.user_iminfo
+					}
+					Cookies.set('qscms_visitor', JSON.stringify(visitor), { expires: 7 });
+					window.location.reload()
+				}).catch(function () { })
+			},
+			doRequestLoginByCode: function (captcha) {
+				var that = this
+				var data = {
+					mobile: that.mobile,
+					code: that.code,
+					utype: that.formUtype,
+					captcha: captcha
+				}
+				httppost(qscms.apiList.loginByCode, data).then(function (res) {
+					var visitor = {
+						utype: res.data.utype,
+						token: res.data.token,
+						mobile: res.data.mobile,
+						userIminfo: res.data.user_iminfo
+					}
+					Cookies.set('qscms_visitor', JSON.stringify(visitor), { expires: 7 });
+					window.location.reload()
+				}).catch(function () { })
+			},
+			handlerCompanyJobApplyList: function () {
+				location.href = qscms.locationList.companyJobApplyList
+			},
+			handlerPersonalJobApplyList: function () {
+				location.href = qscms.locationList.personalJobApplyList
+			},
+			handlerCompanyInterviewList: function () {
+				location.href = qscms.locationList.companyInterviewList
+			},
+			handlerPersonalInterviewList: function () {
+				location.href = qscms.locationList.personalInterviewList
+			},
+			handlerCompanyViewList: function () {
+				location.href = qscms.locationList.companyViewList
+			},
+			handlerPersonalViewList: function () {
+				location.href = qscms.locationList.personalViewList
+			},
+			handlerCompanyJoblist: function () {
+				location.href = qscms.locationList.companyJoblist
+			},
+			handlerCompanyService: function () {
+				location.href = qscms.locationList.companyService
+			},
+			handlerResumeIndex: function () {
+				location.href = qscms.locationList.personalResume
+			},
+			handlerPersonalRecommend: function () {
+				location.href = qscms.locationList.recommendJob
+			},
+			handlerRefreshJob: function () {
+				var that = this
+				this.$confirm('确定刷新所有发布中的职位吗？', '系统提示', {
+					type: 'warning'
+				})
+					.then(function () {
+						httppost(qscms.apiList.companyJobRefreshBatch, {}).then(function (res) {
+							if (res.data.done === 0) {
+								that.$confirm(res.message, '系统提示', { type: 'warning' })
+									.then(function () {
+										location.href = qscms.locationList.companyJoblist
+									})
+									.catch(function () { })
+								return false
+							} else {
+								that.$message({ type: 'success', message: res.message })
+							}
+						}).catch(function () { })
+					})
+					.catch(function () { })
+			},
+			handlerRefreshResume: function () {
+				var that = this
+				httppost(qscms.apiList.resumeRefresh).then(function (res) {
+					if (parseInt(res.code) === 200) {
+						that.$message({ type: 'success', message: res.message })
+					} else {
+						that.$message.error(res.message)
+					}
+				}).catch(function () { })
+			},
+			handlerMemberCenter: function (utype) {
+				if (utype == 1) {
+					location.href = qscms.locationList.indexCompany
+				} else {
+					location.href = qscms.locationList.indexPersonal
+				}
+			},
+			handlerRegCompany: function () {
+				if (parseInt("0") === 1) {
+					this.$message.error('网站已关闭会员注册')
+					return false
+				} else {
+					location.href = qscms.locationList.regCompany
+				}
+			},
+			handlerForget: function (utype) {
+				var url = qscms.locationList.forget
+				url = url.replace('1', utype)
+				location.href = url
+			},
+			handlerReg: function () {
+				if (parseInt("0") === 1){
+					this.$message.error('网站已关闭会员注册')
+					return false
+				} else {
+					//进入模板首页注册时，先进选身份的注册页
+					location.href = qscms.locationList.reg
+				}
+			},
+			changeImg: function () {
+				var that = this
+				httpget(qscms.apiList.captchaPicture, {})
+					.then(function (res) {
+						that.secret_str = res.data.secret_str
+						that.catpchaSrc = res.data.src
+					})
+					.catch(function () { })
+			},
+			pictureCaptchaOpened: function () {
+				this.changeImg()
+			},
+			submitPictureCaptcha: function () {
+				var that = this
+				console.log(this.captchaForm)
+				that.$refs.captchaForm.validate(function (valid) {
+					if (valid) {
+						that.showPictureCaptcha = false
+						that[that.pictureCaptchaCallback]({ code: that.captchaForm.code, secret_str: that.secret_str })
+						that.captchaForm.code = ''
+					} else {
+						that.captchaForm.code = ''
+						return false;
+					}
+				});
+			}
+		}
+	})
+</script>
+<style>
+	body {/*filter: progid:DXImageTransform.Microsoft.BasicImage(grayscale=1);-webkit-filter: grayscale(100%);*/}
+</style>
+		<!-- footer -->
+		<div class="indexFooter_wrapper" id="footerContent">
+    <div class="indexFooter clearfix">
+        <div class="clearfix float">
+            <div class="float clearfix">
+                <ul class="footer_list  float">
+                    <li class="fc">个人</li>
+                    <li><a href="javascript:;" @click="handlerResumeIndex">登记简历</a></li>
+                    <li><a href="javascript:;" @click="handlerPersonalJobApplyList">求职管理</a></li>
+                    <li><a href="https://www.ynhr.com/job.html">最新职位</a></li>
+                    <li><a href="https://www.ynhr.com/company.html">企业信息</a></li>
+                </ul>
+                
+                <ul class="footer_list float">
+                    <li class="fc">企业</li>
+                    <li><a href="javascript:;" @click="handlerCompanyIndex">企业入驻</a></li>
+                    <li><a href="javascript:;" @click="handlerAddJob">发布招聘</a></li>
+                    <li><a href="javascript:;" @click="handlerCompanyService">会员服务</a></li>
+                    <li><a href="javascript:;" @click="handlerCompanyJobApplyList">招聘管理</a></li>
+                </ul>
+                
+                                <ul class="footer_list float">
+                    <li class="fc">关于</li>
+                                        <li><a target="_self" href="https://www.ynhr.com/explain/1.html">网站介绍</a></li>
+                                        <li><a target="_self" href="https://www.ynhr.com/explain/2.html">部门设置</a></li>
+                                        <li><a target="_self" href="https://www.ynhr.com/explain/3.html">法律申明</a></li>
+                                        <li><a target="_self" href="https://www.ynhr.com/explain/5.html">联系我们</a></li>
+                                    </ul>
+                
+                                <ul class="footer_list float">
+                	<li class="fc">热门栏目</li>
+                	<li><a href="https://www.ynhr.com/article/id/3.html">单位公开招聘信息</a></li>
+                	<li><a href="https://www.ynhr.com/article/id/2.html">热点关注</a></li>
+                	<li><a href="https://www.ynhr.com/article.html">综合资讯</a></li>
+                	<li><a href="https://www.ynhr.com/job.html">最新职位</a></li>
+                	<!--
+                    <li class="fc">帮助</li>
+                                        <li><a href="https://www.ynhr.com/help/id/1.html">常见问题</a></li>
+                                        <li><a href="https://www.ynhr.com/help/id/9.html">常见问题</a></li>
+                                        <li><a href="https://www.ynhr.com/help/id/16.html">会员服务</a></li>
+                                        <li><a href="https://www.ynhr.com/help/id/17.html">招聘会</a></li>
+                                        -->
+                </ul>
+            </div>
+            <div class="code_box float clearfix">
+                <div class="float code1">
+                    <p>微信公众号</p>
+                    <div class="img">
+                        <img class="codeImg" class="codeImg" src="/MMediaFs/files/20230306/8451370100daa8104eec98ec02464a46.jpg" />
+                    </div>
+                </div>
+                <div class="float code2">
+                    <P>手机微信版</P>
+                    <div class="img1">
+                        <img v-cloak class="codeImg" class="codeImg" :src="mobileQrcode" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_contactType">
+            <p class="contact_title">联系电话</p>
+            <div class="contact_tel">
+                <img src="/assets/images/contact_icon.png" >
+                <span>0871-6361 1611<br/><span style="margin-left:90px;">6362 0161</span></span> 
+            </div>
+            <p class="job_time">服务时间：工作日</p>
+            <p class="job_QQ">客服QQ：<a target="_blank" href="http://wpa.qq.com/msgrd?v=3&uin=&site=在线客服&menu=yes"></a></p>
+        </div>
+    </div>
+    
+    <div class="indexFooter_nav_con">
+        <ul class="indexFooter_nav clearfix">
+            <li><a href="https://www.ynhr.com/">网站首页</a></li>
+                    </ul>
+    </div>
+    <div class="footer_text1">
+        <span class="address">联系地址：云南省昆明市人民中路170号云南人才市场1楼服务大厅</span>
+    </div>
+    <div class="footer_text2">
+        <!-- ICP -->
+                    <span>
+                网站备案：
+                <a target="_blank" href="https://beian.miit.gov.cn/">
+                    滇ICP备05002163号-1                </a>
+            </span>
+                <!-- 公网安备 -->
+                    <span class="security">
+                公网安备：
+                <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=53010202000402">
+                    滇公网安备 53010202000402号                </a>
+            </span>
+                <!-- 人力服务许可证 -->
+                    <span>
+                人力资源服务许可证：
+                                    <a target="_blank" href="https://www.ynhr.com/MMediaFs/files/20250728/01718f4c14f6e4bd4259487823f1339f.jpg">
+                                                    （云）人服证字〔2005〕第0000000111号                    </a>
+                            </span>
+                <!-- 营业执照 -->
+                <!-- ICP许可证 -->
+            </div>
+    <div class="footer_text3">
+        <span>Copyright @YNHR.COM All Right Reserved </span>
+        <!-- 第三方统计代码 -->
+            </div>
+    <!--右侧固定漂浮栏-->
+        <!--返回顶部-->
+    <div class="right_fixed_back_top" v-if="backTopFlag" @click="backTop">顶部</div>
+</div>
+<script> 
+	var app = new Vue({
+        el: '#footerContent',
+        data:{
+            mobileQrcode:'',
+            backTopFlag: false,
+            scrollTop: 0,
+            mobileList:[],
+            qqList:[],
+            weixinList:[],
+        },
+        created:function(){
+            this.getServiceOl()
+            this.mobileQrcode = qscms.apiUrl + qscms.apiList.qrcode + "?type=normal&url=https://www.ynhr.com/mobile"
+        },
+        mounted:function () {
+            window.addEventListener('scroll', this.scrollToTop)
+        },
+        destroyed:function () {
+            window.removeEventListener('scroll', this.scrollToTop)
+        },
+        methods:{
+            wakeupQq:function(qq){
+                if(qq){
+                    window.open('http://wpa.qq.com/msgrd?v=3&uin='+qq+'&site=在线客服&menu=yes')
+                }
+            },
+            getServiceOl:function() {
+                var that = this
+                httpget(qscms.apiList.serviceOl).then(function (res) {
+                 that.mobileList = res.data.mobile
+                 that.qqList = res.data.qq
+                 that.weixinList = res.data.weixin
+                }).catch(function () { })
+            },
+            // 点击图片回到顶部方法，加计时器是为了过渡顺滑
+            backTop:function() {
+                var that = this
+                var timer = setInterval(function(){
+                var ispeed = Math.floor(-that.scrollTop / 5)
+                document.documentElement.scrollTop = document.body.scrollTop = that.scrollTop + ispeed
+                if (that.scrollTop === 0) {
+                    clearInterval(timer)
+                }
+                }, 16)
+            },
+            // 为了计算距离顶部的高度，当高度大于60显示回顶部图标，小于60则隐藏
+            scrollToTop:function() {
+                var that = this
+                that.scrollTop = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop
+                that.backTopFlag = that.scrollTop > 60;
+            },
+            handlerResumeIndex:function(){
+                location.href = qscms.locationList.personalResume
+            },
+            handlerPersonalJobApplyList:function(){
+                location.href = qscms.locationList.personalJobApplyList
+            },
+            handlerCompanyIndex:function(){
+                location.href = qscms.locationList.indexCompany
+            },
+            handlerAddJob:function(){
+                httpget(qscms.apiList.companyCheckJobaddNum, {}).then(function(res){
+                    if (res.data.enable_addjob_num <= 0) {
+                        this.$confirm('您当前是' +
+                            res.data.setmeal_name +
+                            '，当前可发布职位数为0，建议您立即升级套餐或将暂时不招聘的职位设为关闭！','系统提示',{
+                            confirmButtonText: '升级套餐',
+                            type: 'warning'
+                        })
+                        .then(function(){
+                            location.href = qscms.locationList.companySetmealAdd
+                        })
+                        .catch(function(){})
+                        return false
+                    } else {
+                        location.href = qscms.locationList.companyJobAdd
+                    }
+                }).catch(function(){})
+            },
+            handlerCompanyService:function(){
+                location.href = qscms.locationList.companyService
+            },
+            handlerCompanyJobApplyList:function(){
+                location.href = qscms.locationList.companyJobApplyList
+            },
+        }
+    })
+</script>
+	</div>
+</body>
+
+</html>

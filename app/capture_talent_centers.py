@@ -87,9 +87,12 @@ def parse_html(document: str, source: dict[str, Any]) -> tuple[list[dict[str, st
         title_node = node.css_first(source["title_selector"]) if source.get("title_selector") else a
         if a is None or title_node is None:
             continue
-        title = " ".join((title_node.attributes.get("title") or title_node.text(strip=True)).split())
+        title_value = title_node.text(strip=True) if source.get("title_from_text") else title_node.attributes.get("title") or title_node.text(strip=True)
+        title = " ".join(title_value.split())
         date_node = node.css_first(source["date_selector"]) if source.get("date_selector") else node
-        date_text = date_node.text(separator=" ", strip=True) if date_node else ""
+        date_text = (date_node.attributes.get(source["date_attribute"], "") if source.get("date_attribute") else date_node.text(separator=" ", strip=True)) if date_node else ""
+        if source.get("date_prefix"):
+            date_text = date_text.partition(source["date_prefix"])[2]
         if source.get("adapter") == "shanghai" and date_node:
             parts = date_text.split()
             date_text = f"{parts[-1]}/{parts[0]}" if len(parts) == 2 else ""
@@ -148,12 +151,18 @@ def route(row: dict[str, str], source: dict[str, Any], today: date, days: int) -
     kind, company_type = classify_purchased_row({"company_name": company, "position": title})
     if source.get("route") == "gongkao":
         kind = "公考"
-    if re.search(r"(?:中学|小学|幼儿园|学校|气象部门|教育系统|人才服务中心|人才交流中心)", title) and not re.search(r"有限公司|集团公司", title):
+    if re.search(r"(?:中学|小学|幼儿园|学校|气象部门|教育系统|人才服务中心|人才交流中心|消防救援局)", title) and not re.search(r"有限公司|集团公司", title):
         kind = "公考"
     if re.search(r"大学|学院|医院|直属事业单位|机关单位|编外人员|事业编制", title) and not re.search(r"有限公司|有限责任公司|集团公司", title):
         kind = "公考"
     if re.search(r"考试录用.{0,15}公务员|公务员.{0,10}(?:考录|录用|遴选|选调)", title):
         kind = "公考"
+    if source.get("priority_only") and kind != "公考" and not re.search(
+        r"校园招聘|校招|应届|毕业生|20\d{2}届|国有企业|国有独资|国有控股|央企|国企|中央企业", title
+    ):
+        # Confirmed scope for subsequent sources. A company/group name alone
+        # is not evidence of state ownership. Earlier feeds are not reclassified.
+        return None
     from app.pipeline.gongkao_classify import detail_category
     category = detail_category({"title": title})
     parsed = urlsplit(url)
