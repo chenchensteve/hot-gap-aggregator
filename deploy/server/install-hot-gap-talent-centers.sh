@@ -31,6 +31,7 @@ for name, digest in expected.items():
     allowed = {digest}
     if name == 'app/pipeline/gongkao_filter.py':
         allowed.add('80bb87e033726c887d352b36627e5e6a9d5e760b992aefd375454631a036d809')
+        allowed.add('44a0bc95ad7f634f08a9a1e5429f1339e63c0dd0cb590ea3edbb8d66b8b84790')
     if hashlib.sha256(actual.encode()).hexdigest() not in allowed and actual != staged:
         raise SystemExit('Production file changed; refusing overwrite: ' + name)
 PY

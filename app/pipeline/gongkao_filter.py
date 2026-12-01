@@ -66,6 +66,7 @@ OFFICIAL_HOSTS = {
     "www.jobhb.com", "www.jlrc.com.cn", "www.hnrcsc.com",
     "www.nmrc.com.cn",
     "rc114.com", "www.rc114.com", "www.gzrc.com.cn",
+    "scpta.com.cn", "www.scpta.com.cn",
 }
 
 

@@ -143,6 +143,14 @@ def test_public_nonstaff_post_is_not_mistaken_for_enterprise_recruitment():
     assert assess_gongkao(row, profile="feishu").action == "keep"
 
 
+def test_chengdu_official_sichuan_exam_link_is_not_dropped_as_unverified():
+    config = source("chengdu")
+    rows, _ = parse_html((FIXTURES / config["fixture"]).read_text(encoding="utf-8"), config)
+    original = next(r for r in rows if "scpta.com.cn" in r["url"])
+    item = route(original, config, TODAY, 30)
+    assert item is not None and assess_gongkao(item, profile="feishu").action == "keep"
+
+
 @pytest.mark.parametrize("title", ["2027年度内蒙古自治区机关考试录用公务员公告", "内蒙古自治区人民政府办公厅所属事业单位竞争性比选工作人员的公告"])
 def test_non_recruit_wording_is_still_an_open_recruitment(title):
     row = route({"title": title, "url": "https://www.nmrc.com.cn/Home/News?articleId=test", "published_at": "2026-11-30"}, source("neimenggu"), TODAY, 30)
