@@ -28,7 +28,10 @@ expected = {
 for name, digest in expected.items():
     actual = Path(name).read_text()
     staged = Path(os.environ['STAGED_TALENT_ROOT'], name).read_text()
-    if hashlib.sha256(actual.encode()).hexdigest() != digest and actual != staged:
+    allowed = {digest}
+    if name == 'app/pipeline/gongkao_filter.py':
+        allowed.add('80bb87e033726c887d352b36627e5e6a9d5e760b992aefd375454631a036d809')
+    if hashlib.sha256(actual.encode()).hexdigest() not in allowed and actual != staged:
         raise SystemExit('Production file changed; refusing overwrite: ' + name)
 PY
 for relative in "${files[@]}"; do

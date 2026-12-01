@@ -130,7 +130,7 @@ def json_rows(payload: Any, source: dict[str, Any]) -> list[dict[str, str]]:
             stamp = datetime.fromtimestamp(stamp / 1000 if stamp > 10_000_000_000 else stamp, CHINA_TZ).date().isoformat()
         rows.append({"title": str(record.get(fields["title"]) or ""),
             "url": str(record.get(source.get("external_link_field", "")) or "") or source["link_template"].format(value=record[fields["id"]]),
-            "published_at": str(stamp or "")})
+            "published_at": str(stamp or ""), "detail_id": str(record[fields["id"]])})
     return rows
 
 
@@ -150,7 +150,7 @@ def route(row: dict[str, str], source: dict[str, Any], today: date, days: int) -
         kind = "公考"
     if re.search(r"(?:中学|小学|幼儿园|学校|气象部门|教育系统|人才服务中心|人才交流中心)", title) and not re.search(r"有限公司|集团公司", title):
         kind = "公考"
-    if re.search(r"大学|学院|医院|直属事业单位|机关单位", title) and not re.search(r"有限公司|有限责任公司|集团公司", title):
+    if re.search(r"大学|学院|医院|直属事业单位|机关单位|编外人员|事业编制", title) and not re.search(r"有限公司|有限责任公司|集团公司", title):
         kind = "公考"
     parsed = urlsplit(url)
     identity = urlunsplit(("", parsed.netloc.lower(), parsed.path, urlencode([
@@ -205,7 +205,12 @@ class TalentCapture:
                             count = len(batch)
                         elif source.get("adapter") == "json":
                             params = {**source.get("params", {}), source.get("page_param", "pageIndex"): page}
-                            response = await client.post(source["api_url"], json=source["json_body"]) if source.get("json_body") else await client.get(source["api_url"], params=params)
+                            if source.get("json_body"):
+                                response = await client.post(source["api_url"], json=source["json_body"])
+                            elif source.get("form_body"):
+                                response = await client.post(source["api_url"], data=params)
+                            else:
+                                response = await client.get(source["api_url"], params=params)
                             response.raise_for_status()
                             batch = json_rows(response.json(), source)
                             count, total_pages = len(batch), source.get("max_pages", 1)
@@ -248,19 +253,30 @@ class TalentCapture:
                             # Fetch the source's own full publication timestamp.
                             if urlsplit(row["url"]).hostname not in source["detail_hosts"]:
                                 continue
-                            response = await client.get(row["url"])
-                            response.raise_for_status()
-                            node = HTMLParser(decode(response)).css_first(source["detail_date_selector"])
-                            published = as_date(node.text() if node else "")
+                            if source.get("detail_api_url"):
+                                response = await client.post(source["detail_api_url"], data={"ArticleId": row["detail_id"]})
+                                response.raise_for_status()
+                                value = response.json()
+                                for key in source["detail_date_path"].split("."):
+                                    value = value.get(key) if isinstance(value, dict) else None
+                                published = as_date(str(value or ""))
+                            else:
+                                response = await client.get(row["url"])
+                                response.raise_for_status()
+                                node = HTMLParser(decode(response)).css_first(source["detail_date_selector"])
+                                published = as_date(node.text() if node else "")
                             if published:
                                 row["published_at"] = published.isoformat()
                             await asyncio.sleep(0.3)
                         if rows and not any(as_date(r["published_at"]) for r in rows):
                             raise ValueError("detail pages contain no validated publication dates")
                     items = {r["url"]: r for row in rows if (r := route(row, source, self.today, self.days))}
+                    observed_dates = [d for row in rows if (d := as_date(row["published_at"]))]
                     return list(items.values()), {**report, "status": "ok", "count": len(items), "list_rows": raw_count,
                         "pages": pages, "gongkao": sum(r["source"] == "gongkao" for r in items.values()),
-                        "qiuzhao": sum(r["source"] == "jobs" for r in items.values())}
+                        "qiuzhao": sum(r["source"] == "jobs" for r in items.values()),
+                        "oldest_seen": min(observed_dates).isoformat() if observed_dates else None,
+                        "undated_rows": sum(not as_date(row["published_at"]) for row in rows)}
             except Exception as exc:
                 # Never write response bodies, private URLs, cookies or tokens.
                 reason = str(exc) if isinstance(exc, ValueError) else type(exc).__name__

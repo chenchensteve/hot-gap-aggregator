@@ -64,6 +64,8 @@ OFFICIAL_HOSTS = {
     "www.gszhaopin.com", "www.cqrc.net", "www.rc.com.cn",
     "www.scrc168.com", "www.snhrm.com",
     "www.jobhb.com", "www.jlrc.com.cn", "www.hnrcsc.com",
+    "www.nmrc.com.cn",
+    "rc114.com", "www.rc114.com", "www.gzrc.com.cn",
 }
 
 

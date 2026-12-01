@@ -33,7 +33,7 @@ def test_tianjin_real_response_and_public_filter():
     assert all(_gongkao_source(r) == "人才服务中心·天津市人才服务中心" for r in items)
 
 
-@pytest.mark.parametrize("sid,minimum", [("hebei", 4), ("fujian", 4), ("guangxi", 8), ("gansu", 1), ("shanghai", 1), ("chongqing", 4)])
+@pytest.mark.parametrize("sid,minimum", [("hebei", 4), ("fujian", 4), ("guangxi", 8), ("gansu", 1), ("shanghai", 1), ("chongqing", 4), ("chengdu", 10)])
 def test_real_html_dated_records(sid, minimum):
     config = source(sid)
     rows, count = parse_html((FIXTURES / config["fixture"]).read_text(encoding="utf-8"), config)
@@ -135,3 +135,27 @@ def test_directory_is_distinct_from_verified_adapters():
     assert len({r["id"] for r in sources}) == len(sources)
     assert all(s.get("evidence_url") for s in sources)
     assert all(s.get("note") for s in sources if not s["enabled"])
+
+
+def test_public_nonstaff_post_is_not_mistaken_for_enterprise_recruitment():
+    row = route({"title": "金牛：2026年成都市金牛区公开招聘编外人员公告", "url": "https://rc114.com/html/quyu/2026/1116/56591.htm", "published_at": "2026-11-16"}, source("chengdu"), TODAY, 30)
+    assert row["source"] == "gongkao"
+    assert assess_gongkao(row, profile="feishu").action == "keep"
+
+
+@pytest.mark.asyncio
+async def test_neimenggu_month_day_requires_api_detail_full_timestamp():
+    config = source("neimenggu")
+    payload = json.loads((FIXTURES / "neimenggu.json").read_text(encoding="utf-8"))
+    payload["data"] = payload["data"][:1]
+    rows = json_rows(payload, config)
+    assert route(rows[0], config, TODAY, 30) is None
+    def respond(request):
+        if request.url.path.endswith("ArticleDetail"):
+            assert b"ArticleId=" in request.content
+            return httpx.Response(200, json={"data": {"CurrentData": {"AddTime": "2026-12-01 16:31:49"}}})
+        return httpx.Response(200, json=payload)
+    items, report = await TalentCapture(transport=httpx.MockTransport(respond), today=TODAY).source(config)
+    assert report["status"] == "ok" and len(items) == 1
+    assert items[0]["published_at"] == "2026-12-01"
+    assert "消防员岗位" in items[0]["title"]

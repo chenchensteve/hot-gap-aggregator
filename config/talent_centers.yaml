@@ -47,8 +47,28 @@ sources:
   province: 内蒙古
   list_url: https://www.nmrc.com.cn/Home/Index
   evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
-  enabled: false
-  note: 已核验入口；尚无经过日期和链接验证的列表适配器
+  enabled: true
+  adapter: json
+  api_url: https://api.nmrc.com.cn/article/GetArticleListById
+  form_body: true
+  params:
+    ClassifyId: e4e239eb-279a-4a12-91e3-fb7a7a8d03bb
+    PageSize: 50
+  page_param: PageIndex
+  items_path: data
+  fields:
+    title: Title
+    date: Date
+    id: ArticleId
+  link_template: https://www.nmrc.com.cn/Home/News?articleId={value}
+  external_link_field: LinkUrl
+  max_pages: 1
+  detail_fetch: true
+  detail_api_url: https://api.nmrc.com.cn/article/ArticleDetail
+  detail_date_path: data.CurrentData.AddTime
+  detail_hosts:
+  - www.nmrc.com.cn
+  fixture: neimenggu.json
 - id: liaoning
   name: 辽宁省人力资源市场
   province: 辽宁
@@ -234,6 +254,8 @@ sources:
   route: gongkao
   detail_hosts:
   - sydw.gxrc.com
+  page_url: https://sydw.gxrc.com/?pageindex={page}
+  max_pages: 60
 - id: hainan
   name: 海南省公共招聘网
   province: 海南
@@ -279,12 +301,20 @@ sources:
   detail_hosts:
   - www.scrc168.com
 - id: guizhou
-  name: 贵州公共招聘网
+  name: 贵州省人才大市场（贵州人才信息网）
   province: 贵州
-  list_url: https://gzggzpw.gzsrs.cn/app/graduates/graduates.shtml
-  evidence_url: https://jdjyw.jlu.edu.cn/portal/article/details?id=efdb8013c973453fb1df03ac1a2e6cb2
-  enabled: false
-  note: HTTP 404
+  list_url: https://www.gzrc.com.cn/channel/article/news/list?typeid=1&news_from=new_page
+  evidence_url: https://www.gzrc.com.cn/
+  enabled: true
+  item_selector: .p-notice-list li
+  title_selector: a
+  link_selector: a
+  date_selector: .no-publication-date-in-list
+  detail_fetch: true
+  detail_date_selector: p.read-num
+  detail_hosts:
+  - www.gzrc.com.cn
+  fixture: guizhou.html
 - id: yunnan
   name: 云南人才市场
   province: 云南
@@ -460,3 +490,17 @@ sources:
   evidence_url: https://chinajob.mohrss.gov.cn/zbzl/zdhd/kzsxh/ggjyfwjg/
   enabled: false
   note: 官方目录列出的地市入口；尚待验证真实招聘列表和日期字段，不计入已接入数量
+- id: chengdu
+  name: 成都市人才服务中心（成都人才网）
+  province: 四川
+  city: 成都
+  list_url: https://www.rc114.com/
+  evidence_url: https://www.rc114.com/site/aboutus.aspx
+  enabled: true
+  item_selector: a.news-item
+  title_selector: .item-title
+  date_selector: .item-time
+  detail_hosts:
+  - rc114.com
+  - www.rc114.com
+  fixture: chengdu.html
