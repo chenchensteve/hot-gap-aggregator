@@ -26,6 +26,16 @@ def _text(value: object) -> str:
     return str(value or "").strip()
 
 
+def _consume_source_items(feeds: list[dict[str, Any]]):
+    """Release local source rows as dedup takes its own immutable copy."""
+    for feed in feeds:
+        rows = feed.pop("items")
+        for index in range(len(rows)):
+            row = rows[index]
+            rows[index] = None
+            yield row
+
+
 def _first(*values: object) -> str:
     return next((text for value in values if (text := _text(value))), "")
 
@@ -281,14 +291,13 @@ def write_qiuzhao(data_dir: str | Path) -> dict[str, Any]:
     }
     routed_destination = target / "purchased_gongkao.json"
     routed_temporary = routed_destination.with_suffix(".json.tmp")
-    routed_temporary.write_text(
-        json.dumps(routed_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
+    with routed_temporary.open("w", encoding="utf-8") as handle:
+        json.dump(routed_payload, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
     routed_temporary.replace(routed_destination)
     if not inputs:
         raise FileNotFoundError(f"No qiuzhao source found under {target}")
-    candidates = [row for feed in inputs for row in feed["items"]]
-    items, dedup_report = deduplicate_qiuzhao_items(candidates)
+    items, dedup_report = deduplicate_qiuzhao_items(_consume_source_items(inputs))
     output = {
         "generated_at": next((feed.get("generated_at") for feed in inputs if feed.get("generated_at")), None),
         "source": "qiuzhao",
@@ -315,12 +324,18 @@ def write_qiuzhao(data_dir: str | Path) -> dict[str, Any]:
     }
     destination = target / "qiuzhao.json"
     temporary = destination.with_suffix(".json.tmp")
-    temporary.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    with temporary.open("w", encoding="utf-8") as handle:
+        json.dump(output, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
     temporary.replace(destination)
     return output
 
 
 def main() -> int:
+    from app.resource_guard import production_cli_guard
+    guarded = production_cli_guard('export_qiuzhao')
+    if guarded is not None:
+        return guarded
     load_dotenv()
     parser = argparse.ArgumentParser(description="Create qiuzhao.json from the published jobs feed")
     parser.add_argument("--data-dir", default=os.getenv("SITE_DATA_DIR", "/var/www/hot-gap/data"))

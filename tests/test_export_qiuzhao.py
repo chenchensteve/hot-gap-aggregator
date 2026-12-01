@@ -1,12 +1,32 @@
 from __future__ import annotations
 
 import json
+import pytest
 
 from app.export_qiuzhao import (
     normalize_jobs_payload,
     normalize_snapshot_payload,
     write_qiuzhao,
 )
+
+
+def test_interrupted_stream_write_preserves_last_published_snapshot(tmp_path, monkeypatch):
+    import app.export_qiuzhao as module
+    (tmp_path / 'jobs.json').write_text(json.dumps({'items': [{
+        'title': '研发工程师', 'url': 'https://example.com/1', 'extra': {'company': '示例科技'},
+    }]}), encoding='utf-8')
+    destination = tmp_path / 'qiuzhao.json'
+    destination.write_text('{"previous":true}', encoding='utf-8')
+    dump = module.json.dump
+    def interrupted(value, stream, **kwargs):
+        if value.get('source') == 'qiuzhao':
+            stream.write('{"partial":')
+            raise OSError('simulated disk failure')
+        return dump(value, stream, **kwargs)
+    monkeypatch.setattr(module.json, 'dump', interrupted)
+    with pytest.raises(OSError):
+        write_qiuzhao(tmp_path)
+    assert destination.read_text(encoding='utf-8') == '{"previous":true}'
 
 
 def test_normalize_jobs_payload_preserves_known_fields_without_inventing_deadline() -> None:

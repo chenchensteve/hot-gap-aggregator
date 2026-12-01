@@ -3,6 +3,28 @@ from __future__ import annotations
 from app.pipeline.qiuzhao_dedup import deduplicate_qiuzhao_items
 
 
+def test_source_generator_is_consumed_incrementally_and_originals_stay_unchanged(monkeypatch):
+    import copy
+    import app.pipeline.qiuzhao_dedup as module
+    calls = []
+    original_merge = module.merge_qiuzhao_rows
+    def merge(left, right):
+        calls.append(True)
+        return original_merge(left, right)
+    monkeypatch.setattr(module, 'merge_qiuzhao_rows', merge)
+    row = {'company_name': '示例科技', 'position': '软件工程师', 'upstream_source': 'first', 'extra': {'custom': ['a']}}
+    unchanged = copy.deepcopy(row)
+    def source_rows():
+        yield row
+        yield {**row, 'upstream_source': 'second', 'deadline': '2026-12-20'}
+        assert calls  # A complete second deep-copied source pool was not built first.
+        yield {'company_name': '另一家公司', 'position': '设计师', 'upstream_source': 'third'}
+    items, report = deduplicate_qiuzhao_items(source_rows())
+    assert report.input_count == 3 and report.output_count == 2
+    assert items[0]['deadline'] == '2026-12-20'
+    assert row == unchanged
+
+
 def test_exact_cross_source_duplicate_enriches_existing_without_losing_links() -> None:
     existing = {
         "company_name": "某科技有限公司", "position": "算法工程师",

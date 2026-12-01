@@ -8,6 +8,7 @@ import unicodedata
 from collections import defaultdict
 from dataclasses import asdict, dataclass, field
 from difflib import SequenceMatcher
+from functools import lru_cache
 from typing import Any, Iterable, Mapping
 
 from app.pipeline.gongkao_dedup import title_similarity
@@ -45,14 +46,17 @@ def _position_variants(row: Mapping[str, Any]) -> list[str]:
     return variants or [_text(row.get("position"))]
 
 
+@lru_cache(maxsize=4096)
+def _position_pair_similarity(left: str, right: str) -> float:
+    return max(
+        title_similarity(left, right),
+        SequenceMatcher(None, normalize_position(left), normalize_position(right), autojunk=False).ratio(),
+    )
+
+
 def _position_similarity(left: Mapping[str, Any], right: Mapping[str, Any]) -> float:
     return max(
-        max(
-            title_similarity(left_value, right_value),
-            SequenceMatcher(
-                None, normalize_position(left_value), normalize_position(right_value), autojunk=False,
-            ).ratio(),
-        )
+        _position_pair_similarity(left_value, right_value)
         for left_value in _position_variants(left)
         for right_value in _position_variants(right)
     )
@@ -155,11 +159,16 @@ def _candidate_buckets(rows: list[dict[str, Any]]) -> dict[str, list[int]]:
 def deduplicate_qiuzhao_items(
     items: Iterable[Mapping[str, Any]], *, new_origin: str = "shasha_feishu",
 ) -> tuple[list[dict[str, Any]], QiuzhaoDedupReport]:
-    rows = [copy.deepcopy(dict(row)) for row in items]
-    report = QiuzhaoDedupReport(input_count=len(rows))
+    report = QiuzhaoDedupReport()
     output: list[dict[str, Any]] = []
     exact: dict[tuple[str, str], int] = {}
-    for row in rows:
+    origins: set[str] = set()
+    for original in items:
+        # Consume one row at a time: a second complete deep-copied source pool
+        # can exceed S1's batch memory budget before matching even starts.
+        row = copy.deepcopy(dict(original))
+        report.input_count += 1
+        origins.add(_origin(row))
         key = (normalize_company(row.get("company_name")), normalize_position(row.get("position")))
         if key[0] and key[1] and key in exact:
             index = exact[key]
@@ -205,7 +214,7 @@ def deduplicate_qiuzhao_items(
     for row in final:
         origin = _origin(row)
         report.new_by_origin[origin] = report.new_by_origin.get(origin, 0) + 1
-    for origin in {_origin(row) for row in rows}:
+    for origin in origins:
         report.new_by_origin.setdefault(origin, 0)
         report.enriched_by_origin.setdefault(origin, 0)
     report.new_by_origin.setdefault(new_origin, 0)
