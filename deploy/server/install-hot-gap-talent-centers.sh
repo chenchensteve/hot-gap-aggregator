@@ -5,7 +5,7 @@ archive=/home/deploy/hot-gap-talent-centers.tar.gz
 stage=$(mktemp -d /tmp/hot-gap-talent-centers.XXXXXX)
 backup="$project/.deploy-backups/$(date +%Y%m%d-%H%M%S)-before-talent-centers"
 installed=0
-files=(app/capture_talent_centers.py app/export_qiuzhao.py app/export_gongkao.py app/daily_volume.py app/pipeline/gongkao_filter.py config/talent_centers.yaml)
+files=(app/capture_talent_centers.py app/export_qiuzhao.py app/export_gongkao.py app/daily_volume.py app/pipeline/gongkao_filter.py app/sync_feishu.py config/talent_centers.yaml)
 snapshots=(server-talent-gongkao.json server-talent-jobs.json server-talent-status.json)
 exec 9>/run/lock/hot-gap-feishu-sync.lock
 flock -w 300 9
@@ -24,6 +24,7 @@ expected = {
     'app/export_gongkao.py': 'e0615f293857bbbd20160b3778471479b26b0427b69bb011841404c08a65f287',
     'app/daily_volume.py': '813282174a0d8c552d38aa8099d243eb472062a342194d44b80f2beeca8b6e1c',
     'app/pipeline/gongkao_filter.py': '8f9f3d80b64dcd376e6579b55b339326eeef6bf03ff48e8444640f781769b52b',
+    'app/sync_feishu.py': '4acf4e1197d5d220f74c5d6d73f9eb6510ff511bfd354a757d3ea2d54e14b949',
 }
 for name, digest in expected.items():
     actual = Path(name).read_text()

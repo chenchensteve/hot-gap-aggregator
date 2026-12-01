@@ -184,11 +184,18 @@ class FeishuClient:
                 ) from exc
 
             code = int(payload.get("code", 0))
-            if response.status_code in {429, 500, 502, 503, 504} and attempt < 2:
+            rate_limited = response.status_code == 429 or code == 1254290
+            if (rate_limited or response.status_code in {500, 502, 503, 504}) and attempt < 2:
                 last_error = FeishuAPIError(
                     f"transient Feishu error: HTTP {response.status_code}, code={code}"
                 )
-                time.sleep(0.5 * (2**attempt))
+                delay = (5.0 if rate_limited else 0.5) * (2**attempt)
+                if rate_limited:
+                    try:
+                        delay = min(60.0, max(delay, float(response.headers.get("Retry-After", "0"))))
+                    except ValueError:
+                        pass
+                time.sleep(delay)
                 continue
             if response.status_code >= 400 or code != 0:
                 raise FeishuAPIError(

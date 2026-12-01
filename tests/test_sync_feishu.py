@@ -481,6 +481,22 @@ def test_client_caches_token_and_refetches_it_once_after_401() -> None:
     assert calls == {"auth": 2, "records": 3}
 
 
+def test_client_retries_http_200_bitable_rate_limit_and_honors_retry_after() -> None:
+    calls = []
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path.endswith("/tenant_access_token/internal"):
+            return httpx.Response(200, json={"code": 0, "tenant_access_token": "token", "expire": 7200})
+        calls.append(request)
+        if len(calls) == 1:
+            return httpx.Response(200, headers={"Retry-After": "7"}, json={"code": 1254290, "msg": "TooManyRequest"})
+        return httpx.Response(200, json={"code": 0, "data": {"items": [], "has_more": False}})
+    with patch("app.sync_feishu.time.sleep") as sleep:
+        with FeishuClient("app-id", "secret", transport=httpx.MockTransport(handler)) as client:
+            assert client.list_records("base", "table") == []
+    assert len(calls) == 2
+    sleep.assert_called_once_with(7.0)
+
+
 def test_client_lists_and_creates_bitable_tables() -> None:
     create_bodies: list[dict[str, object]] = []
 
