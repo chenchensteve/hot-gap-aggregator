@@ -118,3 +118,37 @@ def consumer_row(row: Mapping[str, Any]) -> dict[str, Any]:
 
 def read_consumer_items(path: Path) -> list[Mapping[str, Any]]:
     return [consumer_row(row) for row in iter_snapshot_items(path)]
+
+
+def iter_mapping_member(path: Path, member: str) -> Iterator[tuple[str, Any]]:
+    """Read one ledger map without a second complete JSON text/dict copy."""
+    with path.open(encoding='utf-8') as handle:
+        reader = _Reader(handle, 65536)
+        reader.expect('{')
+        found = False
+        while reader.peek() != '}':
+            key = reader.value()
+            if not isinstance(key, str):
+                raise ValueError('ledger key must be a string')
+            reader.expect(':')
+            if key == member:
+                if found:
+                    raise ValueError('duplicate ledger member')
+                found = True
+                reader.expect('{')
+                while reader.peek() != '}':
+                    entry_key = reader.value()
+                    if not isinstance(entry_key, str):
+                        raise ValueError('ledger entry key must be a string')
+                    reader.expect(':')
+                    yield entry_key, reader.value()
+                    if reader.peek() != '}':
+                        reader.expect(',')
+                reader.expect('}')
+            else:
+                reader.value()
+            if reader.peek() != '}':
+                reader.expect(',')
+        reader.expect('}')
+        if reader.peek():
+            raise ValueError('unexpected trailing ledger content')

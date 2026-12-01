@@ -50,16 +50,15 @@ def _date(value: object) -> date | None:
 
 
 def load_first_seen(path: str | Path) -> dict[str, date]:
+    from app.snapshot_reader import iter_mapping_member
     try:
-        raw = json.loads(Path(path).read_text(encoding="utf-8"))
+        return {
+            str(key): parsed
+            for key, value in iter_mapping_member(Path(path), 'qiuzhao_first_seen')
+            if (parsed := _date(value)) is not None
+        }
     except (OSError, ValueError, json.JSONDecodeError):
         return {}
-    values = raw.get("qiuzhao_first_seen") if isinstance(raw, Mapping) else {}
-    return {
-        str(key): parsed
-        for key, value in (values.items() if isinstance(values, Mapping) else [])
-        if (parsed := _date(value)) is not None
-    }
 
 
 def row_first_seen(row: Mapping[str, Any], ledger: Mapping[str, date]) -> date | None:

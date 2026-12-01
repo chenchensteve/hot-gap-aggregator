@@ -7,6 +7,18 @@ from app.snapshot_reader import consumer_row, iter_snapshot_items, read_consumer
 from app.sync_feishu_public import map_public_gongkao, map_public_qiuzhao
 
 
+def test_capacity_ledger_streaming_preserves_dates_and_rejects_partial_json(tmp_path):
+    from datetime import date
+    from app.pipeline.qiuzhao_capacity import load_first_seen
+    path = tmp_path / 'ledger.json'
+    path.write_text(json.dumps({'other': {'large': 'x' * 100000},
+        'qiuzhao_first_seen': {'a': '2026-11-01', 'b': 'invalid', 'c': '2026-12-01T08:00:00+08:00'},
+        'after': [1, 2]}))
+    assert load_first_seen(path) == {'a': date(2026, 11, 1), 'c': date(2026, 12, 1)}
+    path.write_text('{"qiuzhao_first_seen":{"a":"2026-11-01"}')
+    assert load_first_seen(path) == {}
+
+
 @pytest.mark.parametrize('chunk', [1, 7, 64, 65536])
 def test_streamed_items_match_json_even_across_unicode_and_number_boundaries(tmp_path, chunk):
     payload = {'version': 123456789, 'status': {'items': ['not the root items']}, 'items': [

@@ -6,6 +6,7 @@ technical IDs off the Base; a root-only local registry tracks managed rows.
 """
 
 from __future__ import annotations
+import gc
 
 import argparse
 import logging
@@ -783,6 +784,8 @@ def run(argv: list[str] | None = None) -> int:
             _alert(f"【秋招飞书结构异常·公开表】已停止本轮全部写入：{exc}")
             return 1
         for name, table_id, schema, filename, mapper, key_fn, preserve_missing, deprecated_fields in jobs:
+            rows = routed_rows = excluded_rows = raw_gongkao = all_current_rows = existing_records = None
+            gc.collect()
             try:
                 registry: PublicSyncRegistry | None = None
                 if name == "gongkao_public":
@@ -835,6 +838,7 @@ def run(argv: list[str] | None = None) -> int:
                         "public gongkao retention: input=%d kept=%d expired=%d",
                         len(all_current_rows), len(rows), expired_count,
                     )
+                    all_current_rows = routed_rows = excluded_rows = None
                 else:
                     gongkao_filename = str(gongkao_source.get("file") or "gongkao_enriched.json")
                     try:
@@ -844,6 +848,8 @@ def run(argv: list[str] | None = None) -> int:
                     else:
                         _, routed_rows, _ = partition_gongkao_rows(raw_gongkao)
                         rows = merge_qiuzhao_rows(rows, routed_rows)
+                        raw_gongkao = routed_rows = _ = None
+                        gc.collect()
                     rows, expired_count = filter_current_qiuzhao_items(
                         list(rows), load_retention(), today=datetime.now(CHINA_TZ).date(),
                     )

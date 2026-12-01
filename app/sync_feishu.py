@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import gc
 import html
 import logging
 import os
@@ -218,7 +219,7 @@ class FeishuClient:
                 params=params,
             )
             data = payload.get("data") or {}
-            records.extend(row for row in data.get("items") or [] if isinstance(row, dict))
+            records.extend(compact_feishu_record(row) for row in data.get("items") or [] if isinstance(row, dict))
             if not data.get("has_more"):
                 return records
             page_token = str(data.get("page_token") or "")
@@ -973,6 +974,30 @@ def _comparable(value: object) -> object:
     return value
 
 
+def compact_feishu_record(record: Mapping[str, Any]) -> dict[str, Any]:
+    """Flatten plain rich-text cells as our comparison already does.
+
+    Keep link-bearing cells and every other field/record attribute unchanged.
+    Compact each page before accumulating it, rather than retaining thousands
+    of unnecessary rich-text dictionaries alongside the desired snapshot.
+    """
+    result = dict(record)
+    fields = record.get("fields")
+    if isinstance(fields, Mapping):
+        result["fields"] = {
+            name: (
+                "".join(str(part.get("text") or "") for part in value)
+                if isinstance(value, list) and all(
+                    isinstance(part, Mapping) and "text" in part
+                    and not part.get("link") and not part.get("url")
+                    for part in value
+                ) else value
+            )
+            for name, value in fields.items()
+        }
+    return result
+
+
 def is_managed_record(
     fields: Mapping[str, Any], *, sync_id_field: str = "同步ID", source_field: str = "来源",
 ) -> bool:
@@ -1446,6 +1471,10 @@ def run() -> int:
             _alert(f"【秋招飞书结构异常·内部表】已停止本轮全部写入：{exc}")
             return 1
         for name, table_id, mapper in jobs:
+            # Do not keep the previous table's source and route pools alive
+            # while loading the next 18k-row table and its API snapshot.
+            rows = routed_rows = excluded_rows = raw_gongkao = existing_records = None
+            gc.collect()
             section = config["sources"][name]
             filename = str(section.get("file") or f"{name}.json")
             try:
@@ -1472,6 +1501,7 @@ def run() -> int:
                         "gongkao routing: kept=%d routed_to_qiuzhao=%d excluded_noise=%d",
                         len(rows), len(routed_rows), len(excluded_rows),
                     )
+                    routed_rows = excluded_rows = None
                 else:
                     gongkao_section = config["sources"]["gongkao"]
                     gongkao_filename = str(gongkao_section.get("file") or "gongkao.json")
@@ -1482,6 +1512,8 @@ def run() -> int:
                     else:
                         _, routed_rows, _ = partition_gongkao_rows(raw_gongkao)
                         rows = merge_qiuzhao_rows(rows, routed_rows)
+                        raw_gongkao = routed_rows = _ = None
+                        gc.collect()
                     rows, expired_count = filter_current_qiuzhao_items(
                         list(rows), load_retention(), today=datetime.now(CHINA_TZ).date(),
                     )

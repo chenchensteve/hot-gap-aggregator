@@ -11,6 +11,8 @@ from app.sync_feishu import (
     DEFAULT_GONGKAO_MAPPING,
     DEFAULT_QIUZHAO_MAPPING,
     FeishuClient,
+    compact_feishu_record,
+    _comparable,
     actionable_apply_url,
     date_to_millis,
     delete_named_views,
@@ -31,6 +33,33 @@ from app.sync_feishu import (
 
 
 NOW = datetime(2026, 9, 5, 8, 30, tzinfo=CHINA_TZ)
+
+
+def test_compact_api_page_preserves_diff_manual_and_link_semantics() -> None:
+    from app.sync_feishu_public import _public_comparable, qiuzhao_key
+    record = {"record_id": "r1", "created_time": 123, "fields": {
+        "公司名称": [{"text": "公司", "type": "text"}],
+        "招聘岗位": [{"text": "算法"}, {"text": "工程师"}],
+        "来源": [{"text": "手动"}],
+        "备注": [{"text": " 12 "}], "空值": [],
+        "工作地点": ["北京", "上海"],
+        "链接": [{"text": "原文", "link": "https://example.com/article"}],
+        "投递链接": {"text": "报名", "link": "https://example.com/apply"},
+        "日期": 123456,
+    }}
+    compact = compact_feishu_record(record)
+    assert compact["fields"]["招聘岗位"] == "算法工程师"
+    assert compact["created_time"] == record["created_time"]
+    assert compact["fields"]["链接"] == record["fields"]["链接"]
+    assert qiuzhao_key(compact["fields"]) == qiuzhao_key(record["fields"])
+    assert is_managed_record(compact["fields"]) == is_managed_record(record["fields"]) is False
+    for name, value in record["fields"].items():
+        assert _comparable(compact["fields"][name]) == _comparable(value)
+        assert _public_comparable(compact["fields"][name]) == _public_comparable(value)
+    desired = {"同步ID": "one", "来源": "自动", "公司名称": "公司", "招聘岗位": "算法工程师"}
+    old = {"record_id": "auto", "fields": dict(record["fields"], 同步ID="one", 来源="自动")}
+    assert diff_records([desired], [old]) == diff_records([desired], [compact_feishu_record(old)])
+    assert isinstance(record["fields"]["招聘岗位"], list)
 
 
 def test_view_filter_value_is_json_array_string() -> None:
