@@ -27,10 +27,10 @@ from app.pipeline.purchased_classify import classify_purchased_row
 CHINA_TZ = timezone(timedelta(hours=8))
 REGISTRY = Path(__file__).resolve().parents[1] / "config/talent_centers.yaml"
 DATE_RE = re.compile(r"(?<!\d)(20\d\d)[年./-](\d{1,2})[月./-](\d{1,2})日?")
-RECRUIT = re.compile(r"招聘|诚招|招录|招考|招募|选聘|选调|引进.{0,12}人才|人才引进")
+RECRUIT = re.compile(r"招聘|诚招|招录|招考|考录|考试录用|考聘|招募|选聘|选调|引才|遴选|选拔|竞争性比选|引进.{0,12}人才|人才引进")
 # Extend the shared noise gate only for this announcement layer. It is not a
 # source of post-exam results, tenders, fairs or administrative news.
-NON_JOB = re.compile(r"公示|成绩|名单|笔试通知|资格.{0,4}通知|招标|采购|注销|获奖|大赛|政策解读|聘任结果|招聘活动|邀请函")
+NON_JOB = re.compile(r"公示|成绩|名单|笔试通知|资格.{0,4}通知|招标|采购|注销|获奖|大赛|政策解读|政策解答|报考指南|聘任结果|招聘活动|邀请函")
 PROVINCES = ("北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆")
 
 
@@ -152,6 +152,10 @@ def route(row: dict[str, str], source: dict[str, Any], today: date, days: int) -
         kind = "公考"
     if re.search(r"大学|学院|医院|直属事业单位|机关单位|编外人员|事业编制", title) and not re.search(r"有限公司|有限责任公司|集团公司", title):
         kind = "公考"
+    if re.search(r"考试录用.{0,15}公务员|公务员.{0,10}(?:考录|录用|遴选|选调)", title):
+        kind = "公考"
+    from app.pipeline.gongkao_classify import detail_category
+    category = detail_category({"title": title})
     parsed = urlsplit(url)
     identity = urlunsplit(("", parsed.netloc.lower(), parsed.path, urlencode([
         (k, v) for k, v in parse_qsl(parsed.query) if k.lower() not in {"v", "from", "utm_source", "utm_medium", "utm_campaign"}
@@ -168,7 +172,7 @@ def route(row: dict[str, str], source: dict[str, Any], today: date, days: int) -
         "announcement_url": url, "issueTime": published.isoformat(),
         "record_kind": kind, "company": company, "unit": company,
         "has_announcement_structure": True, "source_site": "gov",
-        "exam_type": "公安警察" if re.search("公安|辅警", title) else "事业单位",
+        "exam_type": category if category != "其它" else "事业单位",
     }
     return {"source": "gongkao" if kind == "公考" else "jobs", "title": title,
             "title_zh": title, "position": title, "company_name": company,

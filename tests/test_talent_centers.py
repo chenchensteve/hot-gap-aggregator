@@ -143,6 +143,14 @@ def test_public_nonstaff_post_is_not_mistaken_for_enterprise_recruitment():
     assert assess_gongkao(row, profile="feishu").action == "keep"
 
 
+@pytest.mark.parametrize("title", ["2027年度内蒙古自治区机关考试录用公务员公告", "内蒙古自治区人民政府办公厅所属事业单位竞争性比选工作人员的公告"])
+def test_non_recruit_wording_is_still_an_open_recruitment(title):
+    row = route({"title": title, "url": "https://www.nmrc.com.cn/Home/News?articleId=test", "published_at": "2026-11-30"}, source("neimenggu"), TODAY, 30)
+    assert row["source"] == "gongkao"
+    if "公务员" in title:
+        assert row["extra"]["exam_type"] == "公务员"
+
+
 @pytest.mark.asyncio
 async def test_neimenggu_month_day_requires_api_detail_full_timestamp():
     config = source("neimenggu")
