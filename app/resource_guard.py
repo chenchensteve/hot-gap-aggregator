@@ -66,6 +66,7 @@ def command_for(profile: str) -> list[str]:
         'sync_internal': [python, '-m', 'app.sync_feishu'],
         'sync_public': [python, '-m', 'app.sync_feishu_public'],
         'daily_volume': [python, '-m', 'app.daily_volume'],
+        'daily': ['/bin/bash', '/usr/local/sbin/hot-gap-daily-volume'],
         'smoke': [python, '-c', "import time; print('guard smoke OK', flush=True); time.sleep(5)"],
         # Fixed, tiny acceptance workload. Never accepts arbitrary shell commands.
         'containment_test': [python, '-c', "bytearray(96 * 1024 * 1024)"],
@@ -81,7 +82,7 @@ def unit_command(profile: str, unit: str, limits: Limits) -> list[str]:
         '--service-type=exec', f'--unit={unit}', f'--working-directory={ROOT}',
         '--setenv=HOT_GAP_RESOURCE_GUARDED=1',
         '--property=MemoryAccounting=yes', f'--property=MemoryMax={limits.memory_mb}M',
-        f'--property=MemoryHigh={limits.memory_mb * 3 // 4}M', '--property=MemorySwapMax=0',
+        f'--property=MemoryHigh={limits.memory_mb}M', '--property=MemorySwapMax=0',
         '--property=CPUQuota=20%', '--property=CPUWeight=10', '--property=IOWeight=10',
         '--property=Nice=15', '--property=TasksMax=64', '--property=OOMPolicy=kill',
         '--property=KillMode=control-group', '--property=TimeoutStopSec=5s',
@@ -129,7 +130,9 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             print(json.dumps({'event': 'batch_guard', 'profile': profile, 'status': 'already_running'}), flush=True)
-            return 0
+            if alerts and profile in {'daily', 'daily_volume'}:
+                notify(profile, 'another protected batch is running; daily report was not sent')
+            return 75
         memory = available_mb(Path('/proc/meminfo').read_text())
         disk = shutil.disk_usage('/var/www/hot-gap').free
         reason = gate(memory, disk, limits)
@@ -192,7 +195,7 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('profile', choices=['refresh', 'talent', 'export_qiuzhao', 'export_gongkao',
-        'enrich_gongkao', 'sync_internal', 'sync_public', 'daily_volume', 'smoke', 'containment_test'])
+        'enrich_gongkao', 'sync_internal', 'sync_public', 'daily_volume', 'daily', 'smoke', 'containment_test'])
     parser.add_argument('--check-only', action='store_true')
     args = parser.parse_args()
     # Acceptance test uses a smaller cgroup; production cannot raise these limits via CLI/env.

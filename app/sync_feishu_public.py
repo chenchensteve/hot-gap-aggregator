@@ -898,4 +898,6 @@ def run(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(run())
+    from app.resource_guard import production_cli_guard
+    guarded = production_cli_guard('sync_public')
+    raise SystemExit(run() if guarded is None else guarded)

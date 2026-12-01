@@ -24,7 +24,7 @@ def test_live_guard_reserves_a_gib_and_does_not_wait_for_swap_exhaustion():
 
 def test_every_worker_uses_one_cgroup_with_hard_memory_swap_cpu_and_time_limits():
     command = unit_command('export_qiuzhao', 'hot-gap-batch-test-123.service', Limits())
-    for flag in ['--property=MemoryMax=256M', '--property=MemoryHigh=192M',
+    for flag in ['--property=MemoryMax=256M', '--property=MemoryHigh=256M',
                  '--property=MemorySwapMax=0', '--property=CPUQuota=20%',
                  '--property=KillMode=control-group', '--property=OOMPolicy=kill',
                  '--property=RuntimeMaxSec=1800s', '--property=TasksMax=64']:
@@ -38,6 +38,7 @@ def test_every_worker_uses_one_cgroup_with_hard_memory_swap_cpu_and_time_limits(
 def test_containment_acceptance_can_only_shrink_the_worker_budget():
     command = unit_command('containment_test', 'hot-gap-batch-test-456.service', replace(Limits(), memory_mb=64))
     assert '--property=MemoryMax=64M' in command
+    assert '--property=MemoryHigh=64M' in command
     assert command[-1] == 'bytearray(96 * 1024 * 1024)'
 
 
@@ -54,3 +55,18 @@ def test_direct_production_cli_cannot_fall_back_to_unrestricted_work(monkeypatch
         module.production_cli_guard('export_qiuzhao')
     monkeypatch.setenv('HOT_GAP_RESOURCE_GUARDED', '1')
     assert module.production_cli_guard('export_qiuzhao') is None
+
+
+def test_contended_guard_is_not_reported_as_success(monkeypatch):
+    import io
+    import sys
+    from types import SimpleNamespace
+    import app.resource_guard as module
+    def busy(*args):
+        raise BlockingIOError()
+    monkeypatch.setitem(sys.modules, 'fcntl', SimpleNamespace(LOCK_EX=1, LOCK_NB=2, flock=busy))
+    monkeypatch.setattr(module.os, 'geteuid', lambda: 0, raising=False)
+    monkeypatch.setattr(module, 'Path', lambda value: SimpleNamespace(
+        read_text=lambda: 'memory cpu', open=lambda mode: io.StringIO()))
+    monkeypatch.setattr(module.subprocess, 'Popen', lambda command: pytest.fail('must not start a second worker'))
+    assert module.execute('smoke', module.Limits()) == 75

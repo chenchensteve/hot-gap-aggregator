@@ -1374,11 +1374,8 @@ def load_config(path: str | Path) -> dict[str, Any]:
 
 
 def _load_items(path: Path) -> list[Mapping[str, Any]]:
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    rows = payload.get("items") if isinstance(payload, dict) else payload
-    if not isinstance(rows, list):
-        raise ValueError(f"{path} must contain a JSON list or an object with an items list")
-    return [row for row in rows if isinstance(row, Mapping)]
+    from app.snapshot_reader import read_consumer_items
+    return read_consumer_items(path)
 
 
 def _alert(message: str) -> None:
@@ -1533,4 +1530,6 @@ def run() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(run())
+    from app.resource_guard import production_cli_guard
+    guarded = production_cli_guard('sync_internal')
+    raise SystemExit(run() if guarded is None else guarded)

@@ -41,9 +41,8 @@ GONGKAO_SOURCE_ORDER = (
 
 
 def _read_items(path: Path) -> list[Mapping[str, Any]]:
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    rows = payload.get("items") if isinstance(payload, Mapping) else payload
-    return [row for row in (rows or []) if isinstance(row, Mapping)]
+    from app.snapshot_reader import read_consumer_items
+    return read_consumer_items(path)
 
 
 def _date(value: object) -> date | None:
@@ -200,7 +199,9 @@ def _load_json(path: Path, fallback: dict[str, Any]) -> dict[str, Any]:
 def _atomic(path: Path, value: Mapping[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    with temporary.open("w", encoding="utf-8") as handle:
+        json.dump(value, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
     temporary.replace(path)
 
 
@@ -846,4 +847,6 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    from app.resource_guard import production_cli_guard
+    guarded = production_cli_guard('daily_volume')
+    raise SystemExit(main() if guarded is None else guarded)
