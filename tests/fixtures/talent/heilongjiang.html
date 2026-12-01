@@ -1,0 +1,5124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=8; IE=9; IE=10"/>
+
+    <meta http-equiv="Cache-Control" content="no-cache"/>
+
+    <meta http-equiv="Pragma" content="no-cache"/>
+
+    <meta http-equiv="Expires" content="0"/>
+
+    <link rel="stylesheet" type="text/css" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/customize/style.css?v=1.0.0"/>
+
+<link rel="stylesheet" type="text/css" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/icon/font-awesome-4.7.0/css/font-awesome.min.css?v=1.0.0"/>
+
+<!--<link rel="stylesheet" type="text/css" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/2015csi/ta-theme-base.css"/>-->
+
+<!--<link rel="stylesheet" type="text/css" id="linkSkin" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/2015csi/blue/ta-theme.css"/>-->
+
+<!--<link rel="stylesheet" type="text/css" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/csi/css/csi_selectDulTree.css"/>-->
+
+<script type="text/javascript">
+
+    var datePickerPath = "default";
+
+    function setCookie(name, value) {
+
+        var exp = new Date();
+
+        exp.setTime(exp.getTime() + 365 * 30 * 24 * 60 * 60 * 1000);
+
+        document.cookie = name + "=" + escape(value) + ";expires=" + exp.toGMTString();
+
+    }
+
+    function getCookie(cookieName) {
+
+        var strCookie = document.cookie;
+
+        var arrCookie = strCookie.split("; ");
+
+        for (var i = 0; i < arrCookie.length; i++) {
+
+            var arr = arrCookie[i].split("=");
+
+            if (cookieName == arr[0]) {
+
+                return arr[1];
+
+            }
+
+        }
+
+        return null;
+
+    }
+
+    function fnChangeSkin(obj) {
+
+        if (obj) {
+
+            linkSkin.href = "https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/2015csi/" + obj.id + "/ta-theme.css";
+
+            setCookie("nowSkin", obj.id);
+
+        } else {
+
+            var thisSkin = getCookie("nowSkin");
+
+            thisSkin = (thisSkin == undefined || thisSkin == "") ? "blue" : thisSkin;
+
+            linkSkin.href = "https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/2015csi/" + thisSkin + "/ta-theme.css";
+
+        }
+
+    }
+
+</script>
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/css/editormd.preview.css?v=1.0.0"/>
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/css/markdown-preview.css?v=1.0.0"/>
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/css/material-upload.css"/>
+
+<script>
+
+    var Base = {globvar: {}};
+
+    Base.globvar.contextPath = "https://www.rc.com.cn/ljrc/ggfw/pc";
+
+    Base.globvar.basePath = "https://www.rc.com.cn/ljrc/ggfw/pc";
+
+    Base.globvar.sysPath = "https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc";
+
+    Base.globvar.resPath = "https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT/";
+
+    Base.globvar.siteId = "612457270259064832";
+
+    Base.globvar.suffix = ".html";
+
+    Base.globvar.nowDate = "2026-12-01";
+
+    Base.globvar.nowTime = "16:32:04";
+
+    Base.globvar.pageSize = 10;
+
+    Base.globvar.developMode = true;
+
+    Base.globvar.cols_360 = "cols_360";
+
+    Base.globvar.indexStyle = "default";
+
+    Base.globvar.columnsWidthsOverView = "columnsWidthsOverView";
+
+    Base.globvar.pluginPath = Base.globvar.developMode === true ? "plugin" : "plugin-min";
+
+</script>
+
+<!-- intro操作引导 -->
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/css/viewer.css?v=1.0.0">
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-intro-all/introjs.css?v=1.0.0">
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-intro-all/introjs-rtl.css?v=1.0.0">
+
+<!-- SuggestFramework -->
+
+<link rel="stylesheet" type="text/css" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/themes/customize/suggestFramework/SuggestFramework.css?v=1.0.0"/>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/SuggestFramework.js"></script>
+
+
+
+<!-- AES加密相关 -->
+
+<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/js/aes/AESUtil.js?v=1.0.0"></script>
+
+<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/js/rsa/RSAUtil.js?v=1.0.0"></script>
+
+<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/js/rsa/jsencrypt.js?v=1.0.0"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-core-all/jquery-1.11.0.min.js"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-core-all/jquery-1.11.0.min.js"></script>
+
+<!--<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-core-all/jquery.cookie.js"></script>-->
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-core-all/TaJsUtil.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-core-all/TaUIManager.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/TaComponent.js"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/TaContainer.js"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/TaFieldComponent.js"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/cookie.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/draggable.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/event.drag-2.2.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/event.drop-2.2.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/hotkeys.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/json-2.3.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/sortable.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-base-all/ta.jquery.ext.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-bubblepopup-all/bubblepopup.v2.3.1.min.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/panel.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/boxComponent.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/query.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/selectpanel.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/tauipanel.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/tauitabs.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/tab.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-contener-all/tabs.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-datepicker-all/WdatePicker.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-datepicker-all/date.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-dialog-all/dialog.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-dialog-all/window.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-dialog-all/windowmessage.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-echart-all/echarts.min.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/datetimeMask.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/issue.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/number.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/numberBox.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/numberSpinner.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectGrid.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectGrid_temp.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectInput.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectLabelText.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/submit.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/button.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectButtonItem.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/form.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/cityPicker.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/buttonGroup.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/toolbar.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectTree.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/uploadify.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/fileupload.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/upload.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/radio.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/radioGroup.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/checkbox.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/checkboxGroup.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectData.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/basicfield.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/selectButton.js" type="text/javascript"></script>
+
+<!--<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/textarea.js" type="text/javascript"></script>-->
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/text.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/imgupload.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/dragupload.js" type="text/javascript"></script>
+
+<!--<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/plupload.full.js" type="text/javascript"></script>-->
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/suggest.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/skip.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/materialTable.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/materialUpload.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/materialUploadWx.js?v=0.0.2" type="text/javascript"></script>
+
+<!--<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/materialUploadRight.js" type="text/javascript"></script>-->
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/switch.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/steps.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-form-all/stepsItem.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.base.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.checkbox.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.core.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.dataview.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.editors.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.group.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.pager.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.radioselect.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/grid.rowselect.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-grid-all/slick.rowmovemanager.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-layout-all/autoPercentHeight.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-layout-all/border.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-layout-all/fit.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-layout-all/resizable.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-layout-all/taLayout.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-menu-all/menu.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-menu-all/tamenu.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-password-all/passwordCheck.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-softkeyboard-all/softkeyboard.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tools-all/GB2312.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tools-all/helptip.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tools-all/webPrint.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tree-all/ztree.core.min.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tree-all/ztree.excheck.min.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tree-all/ztree.exedit.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tree-all/ztree.exhide.min.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-tree-all/jquery.ztree.all.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-validate-all/validateBox.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-daterangepicker-all/moment.min.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-daterangepicker-all/daterangepicker.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-daterangepicker-all/rangeDate.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.datagrid.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.fieldset.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.forms.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.panel.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.print.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.selectinput.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.tabs.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.tree.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.window.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.forms.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.taajax.js?v=1.0.0" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.materialtable.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.materialUpload.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.selecttree.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-api-all/api.steps.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/ta-datepicker-all/WdatePicker.js" type="text/javascript"></script>
+
+
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/psp-ext-all/ext.print.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-ext-all/yhcsi.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-intro-all/intro.js" type="text/javascript"></script>
+
+<script src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-viewer-all/viewer.js" type="text/javascript"></script>
+
+<!-- 引导插件 -->
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-enjoyhint-all/bootstrap.min.css"/>
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-enjoyhint-all/bootstrap-theme.min.css" />
+
+<link rel="stylesheet" href="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-enjoyhint-all/enjoyhint.css" ></link>
+
+<script  src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-enjoyhint-all/bootstrap.min.js" type="text/javascript"></script>
+
+<script  src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-enjoyhint-all/enjoyhint.min.js" type="text/javascript"></script>
+
+
+
+<!-- 文件上传 -->
+
+<!--<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/tag/external/plugin/yhcsi-uploader-all/plupload.full.min.js?v=9.9.9"></script>-->
+
+
+
+<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/js/rsa/RSAUtil.js?v=1.0.0"></script>
+
+<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/js/qrcode/qrcode.js?v=1.0.0"></script>
+
+<!--<script type="text/javascript" src="https://www.rc.com.cn/ljrc/ggfw/freemarker/resources/pc/js/signature/date.format.js"></script>-->
+
+
+
+
+
+<!-- 加密判断 -->
+
+<script>
+
+    sessionStorage.setItem("_a","")
+
+</script>
+
+<input id="isEncrypt" value="1" type="hidden" />
+
+<input id="pubKey" value="MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApImWlvKN/tgfmYg5iuARMbKexmGSilsF+2S3p582jE7MJqstQlD5tjWNRuSPqstKlaiM+01l6tLmDc6KqA7TlaAjJvs0xTs5tVXJGqNM49tZl0QrUUDTg+BDHzfaeVvEkPglIVxycIal+jzi9Jz3NZv8o9oWKjz4Fw6a+WKoPfZOvg/aP05A7AsSWZN/VMz59ZB+o59BBqokzASw8jBqe9cXdY1RtiPyMIZfYZe+mcl9C75A4d7OeZxwzwLMbrPWJG7IHhOOp7Y5oirretPvZDkVxDyURjswGZel2zHOksGScG18BuF2UHkqVEstplm0KaBvNytj0EbDhgSSzzQCPwIDAQAB" type="hidden" />
+
+	<meta charset="utf-8" />
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- <meta http-equiv="X-UA-Compatible" content="IE=edge" /> -->
+
+	<title>龙江人才网</title>
+
+	<!-- 	<link rel="stylesheet" href="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//css/swiper-bundle.min.css">
+
+		<script src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//js/swiper-bundle.min.js"></script> -->
+
+	<link rel="stylesheet" href="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//css/idangerous.swiper.css">
+
+	<link rel="shortcut icon" href="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/favicon.ico">
+
+	<script src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//js/idangerous.swiper.min.js"></script>
+
+	<script src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//js/jquery-2.1.4.js"></script>
+
+	<style type="text/css">
+
+		.num1 {
+
+			width: 305px;
+
+			height: 130px;
+
+			background: rgba(255, 255, 255, .6);
+
+		}
+
+
+
+		.num2 {
+
+			width: 350px;
+
+			height: 130px;
+
+			background: rgba(255, 255, 255, .6);
+
+		}
+
+
+
+		.num3 {
+
+			width: 350px;
+
+			height: 130px;
+
+			background: rgba(255, 255, 255, .6);
+
+		}
+
+
+
+		* {
+
+			margin: 0;
+
+			padding: 0;
+
+		}
+
+
+
+		a {
+
+			cursor: pointer;
+
+			display: inline-block;
+
+		}
+
+
+
+		li {
+
+			list-style: none;
+
+		}
+
+
+
+		h2 {
+
+			font-family: MicrosoftYaHeiSemibold;
+
+			font-size: 22px;
+
+			color: #323232;
+
+			font-weight: 600;
+
+		}
+
+
+
+		/* 侧边工具栏 */
+
+		.easybtn {
+
+			position: fixed;
+
+			right: 0;
+
+			top: 50%;
+
+			font-size: 0.875em;
+
+			/* margin-top: -120px; */
+
+			transform: translateY(-50%);
+
+			z-index: 9999;
+
+			background: #fff;
+
+			width: 80px;
+
+			box-shadow: 0px 2px 10px 0px rgba(0, 88, 210, 0.06);
+
+			border-radius: 4px;
+
+		}
+
+
+
+		.easybtn dl dt a {
+
+			display: block;
+
+			width: 80px;
+
+			height: 60px;
+
+			text-decoration: none;
+
+		}
+
+
+
+		.easybtn dl dt a img {
+
+			display: block;
+
+			height: 40px;
+
+			width: 40px;
+
+			margin: 6px auto 0;
+
+		}
+
+
+
+		.easybtn dl dt a span {
+
+			display: block;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 14px;
+
+			color: #666666;
+
+			text-align: center;
+
+			font-weight: 400;
+
+		}
+
+
+
+		/* 轮播图 */
+
+		/* 数据统计 */
+
+		.num {
+
+			display: flex;
+
+			height: 130px;
+
+			background: rgba(255, 255, 255, .6);
+
+			align-items: center;
+
+			/* 新增：垂直居中 */
+
+			padding: 0 10px;
+
+			box-sizing: border-box;
+
+
+
+		}
+
+
+
+		.num .num_r {
+
+			display: flex;
+
+			flex-direction: column;
+
+			justify-content: center;
+
+			margin: 0 8px;
+
+		}
+
+
+
+		.num .num_r div {
+
+			display: flex;
+
+			margin-top: 5px;
+
+			align-items: baseline;
+
+		}
+
+
+
+		.num .num_r div p {
+
+			margin: 0 3px;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 14px;
+
+			color: #999999;
+
+			font-weight: 400;
+
+		}
+
+
+
+		.num .num_r span {
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 14px;
+
+			color: #999999;
+
+			font-weight: 400;
+
+			width: 70px;
+
+		}
+
+
+
+		.num .num_r h3 {
+
+			font-size: 20px;
+
+			font-family: DINAlternate-Bold;
+
+			color: #323232;
+
+			margin: 0;
+
+		}
+
+
+
+		/* 统计 */
+
+		.statistics .count {
+
+			width: 1200px;
+
+			margin: 40px auto;
+
+			display: flex;
+
+			justify-content: space-between;
+
+			align-items: center;
+
+			/* 新增：所有卡片垂直对齐 */
+
+		}
+
+
+
+		.statistics .count .total {
+
+			height: 130px;
+
+			background: rgba(255, 255, 255, .6);
+
+			padding-left: 15px;
+
+			box-sizing: border-box;
+
+			padding-top: 28px;
+
+		}
+
+
+
+		.total1 {
+
+			width: 160px;
+
+		}
+
+
+
+		.statistics .count .total span {
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 14px;
+
+			color: #666666;
+
+			font-weight: 400;
+
+			margin-bottom: 8px;
+
+			display: block;
+
+			width: 70px;
+
+		}
+
+
+
+		.statistics .count .total div p {
+
+			/* margin-right: 15px; */
+
+			height: 19px;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 14px;
+
+			color: #999999;
+
+			font-weight: 400;
+
+			white-space: nowrap;
+
+			margin-left: 6px;
+
+			/* 改小！正常间距 */
+
+		}
+
+
+
+		#fwzl {
+
+			width: auto;
+
+		}
+
+
+
+		.statistics .count .total div h1 {
+
+			margin-top: 10px;
+
+			font-family: DINAlternate-Bold;
+
+			font-size: 25px;
+
+			color: #323232;
+
+			font-weight: 400;
+
+			height: 35px;
+
+			line-height: 35px;
+
+			letter-spacing: -2px;
+
+			width: auto;
+
+		}
+
+
+
+		.statistics .count .total i {
+
+			display: block;
+
+			width: 23px;
+
+			height: 3px;
+
+			background: #006DEC;
+
+		}
+
+
+
+		.statistics .count .total div {
+
+			display: flex;
+
+			align-items: baseline;
+
+		}
+
+
+
+		.statistics {
+
+			overflow: hidden;
+
+			width: 100%;
+
+			height: 300px;
+
+			background: url(https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/db_bg.png);
+
+			background-size: cover;
+
+		}
+
+
+
+		.statistics h2 {
+
+			width: 1200px;
+
+			border-bottom: 1px solid #eee;
+
+			padding-bottom: 12px;
+
+			margin: 40px auto;
+
+		}
+
+
+
+		.statistics h2 img {
+
+			margin-right: 12px;
+
+			position: relative;
+
+			top: -2px;
+
+		}
+
+
+
+		.count img {
+
+			height: 100px;
+
+			vertical-align: middle;
+
+		}
+
+
+
+		/* 数据统计 */
+
+		/* 其他服务 */
+
+		.others h2 {
+
+			width: 1200px;
+
+			border-bottom: 1px solid #eee;
+
+			padding-bottom: 12px;
+
+			margin-top: 60px;
+
+		}
+
+
+
+		.others h2 img {
+
+			margin-right: 12px;
+
+			position: relative;
+
+			top: -2px;
+
+		}
+
+
+
+		/* 	.others ul {
+
+				display: flex;
+
+				margin-top: 24px;
+
+				margin-right: -24px;
+
+			}
+
+			.others ul li {
+
+				margin-right: 24px;
+
+			} */
+
+		/* 其他服务 */
+
+		/* 热门办事 */
+
+		.doc {
+
+			display: none;
+
+		}
+
+
+
+		.doc ul {
+
+			margin-top: 12px;
+
+			display: flex;
+
+			width: 1200px;
+
+			height: 110px;
+
+			background: #FFFFFF;
+
+			box-shadow: 0px 2px 10px 0px rgba(0, 71, 169, 0.1);
+
+		}
+
+
+
+		.doc ul li {
+
+			height: 110px;
+
+			line-height: 110px;
+
+			width: 282px;
+
+			margin-right: 24px;
+
+			text-align: center;
+
+		}
+
+
+
+		.doc ul li:last-child {
+
+			margin-right: 0;
+
+		}
+
+
+
+		.doc ul li a {
+
+			color: #000000;
+
+		}
+
+
+
+		.doc ul li img {
+
+			vertical-align: middle;
+
+			margin-right: 5px;
+
+		}
+
+
+
+		.hot h2 {
+
+			width: 1200px;
+
+			border-bottom: 1px solid #eee;
+
+			padding-bottom: 12px;
+
+			margin-top: 60px;
+
+		}
+
+
+
+		.hot h2 img {
+
+			margin-right: 12px;
+
+			position: relative;
+
+			top: -2px;
+
+		}
+
+
+
+		/* 	.hot ul {
+
+				display: flex;
+
+				margin-top: 24px;
+
+				margin-right: -24px;
+
+			} */
+
+		.hot .li {
+
+			/* margin-right: 24px; */
+
+			width: 282px;
+
+			height: 210px;
+
+			background-color: #FFFFFF;
+
+			box-shadow: 0px 2px 12px 0px rgba(0, 75, 179, 0.04);
+
+			border: 1px solid #ECEFF3;
+
+			display: flex;
+
+			flex-direction: column;
+
+			align-items: center;
+
+			text-align: center;
+
+			transition: 500ms;
+
+		}
+
+
+
+		.hot .li.active {
+
+			border: 1px solid #006DEC;
+
+			box-shadow: 0px 2px 12px 0px rgba(0, 75, 179, 0.12);
+
+			background-image: none;
+
+		}
+
+
+
+		.hot .li.rsda {
+
+			background-image: linear-gradient(180deg,
+
+					#eaf4ff 0%,
+
+					#ffffff 100%);
+
+		}
+
+
+
+		.hot .li.lddy {
+
+			background-image: linear-gradient(180deg,
+
+					#fff6f8 0%,
+
+					#ffffff 100%);
+
+		}
+
+
+
+		.hot .li.jth {
+
+			background-image: linear-gradient(180deg,
+
+					#ecfeff 0%,
+
+					#ffffff 100%);
+
+		}
+
+
+
+		.hot .li.zc {
+
+			background-image: linear-gradient(180deg,
+
+					#f6f1ff 0%,
+
+					#ffffff 100%);
+
+		}
+
+
+
+		.hot .li.tx {
+
+			background-image: linear-gradient(180deg,
+
+					#eaf9ff 0%,
+
+					#ffffff 100%);
+
+		}
+
+
+
+		.hot .li p {
+
+			height: 20px;
+
+			font-family: MicrosoftYaHeiSemibold;
+
+			font-size: 16px;
+
+			color: #323232;
+
+			text-align: center;
+
+			line-height: 20px;
+
+			font-weight: 600;
+
+			margin-top: 12px;
+
+		}
+
+
+
+		.hot .li span {
+
+			display: block;
+
+			width: 258px;
+
+			height: 48px;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 13px;
+
+			color: #999999;
+
+			text-align: center;
+
+			line-height: 24px;
+
+			font-weight: 400;
+
+			margin-top: 12px;
+
+		}
+
+
+
+		.hot .li img {
+
+			margin-top: 24px;
+
+		}
+
+
+
+		.hot .li a {
+
+			position: relative;
+
+			top: -14px
+
+		}
+
+
+
+		/* 热门办事 */
+
+		/* banner大图 */
+
+		.banner {
+
+			width: 1200px;
+
+			margin-top: 40px;
+
+		}
+
+
+
+		.banner img {
+
+			width: 1200px;
+
+		}
+
+
+
+		/* 主题服务 */
+
+		.theme h2 {
+
+			width: 1200px;
+
+			border-bottom: 1px solid #eee;
+
+			padding-bottom: 12px;
+
+			margin-top: 40px;
+
+		}
+
+
+
+		.theme h2 img {
+
+			margin-right: 12px;
+
+			position: relative;
+
+			top: -2px;
+
+		}
+
+
+
+		/* 	.theme ul {
+
+				display: flex;
+
+				margin-top: 24px;
+
+				margin-right: -24px;
+
+				height: 160px;
+
+			}
+
+			.theme ul li {
+
+				margin-right: 24px;
+
+			} */
+
+		/* 主题服务 */
+
+		.newsSwiper .swiper-slide img {
+
+			width: 100%;
+
+		}
+
+
+
+		.news_information {
+
+			position: absolute;
+
+			top: 104px;
+
+			right: 20px;
+
+		}
+
+
+
+		.news_content {
+
+			width: 564px;
+
+		}
+
+
+
+		.news_content ul li {
+
+			height: 21px;
+
+			display: flex;
+
+			justify-content: space-between;
+
+			margin-top: 20px;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 16px;
+
+			color: #3A3A3A;
+
+			font-weight: 400;
+
+		}
+
+
+
+		.news_content ul li a:before {
+
+			width: 6px;
+
+			height: 6px;
+
+			background: #DEE2E6;
+
+			border-radius: 50%;
+
+			margin-bottom: 3px;
+
+			content: '';
+
+			display: inline-block;
+
+			margin-right: 6px;
+
+		}
+
+
+
+		/* 	.news_content ul li i{
+
+				width: 6px;
+
+				height: 6px;
+
+				background: #DEE2E6;
+
+				border-radius: 50%;
+
+				margin-top: 7px;
+
+			} */
+
+		.news_content ul li a {
+
+			color: #3A3A3A;
+
+			max-width: 80%;
+
+			white-space: nowrap;
+
+			text-overflow: ellipsis;
+
+			overflow: hidden;
+
+		}
+
+
+
+		.news_content p {
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 16px;
+
+			color: #999999;
+
+			text-align: right;
+
+			font-weight: 400;
+
+		}
+
+
+
+		.new_head {
+
+			display: flex;
+
+			width: 564px;
+
+			border-bottom: 1px solid #000;
+
+			justify-content: space-between;
+
+			box-sizing: border-box;
+
+			height: 47px;
+
+		}
+
+
+
+		.new_head ul {
+
+			display: flex;
+
+			overflow: hidden;
+
+			margin: 0;
+
+		}
+
+
+
+		.new_head ul li {
+
+			cursor: pointer;
+
+		}
+
+
+
+		.new_head a {
+
+			margin-top: 10px;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 16px;
+
+			color: #9A9A9A;
+
+			text-align: right;
+
+			line-height: 20px;
+
+			font-weight: 400;
+
+		}
+
+
+
+		.new_head li {
+
+			list-style: none;
+
+			text-align: center;
+
+			width: 104px;
+
+			height: 47px;
+
+			line-height: 47px;
+
+			font-family: MicrosoftYaHei;
+
+			font-size: 18px;
+
+			/* color: #666666; */
+
+			font-weight: 400;
+
+		}
+
+
+
+		.news {
+
+			width: 564px;
+
+			height: 60px;
+
+			background: #FFF2F2;
+
+			position: absolute;
+
+			right: 24px;
+
+			top: 24px;
+
+			display: flex;
+
+			align-items: center;
+
+		}
+
+
+
+		.news img {
+
+			margin-left: 8px;
+
+			margin-right: 20px;
+
+		}
+
+
+
+		.news span {
+
+			font-family: MicrosoftYaHeiSemibold;
+
+			font-size: 18px;
+
+			color: #333333;
+
+			font-weight: 600;
+
+			width: 488px;
+
+			overflow: hidden;
+
+			/*必须结合的属性,当内容溢出元素框时发生的事情*/
+
+			text-overflow: ellipsis;
+
+			/*可以用来多行文本的情况下，用省略号“…”隐藏超出范围的文本 。*/
+
+			display: -webkit-box;
+
+			/*必须结合的属性 ，将对象作为弹性伸缩盒子模型显示 。*/
+
+			-webkit-line-clamp: 2;
+
+			/*用来限制在一个块元素显示的文本的行数。*/
+
+			-webkit-box-orient: vertical;
+
+			/*必须结合的属性 ，设置或检索伸缩盒对象的子元素的排列方式 。*/
+
+		}
+
+
+
+		.newsSwiper {
+
+			margin: 25px 0 0 24px;
+
+			padding: 0;
+
+			width: 564px;
+
+			height: 379px;
+
+		}
+
+
+
+		.newsSwiper .swiper-slide {
+
+			position: relative;
+
+		}
+
+
+
+		.newsSwiper p {
+
+			bottom: -10px;
+
+			position: absolute;
+
+			font-family: MicrosoftYaHei, serif;
+
+			font-size: 16px;
+
+			color: #FFFFFF;
+
+			font-weight: 400;
+
+			background: rgba(0, 0, 0, 0.5);
+
+			width: 564px;
+
+			max-height: 70px;
+
+			padding-left: 16px;
+
+			padding-top: 14px;
+
+			padding-bottom: 14px;
+
+			overflow: hidden;
+
+			text-overflow: ellipsis;
+
+			white-space: nowrap;
+
+		}
+
+
+
+		main {
+
+			position: relative;
+
+			width: 1200px;
+
+			background: #FFFFFF;
+
+			margin: 552px auto 24px;
+
+			overflow: hidden;
+
+		}
+
+
+
+		.tzgg {
+
+			display: none;
+
+		}
+
+
+
+		.rczp {
+
+			display: none;
+
+		}
+
+
+
+		.moretzgg {
+
+			display: none;
+
+		}
+
+
+
+		.morerczp {
+
+			display: none;
+
+		}
+
+
+
+		.morexwdt {
+
+			display: block;
+
+		}
+
+
+
+		/* new_head li:nth-child(1) */
+
+		.pointed {
+
+			background: url(https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/tab_select.png);
+
+			font-family: MicrosoftYaHeiSemibold;
+
+			font-size: 18px;
+
+			color: #006AFD;
+
+			line-height: 47px;
+
+			font-weight: 600;
+
+		}
+
+
+
+		body {
+
+			background-image: linear-gradient(180deg, rgba(9, 101, 207, 0.15) 15%, rgba(0, 109, 236, 0.00) 41%);
+
+		}
+
+
+
+		/* 主题轮播 */
+
+		.themeSwiper {
+
+			margin-top: 24px;
+
+		}
+
+
+
+		/* 其他轮播 */
+
+		.otherSwiper {
+
+			margin-top: 24px;
+
+			height: 100px;
+
+		}
+
+
+
+		/* 热门轮播 */
+
+		.hotSwiper {
+
+			margin-top: 24px;
+
+			width: 1200px;
+
+			height: 210px !important;
+
+		}
+
+
+
+		/* 分页条样式 */
+
+		.pagination {
+
+			position: absolute;
+
+			z-index: 20;
+
+			bottom: -20px;
+
+			width: 100%;
+
+			text-align: right;
+
+			height: 50px;
+
+			padding-top: 15px;
+
+			padding-right: 15px;
+
+		}
+
+
+
+		.swiper-pagination-switch {
+
+			display: inline-block;
+
+			width: 8px;
+
+			height: 8px;
+
+			border-radius: 8px;
+
+			background: #555;
+
+			margin: 0 5px;
+
+			opacity: 0.8;
+
+			border: 1px solid #fff;
+
+			cursor: pointer;
+
+		}
+
+
+
+		.swiper-active-switch {
+
+			background: #fff;
+
+		}
+
+	</style>
+
+</head>
+
+
+
+<body>
+
+	<header>
+
+<!DOCTYPE html>
+
+<html>
+
+	<head>
+
+		<meta charset="utf-8">
+
+		<title></title>
+
+		<style type="text/css">
+
+			/*  .background {
+
+					overflow-x:hidden;
+
+					} */
+
+			header {
+
+				width: 100%;
+
+				height: 520px;
+
+				/* background: url(https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/nav_background.png) no-repeat; */
+
+				/* background-size: 100% 520px; */
+
+				/* background-color: pink; */
+
+				position: absolute;
+
+				top: 0;
+
+				left: 0;
+
+				z-index: 999;
+
+			}
+
+		
+
+			.swiperIndex {
+
+				width: 100%;
+
+				height: 520px;
+
+			}
+
+		
+
+			.background {
+
+				width: 100%;
+
+				height: 520px;
+
+			}
+
+		
+
+			.background img {
+
+				width: 100%;
+
+				height: 520px
+
+			}
+
+		
+
+			.inp_wrap {
+
+				width: 1200px;
+
+				margin: 0 auto;
+
+				display: flex;
+
+				justify-content: space-between;
+
+			}
+
+		
+
+			.search_words ul {
+
+				display: flex;
+
+			}
+
+		
+
+			.hotword {
+
+				display: flex;
+
+			}
+
+		
+
+			.search_words ul li {
+
+				height: 19px;
+
+				font-family: MicrosoftYaHei;
+
+				font-size: 14px;
+
+				color: #FFFFFF;
+
+				text-align: right;
+
+				font-weight: 400;
+
+				list-style: none;
+
+				margin-right: 17px;
+
+				margin-top: 15px;
+
+			}
+
+			.search_words ul li a{
+
+				color: #fff;
+
+			}
+
+			.inp {
+
+				margin-top: 87px;
+
+			}
+
+		
+
+			.inp .ss {
+
+				display: flex;
+
+			}
+
+		
+
+			.inp input {
+
+				width: 420px;
+
+				height: 52px;
+
+				opacity: 0.9;
+
+				background: #FFFFFF;
+
+				box-sizing: border-box;
+
+				border: none;
+
+				padding-left: 15px;
+
+				font-size: 18px;
+
+			}
+
+			input:focus{
+
+				outline: none;
+
+				box-sizing: border-box;
+
+			}
+
+			.inp input:placeholder {
+
+				font-family: MicrosoftYaHei;
+
+				font-size: 18px;
+
+				color: #E1E1E1;
+
+				font-weight: 400;
+
+				padding-left: 15px;
+
+			}
+
+		
+
+			.inp .searchBtn {
+
+				width: 80px;
+
+				height: 52px;
+
+				background: url(https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/search_input.png) no-repeat center center #FF7F04;
+
+			}
+
+		
+
+			.top {
+
+				margin: 0 auto;
+
+				width: 1200px;
+
+				display: flex;
+
+				justify-content: space-between;
+
+				align-items: center;
+
+		
+
+			}
+
+		
+
+			.top .log {
+
+				font-family: MicrosoftYaHei;
+
+				font-size: 16px;
+
+				color: #FFFFFF;
+
+				letter-spacing: 0;
+
+				font-weight: 400;
+
+				opacity: 0.8;
+
+				position: relative;
+
+			}
+
+		
+
+			.top .log a {
+
+				font-family: MicrosoftYaHei;
+
+				font-size: 16px;
+
+				color: #FFFFFF;
+
+				opacity: 0.8;
+
+				cursor: pointer;
+
+			}
+
+		
+
+			.qrcode {
+
+				margin-top: 46px;
+
+				margin-right: 40px;
+
+			}
+
+		
+
+			.qrcode img {
+
+				width: 128px;
+
+				height: 128px;
+
+			}
+
+		
+
+			.qrcode p {
+
+				width: 144px;
+
+				height: 21px;
+
+				font-family: MicrosoftYaHei;
+
+				font-size: 16px;
+
+				color: #FFFFFF;
+
+				text-align: center;
+
+				font-weight: 400;
+
+				margin-left: -8px;
+
+			}
+
+		
+
+			.top .log .z-btn {
+
+				display: inline-block;
+
+				line-height: 30px;
+
+				font-size: 12px;
+
+				font-weight: 540;
+
+				padding: 0px 20px;
+
+				background: #C4E1FF;
+
+				border-radius: 16.5px;
+
+				color: #0C4BA2;
+
+				cursor: pointer;
+
+				/* margin-left: 10px; */
+
+			}
+
+			.login-box {
+
+				display: none;
+
+				position: absolute;
+
+				width: 99px;
+
+				height: 90px;
+
+				left: 0;
+
+			}
+
+		</style>
+
+		<script src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//js/common.js"></script>
+
+		<link rel="shortcut icon" href="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/favicon.ico">
+
+	</head>
+
+	<body>
+
+		<div class="background">
+
+			<div class="swiper-container swiperIndex">
+
+				<div class="swiper-wrapper">
+
+					<div class="swiper-slide"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/nav_background1.png"></div>
+
+					<div class="swiper-slide"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/nav_background2.png"></div>
+
+					<div class="swiper-slide"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/nav_background3.png"></div>
+
+				</div>
+
+				<!-- 如果需要分页器 -->
+
+				<!-- <div class="pagination"></div> -->
+
+			</div>
+
+		</div>
+
+		<header>
+
+			<div class="top">
+
+				<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/logo.png" alt="" class="network">
+
+				<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/slogan.png" class="personnel">
+
+				<div class="log">
+
+						<a class="login_text" id="login" href="https://www.rc.com.cn/ljrc/ggfw/pc/login.html">登录</a>
+
+				</div>
+
+			</div>
+
+<link rel="stylesheet" href="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//css/custom-pagination.min.css" />
+
+<script type="text/javascript" src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//js/custom-pagination.min.js"></script>
+
+<style type="text/css">
+
+	.header_bottom {
+
+		width: 100%;
+
+		border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+		margin-top: 35px;
+
+	}
+
+
+
+	.header_menu_wrap {
+
+		width: 1200px;
+
+		margin: 0 auto;
+
+	}
+
+
+
+	.header_menu_wrap .menu_ul {
+
+		display: flex;
+
+		margin: 0 auto;
+
+		display: flex;
+
+		justify-content: space-between;
+
+		align-items: center;
+
+	}
+
+
+
+	.header_menu_wrap .menu_ul li {
+
+		opacity: 0.8;
+
+		font-family: MicrosoftYaHei, serif;
+
+		font-size: 18px;
+
+		color: #FFFFFF;
+
+		letter-spacing: 0;
+
+		font-weight: 400;
+
+		list-style: none;
+
+		height: 37px;
+
+		cursor: pointer;
+
+	}
+
+
+
+	.header_menu_wrap .menu_ul li span {
+
+		padding-bottom: 10px;
+
+	}
+
+
+
+	.pointede {
+
+		font-family: MicrosoftYaHeiSemibold, serif;
+
+		font-size: 18px;
+
+		color: #FFFFFF;
+
+		letter-spacing: 0;
+
+		font-weight: 600;
+
+		border-bottom: 3px solid #fff;
+
+	}
+
+</style>
+
+<div class="header_bottom">
+
+    <div class="header_menu_wrap">
+
+        <ul class="menu_ul">
+
+            <li class="active" id="index" onclick="javascript:window.location.href=' https://www.rc.com.cn/ljrc/ggfw/pc/index.html'">
+
+	<span class="first_menu">首页</span>
+
+	</li>
+
+				<!--
+
+								<li id="wsbs" onclick="alert('敬请期待')"><span
+
+									class="first_menu">个人办事</span></li>
+
+							-->
+
+				<li id="wsbs"
+
+					onclick="javascript:window.location.href='https://www.rc.com.cn/ljrc/ggfw/pc/wsbs.html'">
+
+					<span class="first_menu">个人办事</span>
+
+				</li>
+
+				<!--
+
+								<li id="frbs" onclick="alert('敬请期待')"><span
+
+									class="first_menu">法人办事</span></li>
+
+							-->
+
+				<li id="frbs"
+
+					onclick="javascript:window.location.href='https://www.rc.com.cn/ljrc/ggfw/pc/frbs.html'">
+
+					<span class="first_menu">法人办事</span>
+
+				</li>
+
+				<!--
+
+								<li id="policy" onclick="javascript:window.location.href='https://www.rc.com.cn/ljrc/ggfw/pc/policy.html'"><span
+
+									class="first_menu">政策法规</span></li>
+
+							-->
+
+				<li id="policy"
+
+					onclick="javascript:window.location.href='https://www.rc.com.cn/ljrc/ggfw/pc/policy.html'">
+
+					<span class="first_menu">政策法规</span>
+
+				</li>
+
+				<!--
+
+								<li id="dyzjhome" onclick="javascript:window.location.href='https://www.rc.com.cn/ljrc/ggfw/pc/dyzjhome.html'"><span
+
+									class="first_menu">党员之家</span></li>
+
+							-->
+
+				<li id="dyzjhome"
+
+					onclick="javascript:window.location.href='https://www.rc.com.cn/ljrc/ggfw/pc/dyzjhome.html'">
+
+					<span class="first_menu">党员之家</span>
+
+				</li>
+
+				<li id="gccrcfw"
+
+					onclick="window.open('http://hljzc.renshenet.org.cn/login?redirect=%2Fhome')"><span
+
+						class="first_menu">职称服务</span></li>
+
+				<li id="jycyfw" onclick="window.open('https://jzlj.rc.com.cn/')"><span
+
+						class="first_menu">就在龙江</span></li>
+
+	</ul>
+
+	</div>
+
+	</div>
+
+
+
+<script>
+
+
+
+	// $(".menu_ul").find("li").on("click",function(){
+
+	// 　　　　$(this).addClass("pointed")
+
+	//        $(this).siblings().removeClass("pointed")
+
+	//             });
+
+	$(function () {
+
+		try {
+
+			var lis = $(".menu_ul li").length;
+
+			// $(".menu_ul li").css("width", 1200 / lis + "px");
+
+			var url = window.location.href;
+
+			var arr = url.split("/");
+
+			var suffix = arr[arr.length - 1];
+
+			var suffix1 = arr[arr.length - 2];
+
+			var id = suffix.split(".")[0];
+
+			// var id1 = suffix1.split(".")[0];
+
+			// if (id1 && $("#" + id1).length > 0) {
+
+			$("#" + id).find("span").siblings().removeClass("pointede");
+
+			$("#" + id).find("span").addClass("pointede");
+
+			// } else if (id && $("#" + id).length > 0) {
+
+			// 	$("#" + id).siblings().removeClass("active");
+
+			// 	$("#" + id).addClass("active");
+
+			// } else {
+
+			// 	var userType = "";
+
+			// 	var baseCode = "";
+
+			// 	if (userType && baseCode) {
+
+			// 		if (userType == "UT01") {
+
+			// 			id = "grfw";
+
+			// 		} else if (userType == "UT02") {
+
+			// 			id = "frfw";
+
+			// 		} else {
+
+			// 			id = "index";
+
+			// 		}
+
+			// 	} else {
+
+			// 		id = "index";
+
+			// 	}
+
+			// }
+
+			// $("#" + id).siblings().removeClass("active");
+
+			// $("#" + id).addClass("active");
+
+		} catch (e) { }
+
+	});
+
+</script>			<div class="inp_wrap">
+
+				<div class="inp">
+
+					<div class="ss">
+
+						<input type="text" placeholder="请输入关键词搜索" id="searchInput"><input type="submit" class="searchBtn" value=""
+
+						 onclick="fnSearch()">
+
+					</div>
+
+					<!-- <div><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/search_input.png" ></div> -->
+
+					<!-- <div class="search_words">
+
+						<ul>
+
+							<li>热点搜索：</li>
+
+							<div class="hotword">
+
+								<li>档案所在地查询</li>
+
+								<li>党员证明</li>
+
+								<li>户籍迁入</li>
+
+							</div>
+
+						</ul>
+
+					</div> -->
+
+				</div>
+
+				<div class="qrcode">
+
+					<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/qrcode_new2.jpg" alt="">
+
+					<p>龙江人才微信公众号</p>
+
+				</div>
+
+			</div>
+
+		</header>
+
+	</body>
+
+</html>
+
+<script type="text/javascript">
+
+	$(function () {
+
+		// getHotWords("service")
+
+
+
+		$('#login').mouseover(function () {
+
+			$('.login-box').show()
+
+		}).mouseout(function () {
+
+			$('.login-box').hide()
+
+		})
+
+
+
+		$('.login-box').mouseover(function() {
+
+			$(this).show()
+
+		}).mouseout(function () {
+
+			$(this).hide()
+
+		})
+
+	})
+
+	function form(config){
+
+		config = config || {};
+
+        var url = config.url,
+
+            method = config.method || 'GET',
+
+            target = config.target || '_self',
+
+            params = config.params || {};
+
+        var form = document.createElement('form');
+
+        form.action = url;
+
+        form.method = method;
+
+        form.target = target;
+
+
+
+        for(var param in params){
+
+        	var value = params[param],
+
+        	input = document.createElement('input');
+
+            input.type = 'hidden';
+
+            input.name = param;
+
+            input.value = value;
+
+
+
+            form.appendChild(input);
+
+        }
+
+
+
+      //将此form表单添加到页面主体body中
+
+      document.body.appendChild(form);
+
+      //手动触发，提交表单
+
+      form.submit();
+
+      //从body中移除form表单
+
+      document.body.removeChild(form);
+
+	}
+
+	// ajax
+
+	function post(url, param, successCallBack, failCallBack) {
+
+		var oReq = new XMLHttpRequest()
+
+		// oReq.addEventListener("load", function (res) {
+
+		// 	console.log(res)
+
+		// })
+
+		oReq.onreadystatechange = function () {
+
+			if(oReq.readyState === XMLHttpRequest.DONE && oReq.status === 200) {
+
+				successCallBack(oReq.response)
+
+			}
+
+		}
+
+		oReq.addEventListener("error", failCallBack)
+
+		oReq.open("POST", url)
+
+		oReq.send(param)
+
+	}
+
+	// 登录跳转type 0个人 1企业
+
+	function toLogin(type) {
+
+		var arr = location.pathname.split('/')
+
+		var toUrl = arr.pop().split('.')[0]
+
+
+
+		form({
+
+			url: TYPT_URL + "/loginTo",
+
+			method: "post",
+
+			params: {
+
+				"toUrl": "https://www.rc.com.cn/ljrc/ggfw/pc/api/skip/loginBack/" + toUrl + ".do",
+
+			}
+
+		})
+
+	}
+
+	// 搜索
+
+	function fnSearch() {
+
+		// let indexLibraryCode = $("#indexLibrary").val();
+
+		// let searchField = $("#searchInput").val();
+
+		// submitSearch(indexLibraryCode, searchField, 1);
+
+		var searchField = $("#searchInput").val();
+
+		location.href = "https://www.rc.com.cn/ljrc/ggfw/pc/search.html?domainFlag=&searchField=" + searchField +
+
+			"&indexLibraryCode=" + "contentC";
+
+		console.log(location.href);
+
+	}
+
+	var swiperIndex = new Swiper('.swiperIndex', {
+
+		loop: true,
+
+		// 循环模式选项
+
+		autoplay: 3000,
+
+		// 如果需要分页器
+
+		// pagination: {
+
+		// 	el: '.swiper-pagination',
+
+		// },
+
+		// pagination: '.pagination',
+
+
+
+	})
+
+	//获取热门词
+
+	function getHotWords(indexLibraryCode) {
+
+		var param = {
+
+			"indexLibraryCode": indexLibraryCode
+
+		}
+
+		Base.submit("", "https://www.rc.com.cn/ljrc/ggfw/pc/api/search/queryHotWordList.do?domainFlag=", param, null, true,
+
+			function(data) {
+
+				if (data.success) {
+
+					// console.log(data)
+
+					var arr = data.lists.list.list.slice(0, 3);
+
+					if (typeof arr != null && arr.length > 0) {
+
+						$('.hotword').empty();
+
+						$.each(arr, function(index, item) {
+
+							$('.hotword').append('<li><a href="javascript:void(0)" onclick=\"clickHotWord(&quot;' + item.hotWordSearch +
+
+								'&quot;);\" style="float: left;background-color: transparent;">' + item.hotWordSearch + '</a></li>')
+
+						})
+
+					}
+
+				}
+
+			},
+
+			function(data) {
+
+				console.log(data)
+
+			});
+
+	}
+
+	// 点击热词
+
+	function clickHotWord(hotWord) {
+
+	        var indexLibraryCode = $("#indexLibrary").val();
+
+	        location.href="https://www.rc.com.cn/ljrc/ggfw/pc/search.html?domainFlag=&searchField="+hotWord+"&indexLibraryCode="+indexLibraryCode;
+
+	    }
+
+</script>
+
+
+
+	</header>
+
+	<main>
+
+		<div class="swiper-container newsSwiper">
+
+			<div class="swiper-wrapper">
+
+							<div class="swiper-slide">
+
+										<a href="https://www.rc.com.cn/ljrc/ggfw/pc/sytp/1227114840032403456.html">
+
+											<img src="https://www.rc.com.cn/ljrc/ggfw/pc/api/base/downloadBusinessFile.do?isFile=true&fileId=-8895186645097720683"
+
+												alt="">
+
+										</a>
+
+										<p>档案见证成长  服务护航未来--省人才服务中心举办高校毕业生“档案开放日”主题活动</p>
+
+							</div>
+
+							<div class="swiper-slide">
+
+										<a href="https://www.rc.com.cn/ljrc/ggfw/pc/sytp/1144068648490360832.html">
+
+											<img src="https://www.rc.com.cn/ljrc/ggfw/pc/api/base/downloadBusinessFile.do?isFile=true&fileId=-8895191558540304315"
+
+												alt="">
+
+										</a>
+
+										<p>直播带岗激活“大美龙江”人才引擎</p>
+
+							</div>
+
+							<div class="swiper-slide">
+
+										<a href="https://www.rc.com.cn/ljrc/ggfw/pc/sytp/1144067754201833472.html">
+
+											<img src="https://www.rc.com.cn/ljrc/ggfw/pc/api/base/downloadBusinessFile.do?isFile=true&fileId=-8895191558540308320"
+
+												alt="">
+
+										</a>
+
+										<p>延时服务“不打烊”暖心为民“再升级”——黑龙江多项人才和就业公共服务事项实现“24小时自助办”</p>
+
+							</div>
+
+			</div>
+
+			<!-- 如果需要分页器 -->
+
+			<div class="pagination"></div>
+
+		</div>
+
+		<div class="news">
+
+			<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/headline.png" alt="">
+
+			<!-- <span>习近平出席中央人才工作会议并发表主要讲话</span> -->
+
+		</div>
+
+		<div class="news_information">
+
+			<div class="new_head">
+
+				<ul>
+
+					<li onclick="showxwdt(this)" class="pointed">新闻动态</li>
+
+					<li onclick="showtzgg(this)">通知公告</li>
+
+					<li onclick="showrczp(this)">求职招聘</li>
+
+				</ul>
+
+						<a class="morexwdt" href="https://www.rc.com.cn/ljrc/ggfw/pc/news.html">更多</a>
+
+						<!-- /zczx/index.jhtml?type=zczx1 -->
+
+						<a class="moretzgg" href="https://www.rc.com.cn/ljrc/ggfw/pc/noticeview.html">更多</a>
+
+						<!-- /zczx/index.jhtml?type=zczx1 -->
+
+				 <!--正式 -->
+
+						<a class="morerczp" href="https://www.rc.com.cn/ljrc/ggfw/pc/rczp.html">更多</a>
+
+						<!-- /zczx/index.jhtml?type=zczx1 -->
+
+			</div>
+
+			<div class="news_content">
+
+				<ul class="xwdt">
+
+								<li><a onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/news/1285451122886586368.html')"
+
+										title="聚才赋能促发展 校企携手向未来">聚才赋能促发展 校企携手向未来</a><span>2026-11-25</span>
+
+								</li>
+
+								<li><a onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/news/1285450665166385152.html')"
+
+										title="档案上“云” 服务更“近” ——同江市人力资源和社会保障综合服务中心率先完成本轮高校毕业生档案影像化加工任务">档案上“云” 服务更“近” ——同江市人力资源和社会保障综合服务中心率先完成本轮高校毕业生档案影像化加工任务</a><span>2026-11-25</span>
+
+								</li>
+
+								<li><a onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/news/1270982916717424640.html')"
+
+										title="聚力产教融合新实践 共绘校企协同新篇章">聚力产教融合新实践 共绘校企协同新篇章</a><span>2026-10-16</span>
+
+								</li>
+
+								<li><a onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/news/1270980544241594368.html')"
+
+										title="劳模匠心引航向 产教融合育人才">劳模匠心引航向 产教融合育人才</a><span>2026-10-16</span>
+
+								</li>
+
+								<li><a onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/news/1262648217757282304.html')"
+
+										title="校园引才汇青春力量 校企携手谋发展新篇">校园引才汇青春力量 校企携手谋发展新篇</a><span>2026-09-23</span>
+
+								</li>
+
+				</ul>
+
+				<ul class="tzgg">
+
+								<li><a title="关于开展2026年度中级职称核准工作的通知"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/noticeview/1282566262470471680.html')">关于开展2026年度中级职称核准工作的通知</a><span>2026-11-17</span>
+
+								</li>
+
+								<li><a title="关于开展2026年度下半年破格晋升高级职称评审工作的通知"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/noticeview/1280067556651298816.html')">关于开展2026年度下半年破格晋升高级职称评审工作的通知</a><span>2026-11-10</span>
+
+								</li>
+
+								<li><a title="省人才服务中心关于开展2026年度建设 工程专业中级职称评审工作的通知"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/noticeview/1275706728763633664.html')">省人才服务中心关于开展2026年度建设 工程专业中级职称评审工作的通知</a><span>2026-10-21</span>
+
+								</li>
+
+								<li><a title="省人才服务中心关于开展2026年度建设工程专业高级职称评审工作的通知"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/noticeview/1261541260968603648.html')">省人才服务中心关于开展2026年度建设工程专业高级职称评审工作的通知</a><span>2026-09-20</span>
+
+								</li>
+
+								<li><a title="关于做好2026年度全省职称评审工作及有关问题的通知"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/noticeview/1252468424316563456.html')">关于做好2026年度全省职称评审工作及有关问题的通知</a><span>2026-08-26</span>
+
+								</li>
+
+				</ul>
+
+				<ul class="rczp">
+
+								<li><a title="11月26日（周四）14:00 “龙江人才”直播带岗 即将开始"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/rczp/1285476450869440512.html')">11月26日（周四）14:00 “龙江人才”直播带岗 即将开始</a><span>2026-11-25</span>
+
+								</li>
+
+								<li><a title="11月12日（周四）14:00“龙江人才”直播带岗 即将开始"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/rczp/1280679027315830784.html')">11月12日（周四）14:00“龙江人才”直播带岗 即将开始</a><span>2026-11-11</span>
+
+								</li>
+
+								<li><a title="2026年民营企业服务月暨“职引未来”秋季专场大型招聘活动即将开始！"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/rczp/1278491817276878848.html')">2026年民营企业服务月暨“职引未来”秋季专场大型招聘活动即将开始！</a><span>2026-11-05</span>
+
+								</li>
+
+								<li><a title="10月29日（周四）14:00 “龙江人才”直播带岗 即将开始"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/rczp/1275301488233873408.html')">10月29日（周四）14:00 “龙江人才”直播带岗 即将开始</a><span>2026-10-28</span>
+
+								</li>
+
+								<li><a title="10月22日（周四）14:00“龙江人才”直播带岗 即将开始	"
+
+										onclick="javascript:window.open('https://www.rc.com.cn/ljrc/ggfw/pc/rczp/1272767436672217088.html')">10月22日（周四）14:00“龙江人才”直播带岗 即将开始	</a><span>2026-10-21</span>
+
+								</li>
+
+				</ul>
+
+			</div>
+
+		</div>
+
+		<!-- <div class="banner">
+
+			<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/banner1.png" alt="">
+
+		</div> -->
+
+		<div class="theme">
+
+			<h2><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/titlestyle.png">主题服务</h2>
+
+			<div class="swiper-container themeSwiper">
+
+				<div class="swiper-wrapper">
+
+								<div class="swiper-slide">
+
+									<a href="https://www.rc.com.cn/ljrc/ggfw/pc/gxbysfw.html">
+
+											<img style="width: 282px;height: 160px;"
+
+												src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/graduate_service.png"
+
+												alt="高校毕业生服务主题" />
+
+									</a>
+
+								</div>
+
+								<div class="swiper-slide">
+
+									<a href="https://www.rc.com.cn/ljrc/ggfw/pc/lddyfw.html">
+
+											<img style="width: 282px;height: 160px;"
+
+												src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/flow_service.png"
+
+												alt="流动党员服务" />
+
+									</a>
+
+								</div>
+
+								<div class="swiper-slide">
+
+									<a href="https://www.rc.com.cn/ljrc/ggfw/pc/kstbfw.html">
+
+											<img style="width: 282px;height: 160px;"
+
+												src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/cross_provincial.png"
+
+												alt="跨省通办服务" />
+
+									</a>
+
+								</div>
+
+					<div class="swiper-slide">
+
+						<a href="javascript:void(0);"
+
+							onclick="window.open('http://hljzc.renshenet.org.cn/login?redirect=%2Fhome')">
+
+							<img style="width: 282px;height: 160px;" src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/zcfw.png" />
+
+						</a>
+
+					</div>
+
+					<!-- <div class="swiper-slide"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/more_service.png"></div> -->
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="hot">
+
+			<h2><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/titlestyle.png">热门办事</h2>
+
+			<div class="swiper-container hotSwiper">
+
+				<div class="swiper-wrapper">
+
+								<div class="swiper-slide">
+
+										<div class="li rsda" data-order="0">
+
+											<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/document_service.png"
+
+												alt="高校毕业生档案接收服务平台" />
+
+									<p>高校毕业生档案接收服务平台</p>
+
+									<span>
+
+																		高校毕业生档案接收服务平台
+
+									</span>
+
+									<a href="javascript:void 0"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/pull.png"></a>
+
+								</div>
+
+				</div>
+
+								<div class="swiper-slide">
+
+										<div class="li rsda" data-order="1">
+
+											<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/document_service.png"
+
+												alt="人事档案服务" />
+
+									<p>人事档案服务</p>
+
+									<span>
+
+																		档案所在地查询
+
+																	| 开具调档函
+
+																	| 出具证明
+
+																	| 档案转出申报
+
+									</span>
+
+									<a href="javascript:void 0"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/pull.png"></a>
+
+								</div>
+
+				</div>
+
+								<div class="swiper-slide">
+
+										<div class="li lddy" data-order="2">
+
+											<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/flow.png" alt="流动党员服务" />
+
+									<p>流动党员服务</p>
+
+									<span>
+
+																		党员组织关系转入
+
+																	| 党员证明开具
+
+																	| 党组织关系转出
+
+																	| 党组织关系查询
+
+									</span>
+
+									<a href="javascript:void 0"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/pull.png"></a>
+
+								</div>
+
+				</div>
+
+								<div class="swiper-slide">
+
+										<div class="li zc" id="zc" data-order="3"
+
+											onclick="window.open('http://hljzc.renshenet.org.cn/login?redirect=%2Fhome')">
+
+											<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/position.png"
+
+												alt="职称服务" />
+
+									<p>职称服务</p>
+
+									<span>
+
+									</span>
+
+									<a href="javascript:void 0"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/pull.png"></a>
+
+								</div>
+
+				</div>
+
+								<div class="swiper-slide">
+
+										<div class="li tx" data-order="4">
+
+											<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/repair.png" alt="代办退休服务" />
+
+									<p>代办退休服务</p>
+
+									<span>
+
+											敬请期待
+
+									</span>
+
+									<a href="javascript:void 0"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/pull.png"></a>
+
+								</div>
+
+				</div>
+
+								<div class="swiper-slide">
+
+										<div class="li jth" data-order="5">
+
+											<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/talents_service.png"
+
+												alt="集体户服务" />
+
+									<p>集体户服务</p>
+
+									<span>
+
+											敬请期待
+
+									</span>
+
+									<a href="javascript:void 0"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/pull.png"></a>
+
+								</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		</div>
+
+		<div class="hot_content">
+
+						<div class="doc">
+
+							<ul id="ul_734963385057492992">
+
+											<!-- 高校毕业生档案接收服务平台 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/gxbysxxcj/1223201400300302.html"><span>高校毕业生档案接收服务平台</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/gxbysxxcj/1223201400300302.html')"><span>高校毕业生档案接收服务平台</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+							</ul>
+
+						</div>
+
+						<div class="doc">
+
+							<ul id="ul_625954660041449472">
+
+											<!-- 档案所在地查询 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100120.html"><span>档案所在地查询</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100120.html')"><span>档案所在地查询</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!-- 开具调档函 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100101.html"><span>开具调档函</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100101.html')"><span>开具调档函</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!-- 出具证明 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100102.html"><span>出具证明</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100102.html')"><span>出具证明</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!-- 档案转出申报 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100110.html"><span>档案转出申报</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/rsdafw/1223201400100110.html')"><span>档案转出申报</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+							</ul>
+
+						</div>
+
+						<div class="doc">
+
+							<ul id="ul_625955126632603648">
+
+											<!-- 党员证明开具 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500505.html"><span>党员证明开具</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500505.html')"><span>党员证明开具</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!-- 党组织关系转出 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500503.html"><span>党组织关系转出</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500503.html')"><span>党组织关系转出</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!-- 党组织关系查询 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500508.html"><span>党组织关系查询</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500508.html')"><span>党组织关系查询</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!-- 党员组织关系转入 -->
+
+												<li>
+
+													<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+													<a
+
+														href="https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500501.html"><span>党员组织关系转入</span></a>
+
+													<!-- <a href="javascript:void 0" onclick="handle('https://www.rc.com.cn/ljrc/ggfw/pc/lddy/1223201400500501.html')"><span>党员组织关系转入</span></a> -->
+
+												</li>
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+							</ul>
+
+						</div>
+
+						<div class="doc">
+
+							<ul id="ul_625954908667207680">
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+							</ul>
+
+						</div>
+
+						<div class="doc">
+
+							<ul id="ul_707466710172966912">
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+							</ul>
+
+						</div>
+
+						<div class="doc">
+
+							<ul id="ul_625954756292337664">
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+											<!--  -->
+
+											<!-- 		<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>2</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>3</span>
+
+													</li>
+
+													<li>
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+														<span>4</span>
+
+													</li> -->
+
+							</ul>
+
+						</div>
+
+			<!-- 		<div class="doc">
+
+					<ul>
+
+						<li>
+
+							<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+							<span>档案存放地查询2</span>
+
+						</li>
+
+						<li>
+
+							<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+							<span>档案存放地查询</span>
+
+						</li>
+
+						<li>
+
+							<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+							<span>档案存放地查询</span>
+
+						</li>
+
+						<li>
+
+							<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/Depository.png">
+
+							<span>档案存放地查询</span>
+
+						</li>
+
+					</ul>
+
+				</div> -->
+
+		</div>
+
+		<!-- <div class="others">
+
+				<h2><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/titlestyle.png">其他服务</h2>
+
+				<div class="swiper otherSwiper">
+
+					<div class="swiper-wrapper">
+
+						<div class="swiper-slide"><a href="https://www.rc.com.cn/ljrc/ggfw/pc/rcfwjgcx.html"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/talents_query.png"></a></div>
+
+						<div class="swiper-slide"><a href=""><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/interact.png"></a></div>
+
+						<div class="swiper-slide"><a href="https://www.rc.com.cn/ljrc/ggfw/pc/fwsxqd.html"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/service_list.png"></a></div>
+
+						<div class="swiper-slide"><a href="https://www.rc.com.cn/ljrc/ggfw/pc/lxyzzt.html"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/learnanddone.png"></a></div>
+
+						<div class="swiper-slide"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/learn.png"></div>
+
+					</div>
+
+				</div>
+
+			</div> -->
+
+		<div class="others">
+
+			<h2><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/titlestyle.png">其他服务</h2>
+
+			<div class="swiper-container otherSwiper">
+
+				<div class="swiper-wrapper">
+
+								<div class="swiper-slide">
+
+												<a href="https://www.rc.com.cn/ljrc/ggfw/pc/rcjg.html">
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/talents_query.png"
+
+															alt="黑龙江省各级公共就业人才服务机构查询" />
+
+												</a>
+
+								</div>
+
+								<div class="swiper-slide">
+
+												<a href="https://www.rc.com.cn/ljrc/ggfw/pc/WebCollaboration.html">
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/interact.png"
+
+															alt="网上互动" />
+
+												</a>
+
+								</div>
+
+								<div class="swiper-slide">
+
+												<a href="https://www.rc.com.cn/ljrc/ggfw/pc/fwsxzn.html">
+
+														<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/service_list.png"
+
+															alt="服务事项指南" />
+
+												</a>
+
+								</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</main>
+
+	<div class="statistics">
+
+		<h2><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/titlestyle.png">数据统计</h2>
+
+		<div class="count">
+
+			<div class="total1 total">
+
+				<span>访问总量</span>
+
+				<i></i>
+
+				<div>
+
+					<h1 id="fwzl">0</h1>
+
+					<p>人次</p>
+
+				</div>
+
+			</div>
+
+			<div class="num num1">
+
+				<div class="total">
+
+					<span>信息发布</span>
+
+					<i></i>
+
+					<div>
+
+						<h1 id="xxfb">0</h1>
+
+						<p>条</p>
+
+					</div>
+
+				</div>
+
+				<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/splite.png"">
+
+				<div class=" num_r">
+
+				<span>政策:</span>
+
+				<div>
+
+					<h3 id="zcfg">0</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+			<div class="num_r">
+
+				<span>通知公告:</span>
+
+				<div>
+
+					<h3 id="tzgg">0</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="num2 num">
+
+			<div class="total">
+
+				<span>互动交流</span>
+
+				<i></i>
+
+				<div>
+
+					<h1 id="hdjl">0</h1>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+			<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/splite.png">
+
+			<div class="num_r">
+
+				<span>建议:</span>
+
+				<div>
+
+					<h3 id="jy">0</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+			<div class="num_r">
+
+				<span>咨询:</span>
+
+				<div>
+
+					<h3 id="zx">216</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+			<div class="num_r">
+
+				<span>投诉:</span>
+
+				<div>
+
+					<h3 id="ts">0</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="num3 num">
+
+			<div class="total">
+
+				<span>办事访问</span>
+
+				<i></i>
+
+				<div>
+
+					<h1 id="bsfw">0</h1>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+			<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/splite.png">
+
+			<div class="num_r">
+
+				<span>网办:</span>
+
+				<div>
+
+					<h3 id="wb">0</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+			<div class="num_r">
+
+				<span>窗口:</span>
+
+				<div>
+
+					<h3 id="ck">0</h3>
+
+					<p>条</p>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</div>
+
+	</div>
+
+	<footer id="footer">
+
+<!DOCTYPE html>
+
+<html>
+
+
+
+<head>
+
+	<meta charset="utf-8">
+
+	<title></title>
+
+</head>
+
+
+
+<body>
+
+	<footer>
+
+		<div class="footer_inp">
+
+			<!-- <div class="footer_zs1"><script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='https://dcs.conac.cn/js/10/000/0000/61038894/CA100000000610388940003.js' type='text/javascript'%3E%3C/script%3E"));</script></div> -->
+
+			<div class="footer_zs1">
+
+				<!--异步加载-->
+
+				<script
+
+					type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='https://dcs.conac.cn/js/10/000/0000/61038894/CA100000000610388940003.js' type='text/javascript' defer%3E%3C/script%3E"));</script>
+
+			</div>
+
+			<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/friendlink.png">
+
+			<select onchange="if(this.value){window.open(this.value)}">
+
+				<option selected disabled>-- 政府网站 --</option>
+
+				<option value="https://www.gov.cn/">中华人民共和国中央人民政府</option>
+
+				<option value="https://www.hlj.gov.cn/">黑龙江省人民政府</option>
+
+				<option value="http://www.harbin.gov.cn/">哈尔滨市人民政府</option>
+
+			</select>
+
+			<select onchange="if(this.value){window.open(this.value)}">
+
+				<option selected disabled>-- 人才网站 --</option>
+
+				<option value="https://www.newjobs.com.cn/">中国国家人才网</option>
+
+				<option value="https://www.jobonline.cn/">就业在线</option>
+
+				<option value="https://www.tjtalents.com.cn/">天津市人才服务中心</option>
+
+				<option value="http://www.ynhr.com/">云南人才网</option>
+
+				<option value="http://222.68.19.232/indexWebAction.action">上海人才服务网</option>
+
+				<option value="https://www.gxrc.com/">广西人才网</option>
+
+				<option value="https://www.scrc168.com/WebSite/UI_1Home/Index">四川人才网</option>
+
+				<option value="http://www.hxrc.com/">海峡人才网（福建）</option>
+
+				<option value="http://www.hnrcsc.com/">湖南人才网</option>
+
+				<option value="https://www.jxrcw.com/">江西人才人事网</option>
+
+				<option value="http://www.ynhr.com/">云南人才网</option>
+
+				<option value="https://www.gszhaopin.com/">甘肃人才网</option>
+
+			</select>
+
+			<select onchange="if(this.value){window.open(this.value)}">
+
+				<option value selected disabled>-- 媒体链接 --</option>
+
+				<option value="http://www.hljnews.cn/">黑龙江新闻网</option>
+
+				<option value="http://epaper.hljnews.cn/">黑龙江经济日报</option>
+
+				<option value="http://www.hlj.xinhuanet.com/">新华网黑龙江频道</option>
+
+				<option value="https://www.chinanews.com.cn/">中新网</option>
+
+			</select>
+
+			<!-- <div>黑龙江人才网<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/spread.png" alt=""></div>
+
+				<div>黑龙江人才网<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/spread.png" alt=""></div>
+
+				<div>黑龙江人才网<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/spread.png" alt=""></div>
+
+				<div>黑龙江人才网<img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/spread.png" alt=""></div> -->
+
+		</div>
+
+		<div class="footer_txt">
+
+			<!-- <span>联系我们|帮助|隐私|条款</span> -->
+
+			<!-- <span> Copyright © 2021 黑龙江省人才服务中心</span> -->
+
+			<span> Copyright © 2021 黑ICP备2022002964号</span>
+
+			<!--<span> 运维电话：18246839579</span>-->
+
+		</div>
+
+	</footer>
+
+</body>
+
+
+
+</html>
+
+<style type="text/css">
+
+	.footer_txt {
+
+		display: flex;
+
+		flex-direction: column;
+
+		align-items: center;
+
+		margin-top: 40px;
+
+	}
+
+
+
+	.footer_txt span:nth-child(1) {
+
+		opacity: 0.6;
+
+		font-family: MicrosoftYaHei;
+
+		font-size: 16px;
+
+		color: #FFFFFF;
+
+		letter-spacing: 0;
+
+		font-weight: 400;
+
+	}
+
+
+
+	.footer_txt span:nth-child(2) {
+
+		margin-top: 12px;
+
+		opacity: 0.4;
+
+		font-family: MicrosoftYaHei;
+
+		font-size: 14px;
+
+		color: #FFFFFF;
+
+		letter-spacing: 0;
+
+		font-weight: 400;
+
+	}
+
+
+
+	footer {
+
+		width: 100%;
+
+		height: 200px;
+
+		background: #294060;
+
+		overflow: hidden;
+
+	}
+
+
+
+	.footer_inp {
+
+		display: flex;
+
+		width: 1200px;
+
+		margin: 32px auto;
+
+		justify-content: space-between;
+
+	}
+
+
+
+	.footer_zs1 {
+
+		position: relative;
+
+		top: -30px;
+
+	}
+
+
+
+	.footer_inp select {
+
+		position: relative;
+
+		width: 320px;
+
+		height: 40px;
+
+		opacity: 0.22;
+
+		border: 1px solid #FFFFFF;
+
+		opacity: 0.8;
+
+		font-family: MicrosoftYaHei;
+
+		font-size: 16px;
+
+		/* color: #FFFFFF; */
+
+		/* background-color: transparent; */
+
+		letter-spacing: 0;
+
+		font-weight: 400;
+
+		/* padding: 10px 0 9px 16px; */
+
+		box-sizing: border-box;
+
+	}
+
+
+
+	.footer_inp div img {
+
+		position: absolute;
+
+		right: 6px;
+
+		top: 18px;
+
+	}
+
+</style>	</footer>
+
+	<div class="easybtn">
+
+		<!-- <dl class="item item0">
+
+				<dt><a target="_blank" href="https://www.rc.com.cn/ljrc/ggfw/pc/WebCollaboration.html"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/feedback.png"><span>投诉建议</span></a></dt>
+
+			</dl> -->
+
+		<!-- <dl class="item item1">
+
+				<dt><a target="_blank" href="https://www.rc.com.cn/ljrc/ggfw/pc/yhzx.html"><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/query.png"><span>办结查询</span></a></dt>
+
+			</dl>
+
+			<dl class="item item1">
+
+				<dt><a target="_blank" href=""><img src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/counterfeit.png"><span>防伪查验</span></a></dt>
+
+			</dl> -->
+
+		<dl class="item item1">
+
+			<dt><a target="_blank" href="https://www.rc.com.cn/ljrc/ggfw/pc/zxjj.html"><img
+
+						src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/center.png"><span>中心简介</span></a></dt>
+
+		</dl>
+
+		<dl class="item item1">
+
+			<dt><a target="_blank" href="https://www.rc.com.cn/ljrc/ggfw/pc/WebCollaboration.html"><img
+
+						src="https://www.rc.com.cn/psp/resource/ljrc/HLJRCWT//images/common/comProblem.png"><span>常见问题</span></a></dt>
+
+		</dl>
+
+	</div>
+
+</body>
+
+
+
+</html>
+
+<script type="text/javascript">
+
+	let isLogin = false;
+
+	$(function () {
+
+		getUserInfo();
+
+	})
+
+	// 获取登录信息
+
+	function getUserInfo() {
+
+		Base.submit("", "https://www.rc.com.cn/ljrc/ggfw/pc/api/base/getUserSession.do", {}, null, null, function (res) {
+
+			if (res.serviceSuccess && res.resultData.data) {
+
+				// type = res.resultData.data.loginUser.unifiedPlatformLoginBo.type
+
+				// token = res.resultData.data.loginUser.unifiedPlatformLoginBo.token
+
+				isLogin = true
+
+			}
+
+		}, function (err) { })
+
+	}
+
+	// 热门服务跳转
+
+	function handle(url) {
+
+		if (isLogin) {
+
+			window.location.href = url
+
+		} else {
+
+			alert('请先登录！')
+
+		}
+
+	}
+
+	// swiper
+
+	let newsSwiper = new Swiper('.newsSwiper', {
+
+		loop: true, // 循环模式选项
+
+		// 如果需要分页器
+
+		// pagination: {
+
+		// 	el: '.swiper-pagination',
+
+		// },
+
+		pagination: '.pagination',
+
+		paginationClickable: true,
+
+		autoplay: 3000,
+
+		autoplayDisableOnInteraction: false,
+
+	})
+
+	let otherSwiper = new Swiper(".otherSwiper", {
+
+		slidesPerView: 5,
+
+		// spaceBetween: 24,
+
+		freeMode: true,
+
+		autoplay: true
+
+	});
+
+	let themeSwiper = new Swiper(".themeSwiper", {
+
+		// spaceBetween: 24,
+
+		slidesPerView: 4,
+
+		freeMode: true,
+
+		// autoplay: 3000,
+
+	});
+
+	let hotSwiper = new Swiper(".hotSwiper", {
+
+		slidesPerView: 4,
+
+		// spaceBetween: 24,
+
+		freeMode: false,
+
+		autoplay: 3000,
+
+		loop: true,
+
+		autoplayDisableOnInteraction: false,
+
+		onSwiperCreated: function (swiper) {
+
+			$('.hotSwiper').on('mouseenter', function (e) {
+
+				// console.log('stop autoplay');
+
+				hotSwiper.stopAutoplay();
+
+			})
+
+			$('.hotSwiper').on('mouseleave', function (e) {
+
+				// console.log('start autoplay');
+
+				hotSwiper.startAutoplay();
+
+			})
+
+			$(".hot_content .doc").eq(0).css("display", "block")
+
+			// $('.hot ul li').click(function(){
+
+			// 	let index = $(this).index()
+
+			// 	alert(index)
+
+			// })
+
+			$('.hot .li').each(function (index, element) {
+
+				$(this).mouseover(function () {
+
+					// console.log($(this))
+
+					// $(".hot_content").find("div").css("display","none")
+
+					// $(".hot_content .doc").eq(index).css("display","block")
+
+					$(".hot_content .doc").eq($(this).attr("data-order")).show().siblings()
+
+						.hide()
+
+					$('.hot .li').removeClass('active')
+
+					$(this).addClass('active')
+
+				})
+
+			})
+
+		}
+
+	});
+
+	//通知公告
+
+	function showtzgg(e) {
+
+		$(".tzgg").css("display", "block")
+
+		$(".xwdt").css("display", "none")
+
+		$(".rczp").css("display", "none")
+
+		$(".moretzgg").css("display", "block")
+
+		$(".morexwdt").css("display", "none")
+
+		$(".morerczp").css("display", "none")
+
+		$(e).addClass("pointed")
+
+		$(e).siblings().removeClass("pointed")
+
+	}
+
+	//新闻动态
+
+	function showxwdt(e) {
+
+		$(".xwdt").css("display", "block")
+
+		$(".tzgg").css("display", "none")
+
+		$(".rczp").css("display", "none")
+
+		$(".morexwdt").css("display", "block")
+
+		$(".moretzgg").css("display", "none")
+
+		$(".morerczp").css("display", "none")
+
+		$(e).addClass("pointed")
+
+		$(e).siblings().removeClass("pointed")
+
+	}
+
+	//人才招聘
+
+	function showrczp(e) {
+
+		$(".rczp").css("display", "block")
+
+		$(".xwdt").css("display", "none")
+
+		$(".tzgg").css("display", "none")
+
+		$(".morerczp").css("display", "block")
+
+		$(".morexwdt").css("display", "none")
+
+		$(".moretzgg").css("display", "none")
+
+		$(e).addClass("pointed")
+
+		$(e).siblings().removeClass("pointed")
+
+	}
+
+
+
+	$(function () {
+
+		// serviceList()
+
+		queryContentPage()
+
+	})
+
+	function queryContentPage(pageNo) {
+
+		Base.submit("", "https://www.rc.com.cn/ljrc/ggfw/pc/api/base/getStatisticsInfo.do", null, null, null, function (data) {
+
+			let contentList = data.resultData.data
+
+			$("#fwzl").text(contentList.webVisit)
+
+			$("#zcfg").text(contentList.政策法规)
+
+			$("#tzgg").text(contentList.通知公告)
+
+			$("#jy").text(contentList.suggestCount)
+
+			$("#zx").text(contentList.askCount)
+
+			$("#ts").text(contentList.complaintCount)
+
+			$("#wb").text(contentList.internetCount)
+
+			$("#ck").text(contentList.winCount)
+
+			$("#bsfw").text(contentList.allCount)
+
+			let xxfbCount = $("#zcfg").text() - 0 + ($("#tzgg").text() - 0)
+
+			let hdjlCount = $("#jy").text() - 0 + ($("#zx").text() - 0) + ($("#ts").text() - 0)
+
+			$("#xxfb").text(xxfbCount)
+
+			$("#hdjl").text(hdjlCount)
+
+		})
+
+	};
+
+	// function serviceList() {
+
+	// 	let param = {
+
+	// 		'channelIds': '625954660041449472',
+
+	// 		"count": 4,
+
+	// 		"pageNo":1,
+
+	// 	};
+
+	// 	Base.submit("", "https://www.rc.com.cn/ljrc/ggfw/pc/api/service/queryServiceList.do",param, null, null, function(data) {
+
+	// 		console.log(data);
+
+	// 	})
+
+	// };
+
+</script><script type="text/javascript">
+
+    $(function () {
+
+        $(document).keydown(function (e) {
+
+            // 屏蔽回退键盘
+
+            var target = e.srcElement || e.target;
+
+            if ((e.keyCode == 8) && target && ((target.type != "text"
+
+                && target.type != "textarea" && !$(target).attr("contenteditable")
+
+                && target.type != "password"&& target.type != "number") || target.readOnly || target.disabled)) {
+
+                e.keyCode = 0;
+
+                e.cancelBubble = true;
+
+                e.returnValue = false;
+
+                // e.stopPropagation works in Firefox.
+
+                if (e.stopPropagation) {
+
+                    e.stopPropagation();
+
+                    e.preventDefault();
+
+                }
+
+            }
+
+            var isIE = !!(document.all);
+
+            var key;
+
+            var srcObj;
+
+            if (isIE) {
+
+                key = e.keyCode;
+
+                srcObj = e.srcElement;
+
+            } else {
+
+                key = e.which;
+
+                srcObj = e.target;
+
+            }
+
+            if (srcObj == null) srcObj = e.target;
+
+            if (key == null) key = e.which;
+
+            if (key == 13 && srcObj.type != 'button' && srcObj.type != 'submit'
+
+                && srcObj.type != 'reset' && srcObj.type != 'textarea'
+
+                && srcObj.type != '') {
+
+                var el = Base._getNextFormField(srcObj.id);
+
+                if (el) {
+
+                    Base.focus(el.id);
+
+                    // 时间组件已默认选中,如果再在这里选中,会出现闪动问题,20130628,liys修改
+
+                    if ($(el).hasClass("Wdate")) {
+
+                    } else if (el.type == "text")
+
+                        el.select();
+
+                }
+
+                return false;
+
+            }
+
+        });
+
+        setTimeout(function () {
+
+            $("#pageloading").remove();
+
+        }, 1);
+
+    });
+
+
+
+    // 通用切换分页方法
+
+    function fnSwitchPage(curPageNo, pageIndex) {
+
+        var href = "\/ljrc/ggfw/pc/index.html";
+
+        var query = "";
+
+        var pageNo = "0";
+
+        if (query === "") {
+
+            query += "?pageNo=";
+
+        } else {
+
+            query += "&pageNo=";
+
+        }
+
+        if (curPageNo < 1) {
+
+            curPageNo = "0";
+
+        }
+
+        var pageNos = pageNo.split(",");
+
+        pageNos[pageIndex - 1] = curPageNo;
+
+        href = href + query + pageNos.join(",");
+
+        window.location.href = encodeURI(href);
+
+    }
+
+</script>
+

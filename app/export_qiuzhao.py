@@ -230,7 +230,7 @@ def write_qiuzhao(data_dir: str | Path) -> dict[str, Any]:
         snapshot["status"]["item_count"] = len(snapshot["items"])
         snapshot["status"]["retention_deleted_count"] = before_retention - len(snapshot["items"])
         shasha_input = snapshot
-    for filename in ("jobs.json", "server-jobs.json"):
+    for filename in ("jobs.json", "server-jobs.json", "server-talent-jobs.json"):
         source_path = target / filename
         if not source_path.exists():
             continue

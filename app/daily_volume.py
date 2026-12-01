@@ -143,6 +143,8 @@ def _gongkao_source(row: Mapping[str, Any]) -> str:
     upstream = str(extra.get("upstream_source") or "").strip().casefold()
     subsource = str(extra.get("subsource") or "").strip().casefold()
     source_site = str(extra.get("source_site") or "").strip().casefold()
+    if subsource == "talent_centers":
+        return "人才服务中心·" + str(extra.get("talent_source_name") or "未标注")
     if upstream == "feishu_sheet" or subsource == "feishu_sheet":
         return "校招鸭事业单位购买表"
     if upstream == "wanqing_feishu" or subsource == "wanqing_feishu":

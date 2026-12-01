@@ -1,0 +1,596 @@
+
+
+<!doctype html>
+<html lang="en">
+ <head> 
+  <meta charset="UTF-8"> 
+  <title>央国企招聘</title> 
+  <meta http-equiv="X-UA-Compatible" content="IE=8; IE=9; IE=10"> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/jquery-1.11.0.min.js"></script> 
+  <script>
+
+    var Netof = new Object();
+
+    var rootpath = "https://www.snhrm.com";
+
+    var BasePath="https://www.snhrm.com/nethall/resource/sys";
+
+    var resPath="https://res.snhrm.com:6312/resource/sxrcfw/pc";
+
+    var siteid = '110053';
+
+    var logintype = '1';
+
+    var datatype = '1';
+
+    var dynamicsuffix = '.jhtml';
+
+    /**
+
+     * 浏览器支持
+
+     * @module jqueryExt
+
+     * @depends jquery
+
+     */
+
+    jQuery.browser = {};
+
+    jQuery.browser.mozilla = /firefox/.test(navigator.userAgent.toLowerCase());
+
+    jQuery.browser.webkit = /webkit/.test(navigator.userAgent.toLowerCase());
+
+    jQuery.browser.opera = /opera/.test(navigator.userAgent.toLowerCase());
+
+    jQuery.browser.msie11 = /rv:11.0/.test(navigator.userAgent.toLowerCase());
+
+    jQuery.browser.msie = /msie/.test(navigator.userAgent.toLowerCase()) || jQuery.browser.msie11;
+
+</script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/rdkey/AESUtil.js?v=9.9.9"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/rdkey/security.js?v=9.9.9"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.Util.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.UIManager.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/initiaLization.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.alert.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.ajax.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.forms.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.tabs.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.fit.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.print.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.feedback.js"></script> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/date/WdatePicker.js"></script> 
+  <!-- 弹窗 --> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.openFancybox.js"></script> 
+  <!-- cookie 操作 --> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/js/jquery.cookie.js"></script> 
+  <!-- datagrid --> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.datagrid.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.base.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.checkbox.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.core.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.dataview.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.editors.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.group.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.pager.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.radioselect.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/grid.rowselect.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/GB2312.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/sortable.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/event.drag-2.2.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/datetimeMask.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/numberBox.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/validateBox.js" type="text/javascript"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/datagrid/selectInput.js" type="text/javascript"></script> 
+  <!-- 上传 --> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/plupload/plupload.full.min.js"></script> 
+  <!-- rpc --> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/autoSuggest/autosuggest.js"></script> 
+  <!-- 表单验证 --> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/plugins/validform/css/validform.css"> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/validform/Validform_v5.3.2-dev.js"></script> 
+  <!-- 弹窗 --> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/plugins/fancybox/new.fancybox.css"> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/fancybox/jquery.fancybox.js" type="text/javascript"></script> 
+  <!--统计--> 
+  <!--<script src="https://www.snhrm.com/nethall/resource/sys/js/netof/visitstats.js" type="text/javascript"></script>--> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/js/netof/Netof.cms.js" type="text/javascript"></script> 
+  <!-- webuploader--> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/plugins/webuploader/css/webuploader.css"> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/plugins/webuploader/css/responsiveslides.css"> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/webuploader/js/webuploader.js"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/webuploader/js/responsiveslides.js"></script> 
+  <script src="https://www.snhrm.com/nethall/resource/sys/plugins/webuploader/js/upload.js"></script> 
+  <!--weui--> 
+  <!--<link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/plugins/weui/css/jquery-weui.css">--> 
+  <!--<script src="https://www.snhrm.com/nethall/resource/sys/plugins/weui/js/jquery-weui.js"></script>--> 
+  <!--审核路径--> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/plugins/auditPath/auditPath.css"> 
+  <script type="text/javascript" src="https://www.snhrm.com/nethall/resource/sys/plugins/auditPath/auditPath.js"></script> 
+ </head>
+ <body>
+  <input id="publicKeyExponent" value="10001" type="hidden"> 
+  <input id="publicKeyModulus" value="a8845a935c273bdcaabce94f16879fe2c54e28a219120378926ade8bf6e798aea7929ce4ff69a491329418f44e5d0d8492c1ddc46e6b41d84c2f61979ac14903c340fc20549b1660d0f39b91e8b278e3e6d4150bd46d97dae1a4dbd1da53700fecb2794ddac02498f2612840739664c1fce32cbf446a388754ebc6988621f1d3" type="hidden"> 
+  <script>
+
+    $(document).ready(function(){
+
+        initData();
+
+        function initData(){
+
+        
+
+        }
+
+    });
+
+
+
+    function btnValids(formId,btn,beforeCheck,beforeFunc,callbackFunc){
+
+        if(formId && btn){
+
+            $("#"+formId).Validform({
+
+                btnSubmit:"#"+btn,
+
+                tiptype:function(msg,o,cssctl){
+
+                    if(!o.obj.is("form")){
+
+                        var objtip=o.obj.parent().parent().find(".Validform_checktip");
+
+                        cssctl(objtip,o.type);
+
+                        objtip.text(msg);
+
+                        var infoObj=o.obj.parent().parent().find(".info");
+
+                        if(o.type==2){
+
+                            infoObj.fadeOut(200);
+
+                        }else{
+
+                            if(infoObj.is(":visible")){return;}
+
+
+
+                            infoObj.css({
+
+                                left:10,
+
+                                top:-47
+
+                            }).show().animate({
+
+                                top:-37
+
+                            },200);
+
+                        }
+
+                    }
+
+                },
+
+                beforeCheck:function(curform){
+
+
+
+                    if(beforeCheck != null && typeof beforeCheck=="function"){
+
+                        beforeCheck();
+
+                    }
+
+                },
+
+                beforeSubmit:function(curform){
+
+                    if(beforeFunc != null && typeof beforeFunc=="function"){
+
+                        beforeFunc();
+
+                    }
+
+
+
+                },
+
+                callback:function(data){
+
+                    if(callbackFunc != null && typeof callbackFunc=="function" ){
+
+                        callbackFunc();
+
+                    }
+
+
+
+                }
+
+            });
+
+        }
+
+    }
+
+
+
+
+
+
+
+</script> 
+  <!-- css皮肤 --> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/css/base.css"> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/css/assColor.css"> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/css/wt.css"> 
+  <link rel="stylesheet" href="https://www.snhrm.com/nethall/resource/sys/css/alert.css"> 
+  <style>
+    .firstRow,.firstRow th ,.firstRow td,.firstRow~tr th,.firstRow~tr td {border:1px solid #DDDDDD!important;}
+    </style> 
+  <meta charset="UTF-8"> 
+  <title>央国企招聘</title> 
+  <link rel="stylesheet" href="https://res.snhrm.com:6312/resource/sxrcfw/pc/css/sxny/common.css"> 
+  <link rel="stylesheet" href="https://res.snhrm.com:6312/resource/sxrcfw/pc/css/sxny/ny5.css"> 
+  <link rel="stylesheet" href="https://res.snhrm.com:6312/resource/sxrcfw/pc/css/sxny/page.css">      
+  <meta charset="utf-8"> 
+  <title></title> 
+  <link rel="stylesheet" type="text/css" href="https://res.snhrm.com:6312/resource/sxrcfw/pc/css/wz_hb/header.css"> 
+  <style>
+
+			.top_right a {
+
+				color: inherit;
+
+				text-decoration: none;
+
+				outline: none;
+
+				cursor: pointer;
+
+			}
+
+
+
+			.top_right a:hover {
+
+				text-decoration: none;
+
+				opacity: 0.9;
+
+				color: blue;
+
+			}
+
+
+
+			.hover_box {
+
+				width: 191px;
+
+				height: 232px;
+
+				visibility: hidden;
+
+				opacity: 0;
+
+				position: absolute;
+
+				right: 0px;
+
+				top: calc(50% - 116px);
+
+				transition: all .5s;
+
+				z-index: 99;
+
+				background: #fff;
+
+				-webkit-background-size: 100%;
+
+				background-size: 100%;
+
+				border: 1px solid #e4e9f3;
+
+				box-shadow: 1px 1px 7px 0px rgba(0, 0, 0, 0.32);
+
+				text-align: left;
+
+			}
+
+
+
+			.hover_box img {
+
+				width: 159px;
+
+				height: 162px;
+
+				display: block;
+
+				border: solid 1px #dddddd;
+
+				margin: 13px 19px 8px 13px;
+
+			}
+
+
+
+			.hover_box .Arrow {
+
+				float: left;
+
+				width: 0;
+
+				height: 0;
+
+				border-width: 8px;
+
+				border-style: solid;
+
+				border-color: transparent #fff transparent transparent;
+
+				position: absolute;
+
+				left: -18px;
+
+			}
+
+
+
+			.qrcode:hover .hover_box {
+
+				visibility: visible;
+
+				opacity: 1;
+
+				right: 20px;
+
+				top: calc(50% - 116px);
+
+			}
+
+
+
+			.firlin {
+
+				color: black;
+
+				text-align: center;
+
+			}
+
+
+
+			.syx {
+
+				margin-top: 5%;
+
+				font-size: 20px;
+
+				position: absolute;
+
+				left: 36%;
+
+				color: #0041ac;
+
+			}
+
+		</style>   
+  <div class="head_container"> 
+   <div class="top_left"> 
+    <span>陕西人才网欢迎您！</span> 
+   </div> 
+   <div class="top_right"> 
+    <span><a href="http://sfrz.shaanxi.gov.cn/sysauthserver/authorize?response_type=code&amp;redirect_uri=http%3A%2F%2F1.85.55.147%3A8003%2Fssologin%2Flogin%3Fservice%3Dhttps%3A%2F%2Fwww.snhrm.com%2Fmember%2FmemberCenter.jhtml%3Fflag%3Dfalse%3Ferror%3Dinvalid_token%26error_description%3D%3F%3F%3F%3F%3F%3F%3F%3F%3F%3Ftoken%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%3Faccess_token%3F&amp;client_id=000000022" target="_blank">登录</a>&nbsp;|&nbsp;</span> 
+    <span><a href="https://sfrz.shaanxi.gov.cn/#/sysauth-v3/index/register?redirect_loginuri=http%3A%2F%2Fzwfw.shaanxi.gov.cn%2Ficity%2Fpublic%2Findex&amp;redirect_uri=http%3A%2F%2Fzwfw.shaanxi.gov.cn%2Ficity%2Fpublic%2Findex&amp;client_id=000000001&amp;pass_ok=true" target="_blank">注册</a>&nbsp;|&nbsp;</span> 
+    <span class="qrcode"> 微信公众号 
+     <div class="hover_box"> 
+      <div class="Arrow"></div> 
+      <!-- 微信公众号二维码  正式3708703  测试243605--> 
+      <img src="https://res.snhrm.com:6312/file/sxrcfw/202001/15789060543251512556607.jpg" alt=""> 
+      <div class="firlin">
+       <span style="">中国西安人才市场微信公众号</span>
+      </div> 
+     </div> </span> 
+   </div> 
+   <!--清除浮动--> 
+   <div style="clear: both;"></div> 
+   <div class="logo"></div> 
+   <div class="syx">
+    （试运行）
+   </div> 
+   <div class="xuanchunimg"></div> 
+   <div class="search-container"> 
+    <input type="text" placeholder="全站文字搜索" class="search-input" id="allsearchKey" onkeydown="fnKeyDown(event)"> 
+    <button class="search-button" onclick="fnSearch()">搜索<span class="icon"><img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/wz_hb/search.png"></span></button> 
+   </div> 
+  </div> 
+  <!--导航条--> 
+  <nav class="dh"> 
+   <ul> 
+    <li id="dh_wzsy" onclick="dhSeleted('dh_wzsy')" class="dhitem" style="margin-left: 2%;"><a href="https://www.snhrm.com" target="_top">首页</a></li> 
+    <li id="dh_gxbys" onclick="dhSeleted('dh_gxbys')" class="dhitem"><a href="https://www.snhrm.com/gxbysfw/index.jhtml" target="_top">高校毕业生服务</a></li> 
+    <li id="dh_zpfw" onclick="dhSeleted('dh_zpfw')" class="dhitem"><a href="https://www.snhrm.com/zpfw/index.jhtml" target="_top">招聘服务</a></li> 
+    <li id="dh_rcfw" onclick="dhSeleted('dh_rcfw')" class="dhitem"><a href="https://www.snhrm.com/rcfw/index.jhtml" target="_top">人才服务</a></li> 
+    <li id="dh_gzdt" onclick="dhSeleted('dh_gzdt')" class="dhitem"><a href="https://www.snhrm.com/gzdt/index.jhtml" target="_top">工作动态</a></li> 
+    <li id="dh_ywbl" onclick="dhSeleted('dh_ywbl')" class="dhitem"><a href="https://www.snhrm.com/ywbl/index.jhtml" target="_top">业务办理</a></li> 
+   </ul> 
+  </nav>   
+  <script src="https://res.snhrm.com:6312/resource/sxrcfw/pc/js/sxwz/jquery-3.3.1.js"></script> 
+  <script>
+
+	function dhSeleted(dhid) {
+
+		// 移除class
+
+		$('.dhitem').removeClass('dhitem_seleted');
+
+		// 添加class
+
+		$('#' + dhid).addClass('dhitem_seleted');
+
+	}
+
+
+
+	function fnKeyDown(event) {
+
+		if (event.keyCode == 13) {
+
+			fnSearch()
+
+		}
+
+	}
+
+
+
+	function fnSearch() {
+
+		//alert($("#searchKey").val());
+
+		openNewWindow("https://www.snhrm.com/qjss/index.jhtml?q=" + $("#allsearchKey").val() + "&searchtype=0");
+
+	}
+
+
+
+	function openNewWindow(URL) {
+
+		window.open(URL, '_blank');
+
+	}
+
+</script> 
+  <main> 
+   <div class="main_container clearfix"> 
+    <div class="BreadNav">
+     <a href="https://www.snhrm.com" class="home">首页</a> &gt; 
+     <a href="https://www.snhrm.com/zpfw/index.jhtml" class="home">招聘服务</a> &gt; 央国企招聘 
+    </div> 
+    <div class="slideNav"> 
+     <a href="https://www.snhrm.com/zyxx/index.jhtml"> 
+      <div class="des">
+       重要信息
+      </div> </a> 
+     <a href="https://www.snhrm.com/zphx/index.jhtml"> 
+      <div class="des">
+       招聘会讯
+      </div> </a> 
+     <a href="https://www.snhrm.com/zdxyzp/index.jhtml"> 
+      <div class="des">
+       重点行业招聘
+      </div> </a> 
+     <a href="https://www.snhrm.com/ygqzp/index.jhtml"> 
+      <div class="des desSelect">
+       央国企招聘
+      </div> </a> 
+     <a href="https://www.snhrm.com/gwysydwzl/index.jhtml"> 
+      <div class="des">
+       公务员事业单位招录
+      </div> </a> 
+     <a href="https://www.snhrm.com/zpwzlb/index.jhtml"> 
+      <div class="des">
+       招聘文章轮播
+      </div> </a> 
+    </div> 
+    <div class="qesMain"> 
+     <div class="qesBox"> 
+      <div class="qesitemBox clearfix"> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8526257.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 西安航天发动机有限公司招聘公告 </span> <span class="qes_puttime">2026-12-01</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8526063.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 陕西安科安全生产技术研究所有限公司人员劳务派遣人员招聘公告 </span> <span class="qes_puttime">2026-11-30</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8524438.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 陕西黄金集团2027年招聘计划 </span> <span class="qes_puttime">2026-11-27</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8522797.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 陕西健康医疗集团健康管理有限公司2026年度招聘公告 </span> <span class="qes_puttime">2026-11-26</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8522208.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 西安市地下管网建设发展有限公司2026年招聘公告 </span> <span class="qes_puttime">2026-11-26</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8520990.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 陕西安科安全生产技术研究所有限公司人员招聘公告 </span> <span class="qes_puttime">2026-11-25</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8520866.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 咸阳非金属矿研究设计院有限公司2026年度招聘公告 </span> <span class="qes_puttime">2026-11-25</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8520805.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 陕西建工投资集团有限公司招聘公告 </span> <span class="qes_puttime">2026-11-25</span> </a> 
+       </div> 
+       <div class="qesitem"> 
+        <a href="https://www.snhrm.com/ygqzp/8519782.jhtml" target="_blank" class="link_put"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/sxny/wj.png" alt=""> <span class="puttit"> 中国建筑一局（集团）有限公司西北分公司2027届校园招聘简章 </span> <span class="qes_puttime">2026-11-24</span> </a> 
+       </div> 
+      </div> 
+      <div class="qespageBox"> 
+       <link href="https://www.snhrm.com/nethall/resource/sys/css/page.css" rel="stylesheet" type="text/css"> 
+       <div class="pager_new"> 
+        <span class="disabled"> 首页 </span>
+        <span class="disabled"> 上一页 </span> 
+        <span class="current">1</span> 
+        <a href="https://www.snhrm.com/ygqzp/index_1.jhtml">2</a> 
+        <a href="https://www.snhrm.com/ygqzp/index_2.jhtml">3</a> 
+        <a href="https://www.snhrm.com/ygqzp/index_3.jhtml">4</a> 
+        <a href="https://www.snhrm.com/ygqzp/index_4.jhtml">5</a> 
+        <a href="https://www.snhrm.com/ygqzp/index_1.jhtml">下一页</a> 
+        <a href="https://www.snhrm.com/ygqzp/index_170.jhtml">尾页</a> 
+        <!--channelPage_hasNextPage--> 
+       </div> 
+      </div> 
+     </div> 
+    </div> 
+   </div> 
+  </main>    
+  <meta charset="utf-8"> 
+  <title></title> 
+  <link rel="stylesheet" type="text/css" href="https://res.snhrm.com:6312/resource/sxrcfw/pc/css/wz_hb/foot.css">   
+  <div class="foot_container"> 
+   <div class="fontdiv font_1"> 
+    <span id="bqmsg">版权所有：©1996 - 2025 中国西安人才市场管理委员会办公室 陕西省人才交流服务中心</span> 
+   </div> 
+   <div class="fontdiv"> 
+    <a href="https://beian.miit.gov.cn " target="_blank" class="babh"> <span class="span_1">工信部备案编号：陕ICP备 17000680 号</span> </a> 
+    <span class="span_1">陕公网安备 61011302000637 号</span> 
+   </div> 
+   <div class="fontdiv"> 
+    <span>地址：西安市莲湖区习武园 39 号（710003）</span> 
+    <span class="span_1">业务咨询电话：029 - 88125858</span> 
+   </div> 
+   <div class="footlogo"> 
+    <a href="//bszs.conac.cn/sitename?method=show&amp;id=6FAFC242E1C8DD6BE053022E1AACC29A" target="_blank"> <img src="https://res.snhrm.com:6312/resource/sxrcfw/pc/img/wz_hb/footlogo.png" alt=""> </a> 
+   </div> 
+  </div>   
+  <script src="https://res.snhrm.com:6312/resource/sxrcfw/pc/js/sxwz/jquery-3.3.1.js"></script> 
+  <script>
+  var date1=new Date();
+
+  var year = date1.getFullYear();
+  var msg="版权所有 ©1996 - "+year+" 中国西安人才市场管理委员会办公室 陕西省人才交流服务中心";
+  $("#bqmsg").html(msg)
+</script> 
+  <script disable-devtool-auto src="https://res.snhrm.com:6312/resource/sxrcfw/pc/comm/js/disable-devtool.0.3.7.min.js" md5="B43FB381E5CACF3F6402BA573397B7B6" tk-name="ddtk" interval="200" clear-log="false"></script> 
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?09d79762f0c2eae0568ff18a721b0796";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script> 
+  <script src="https://res.snhrm.com:6312/resource/sxrcfw/pc/js/sxny/jquery-3.3.1.js"></script> 
+  <script src="https://res.snhrm.com:6312/resource/sxrcfw/pc/js/sxny/common.js"></script> 
+  <script src="https://res.snhrm.com:6312/resource/sxrcfw/pc/js/sxny/jquery.z-pager.js"></script> 
+  <script src="https://res.snhrm.com:6312/resource/sxrcfw/pc/js/sxny/ny5.js"></script>  
+ </body>
+</html>

@@ -1,0 +1,3133 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html>
+
+
+
+<head>
+
+<title>首页-中原人才网</title>
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="renderer" content="webkit">
+
+<meta name="keywords" content="河南招聘,河南招聘信息,河南招聘网政府下属人才市场,中原人才网,中原人才网,河南工作,河南找工作,郑州找工作,郑州工作,河南省招聘,郑州招聘,全省性招聘会,河南现场招聘,郑州现场招聘,河南省招聘会,毕业生求职,毕业生专场招聘" />
+
+<meta name="description" content="招聘、找工作、发布职位等各种信息!中原人才网是河南省人力资源和社会保障厅下属河南省人才交流中心（河南省人才市场管理办公室、河南省大中专毕业生就业指导中心）的唯一官方网站。中原人才网立足河南、辐射全国，竭诚为个人提供最新最准确的企业职位招聘信息，为企业提供人才信息，帮助个人求职者与企业搭建最佳的沟通平台。" />
+
+<link rel="shortcut icon" href="/static/92/default/images/ico/favicon.ico" />
+
+
+
+ 
+
+
+
+ <!--脚步js引入-->
+
+<script src="/static/92/default/lib/js/jquery-3.5.0.js" type="text/javascript"></script>
+
+<script src="/static/92/default/lib/js/swiper.min.js" type="text/javascript"></script>
+
+<script src="/static/public/js/lib/jquery/jquery.cookie.js" type="text/javascript"></script>
+
+<script src="/static/92/default/js/public.js" type="text/javascript"></script>
+
+<script src="/static/92/default/js/jquery.easing.min.js" type="text/javascript"></script>
+
+
+
+<script src="/static/92/default/lib/js/gotop.js" type="text/javascript"></script>
+
+
+
+
+
+ <link rel="stylesheet" href="/static/public/js/lib/bootstrap/css/nav.css" type="text/css">
+
+<link rel="stylesheet" href="/static/public/js/lib/bootstrap/css/bootstrap.css" type="text/css">
+
+<script src="/static/public/js/lib/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+
+<link rel="stylesheet" href="/static/public/js/lib/bootstrap-validator/css/bootstrapValidator.css" type="text/css">
+
+<script src="/static/public/js/lib/bootstrap-validator/js/bootstrapValidator.js" type="text/javascript"></script>
+
+<script src="/static/public/js/lib/bootstrap-validator/js/language/zh_CN.js"></script>
+
+<script src="/static/public/js/lib/layer/layer.js" type="text/javascript"></script>
+
+<link rel="stylesheet" href="/static/public/js/ui/city/city.css" />
+
+<script src="/static/public/js/ui/city/xf.selcity.js" type="text/javascript"></script>
+
+<link rel="stylesheet" href="/static/public/js/lib/date-time/bootstrap-datetimepicker.min.css" />
+
+<script src="/static/public/js/lib/date-time/bootstrap-datetimepicker.min.js"></script>
+
+<script src="/static/public/js/lib/date-time/bootstrap-datetimepicker.zh-CN.js"></script>
+
+<script src="/static/public/js/lib/multiple-select/multiple-select.js" type="text/javascript"></script>
+
+<!--引入分享插件-->
+
+<script src="/static/public/js/lib/bdshare.js"></script>
+
+
+
+<!--公共样式引用-->
+
+<link rel="stylesheet" href="/static/92/default/css/font/iconfont.css"/>
+
+
+
+ <link rel="stylesheet" href="/static/92/default/css/global.css">
+
+ <!--公共样式-->
+
+ <link rel="stylesheet" href="/static/92/default/css/public.css">
+
+
+
+ <!--swiper轮播插件样式-->
+
+<link rel="stylesheet" href="/static/92/default/lib/css/swiper.min.css">
+
+<!--css3鼠标悬浮特效-->
+
+<link rel="stylesheet" href="/static/92/default/css/hover-effects.css">
+
+
+
+<script>
+
+var _hmt = _hmt || [];
+
+(function() {
+
+  var hm = document.createElement("script");
+
+  hm.src = "https://hm.baidu.com/hm.js?174678d4b6d7f9ef280130cfd70e1b14";
+
+  var s = document.getElementsByTagName("script")[0]; 
+
+  s.parentNode.insertBefore(hm, s);
+
+})();
+
+</script>
+
+<script>
+
+var  _hmt  =  _hmt  ||  [];
+
+(function()  {
+
+    var  hm  =  document.createElement("script");
+
+    hm.src  =  "https://hm.baidu.com/hm.js?278cbaa6b95b976eee97722fa454e7f0";
+
+    var  s  =  document.getElementsByTagName("script")[0];  
+
+    s.parentNode.insertBefore(hm,  s);
+
+})();
+
+</script>
+
+
+
+  
+
+ 
+
+ <!--脚步js引入-->
+
+
+
+<!--[if !IE]> -->
+
+
+
+<!--首页轮播-->
+
+
+
+<!-- <![endif]-->
+
+<!--[if IE]>
+
+<![endif]-->
+
+
+
+<script type="text/javascript">
+
+	var CTX = "",CTXSTATIC="/static/92/default";
+
+	
+
+	function onSuccess(event, xhr, settings) {
+
+		
+
+	 	 var responseStr=xhr.responseText;
+
+	 	 try{
+
+	 	  var data=eval("("+responseStr+")");
+
+          if(data.result==-1){
+
+        	  document.domain = "";
+
+		    	$.xfLogin({loginType:"1"});
+
+		 	 }else if(data.result==-2){
+
+		 		document.domain = "";
+
+		 		$.xfLogin({loginType:"2"});
+
+		 	 } else if(data.result==0){
+
+		 		$.messageBox({type:"error",content:data.message})
+
+		 	 } 
+
+	 	 }catch(e){
+
+	 		 
+
+	 	 }
+
+	     
+
+   }
+
+	$(document).ajaxSuccess(onSuccess);
+
+</script>
+
+
+
+<script type="text/javascript">
+
+function f_replace(keys){
+
+	return keys.replace(/[^\u4e00-\u9fa5\a-zA-Z0-9]{0,}$/, '');
+
+}
+
+function f_replace_space(keys){
+
+    return keys.replace(/\s/g,"");
+
+}
+
+</script>
+
+<script>
+
+var _hmt = _hmt || [];
+
+(function() {
+
+  var hm = document.createElement("script");
+
+  hm.src = "https://hm.baidu.com/hm.js?174678d4b6d7f9ef280130cfd70e1b14";
+
+  var s = document.getElementsByTagName("script")[0]; 
+
+  s.parentNode.insertBefore(hm, s);
+
+})();
+
+</script>
+
+<script>
+
+var  _hmt  =  _hmt  ||  [];
+
+(function()  {
+
+    var  hm  =  document.createElement("script");
+
+    hm.src  =  "https://hm.baidu.com/hm.js?278cbaa6b95b976eee97722fa454e7f0";
+
+    var  s  =  document.getElementsByTagName("script")[0];  
+
+    s.parentNode.insertBefore(hm,  s);
+
+})();
+
+</script>
+
+
+
+ <script src="/static/public/js/ui/validPhone.js" type="text/javascript"></script>
+
+  
+
+ 
+
+ 
+
+ <link rel="stylesheet" href="/static/92/default/css/style.css">
+
+ <meta name="keywords" content="政府下属人才市场、河南工作、河南找工作、郑州找工作、郑州工作、河南省招聘、郑州招聘、全省性招聘会、河南现场招聘、郑州现场招聘、河南省招聘会、毕业生求职、毕业生专场招聘、河南求职、郑州求职">
+
+<meta name="Description" content="中原人才网是河南省人力资源和社会保障厅下属河南省人才交流中心（河南省人才市场管理办公室、河南省大中专毕业生就业指导中心）的唯一官方网站。中原人才网立足河南、辐射全国，竭诚为个人提供最新最准确的企业职位招聘信息，为企业提供人才信息，帮助个人求职者与企业搭建最佳的沟通平台。">
+
+
+
+ <script type="text/javascript">
+
+ var CTX="",fileDirectory="/upload/";
+
+ </script>
+
+</head>
+
+
+
+ <body >
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!--顶部导航-->
+
+  
+
+<div class="xf-header-wrapper wAll">
+
+<div class="xf-top wAll">
+
+    <div class="main clearfix">
+
+        <div class="xf-top-left lf">
+
+            <span class="xf-top-welcome">中原人才网欢迎你！</span>
+
+        </div>
+
+        <div class="xf-top-right rt">
+
+            
+
+                
+
+                
+
+                
+
+                    <a class="xf-top-login lf" target="_self" onclick="loginOrReg('log')" href="javascript:void(0)" style="text-decoration:none;" onmouseover="this.style.color='#4A90E2';this.children[1].style.color='#4A90E2';" onmouseout="this.style.color='#ffffff';this.children[1].style.color='#ffffff';">
+
+                        <img src="/static/92/default/images/dl.png" alt="登录" class="xf-top-icon">
+
+                        <span style="text-decoration:none;">登录</span>
+
+                    </a>
+
+                    <a class="xf-top-register lf" href="/reg/public.html" style="text-decoration:none;" onmouseover="this.style.color='#4A90E2';this.children[1].style.color='#4A90E2';" onmouseout="this.style.color='#ffffff';this.children[1].style.color='#ffffff';">
+
+                        <img src="/static/92/default/images/zc.png" alt="注册" class="xf-top-icon">
+
+                        <span style="text-decoration:none;">注册</span>
+
+                    </a>
+
+                
+
+            
+
+        </div>
+
+    </div>
+
+</div>  
+
+ <!--主导航-->
+
+<div class="xf-nav wAll">
+
+   <div class="main">
+
+       <div class="xf-nav-box clearfix">
+
+           <div class="xf-nav-logo hAll pointer" onclick="window.location.href='/index.html'">
+
+               <img src="/upload//jobfair/2021-04/10000018940000.png" onerror="this.src='/static/92/default/images/logo.png';this.onerror=null" alt="">
+
+           </div>
+
+           <div class="xf-nav-rt hAll">
+
+               <ul class="clearfix">
+
+               
+
+              
+
+                    
+
+                    
+
+                      <li class="active" nav-val="item_NAV_INDEX_ONE_SY">
+
+                           <a href="/index.html" target="_self" >首页</a>
+
+                      </li>
+
+                    
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_ZBDG">
+
+                            <a href="/newLive/#/" target="_blank" >直播带岗 </a>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_ZPH">
+
+                            <a href="javascript:void(0)" target="_self" >招聘会 </a>
+
+                            
+
+                                 <ul class="clearfix">
+
+                                    
+
+                                        <li><a href="/fair/net/index.html" target="_self" >网络招聘会</a></li>
+
+                                    
+
+                                        <li><a href="/fair/index.html" target="_self" >现场招聘会</a></li>
+
+                                    
+
+                                        <li><a href="/fair/school/index.html" target="_self" >专项活动</a></li>
+
+                                    
+
+                                </ul>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_CHZN">
+
+                            <a href="/news/detail/318671.html" target="_self" >参会指南 </a>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_DWSS">
+
+                            <a href="javascript:void(0)" target="_self" >招聘单位 </a>
+
+                            
+
+                                 <ul class="clearfix">
+
+                                    
+
+                                        <li><a href="/personjob/index" target="_self" >职位搜索</a></li>
+
+                                    
+
+                                        <li><a href="/corp/index " target="_blank" >单位搜索</a></li>
+
+                                    
+
+                                        <li><a href="/attachment/index" target="_blank" >单位风采</a></li>
+
+                                    
+
+                                </ul>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_ZWFW">
+
+                            <a href="https://www.hnrcjl.cn/" target="_blank" >公共服务 </a>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_JYET">
+
+                            <a href="/mapjob/index" target="_self" >就业E图 </a>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+              
+
+                    
+
+                    
+
+                    
+
+                      <li nav-val="item_NAV_INDEX_ONE_JYET">
+
+                            <a href="/campusrecruit/index" target="_self" >校园招聘 </a>
+
+                            
+
+                       </li>
+
+                    
+
+               
+
+                   
+
+               </ul>
+
+           </div>
+
+           <div class="xf-nav-right-img rt hAll">
+
+               <img src="/static/92/default/images/fwywd.png" alt="服务有温度 就业有保障">
+
+           </div>
+
+       </div>
+
+   </div>
+
+</div>
+
+</div>
+
+<script type="text/javascript">
+
+    function site_init(){
+
+        layer.confirm('确定要使用当前模板', {icon: 3, title:'提示'}, function(index){
+
+            $.get("/system/init",function(data){
+
+                layer.alert(data.message);
+
+            });
+
+        });
+
+    }
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+
+    .main {
+
+        width: 1200px;
+
+        margin: auto;
+
+    }
+
+
+
+    .flex {
+
+        display: flex;
+
+    }
+
+
+
+    .flex-1 {
+
+        flex: 1;
+
+    }
+
+
+
+    .flex-bwt {
+
+        display: flex;
+
+        justify-content: space-between;
+
+    }
+
+
+
+    .flex-evenly {
+
+        display: flex;
+
+        justify-content: space-evenly;
+
+    }
+
+
+
+    .flex-start {
+
+        display: flex;
+
+        justify-content: flex-start;
+
+    }
+
+
+
+    .marT-8 {
+
+        margin-top: -8px;
+
+    }
+
+
+
+    .marT-18 {
+
+        margin-top: -18px;
+
+    }
+
+
+
+    .pad20 {
+
+        padding: 20px;
+
+    }
+
+
+
+    .marL10 {
+
+        margin-left: 10px;
+
+    }
+
+
+
+    .marR10 {
+
+        margin-right: 10px;
+
+    }
+
+
+
+    .marR20 {
+
+        margin-right: 10px;
+
+    }
+
+
+
+    .marT10 {
+
+        margin-top: 10px;
+
+    }
+
+
+
+    .radius10 {
+
+        border-radius: 10px;
+
+    }
+
+
+
+    .marB10 {
+
+        margin-bottom: 10px;
+
+    }
+
+
+
+    .font26 {
+
+        font-size: 26px;
+
+    }
+
+
+
+    .wrap {
+
+        flex-wrap: wrap;
+
+    }
+
+
+
+    .c-a {
+
+        color: #918e8e;
+
+    }
+
+
+
+    .font-26 {
+
+        font-size: 26px;
+
+    }
+
+
+
+    .l-item {
+
+        width: 292px;
+
+        height: 110px;
+
+        background: #e9e9e9;
+
+        box-sizing: border-box;
+
+        padding: 10px 20px;
+
+        cursor: pointer;
+
+    }
+
+
+
+    .l-item:hover {
+
+        width: 292px;
+
+        height: 110px;
+
+        background: #e9e9e9;
+
+        box-sizing: border-box;
+
+        padding: 10px 20px;
+
+
+
+    }
+
+
+
+
+
+    .active .imgR {
+
+        display: none;
+
+    }
+
+
+
+    .l-item:hover p {
+
+        color: #fff;
+
+    }
+
+
+
+    .l-item:hover .imgR {
+
+        display: none;
+
+    }
+
+
+
+
+
+    .l-item:nth-child(1):hover,
+
+    .active1 {
+
+        background: url(/static/92/default/images/attachment/dwfc.png) no-repeat;
+
+        background-size: 100% 100%;
+
+    }
+
+
+
+
+
+    .l-item:nth-child(2):hover,
+
+    .active2 {
+
+        background: url(/static/92/default/images/attachment/zbdg.png) no-repeat;
+
+        background-size: 100% 100%;
+
+    }
+
+
+
+    .l-item:nth-child(3):hover,
+
+    .active3 {
+
+        background: url(/static/92/default/images/attachment/zyzd.png) no-repeat;
+
+        background-size: 100% 100%;
+
+    }
+
+
+
+    .items {
+
+        width: 290px;
+
+        height: 170px;
+
+        position: relative;
+
+        margin-right: 10px;
+
+        margin-bottom: 10px;
+
+        box-sizing: border-box;
+
+
+
+
+
+    }
+
+
+
+    .items:nth-child(3n) {
+
+        margin-right: 0px;
+
+    }
+
+
+
+    .imgsize {
+
+        width: 100%;
+
+        height: 170px;
+
+        border-radius: 10px;
+
+    }
+
+
+
+    .p-line {
+
+        position: absolute;
+
+        width: 100%;
+
+        height: 40px;
+
+        line-height: 40px;
+
+        font-size: 16px;
+
+        padding-left: 10px;
+
+        bottom: 0;
+
+        background: rgba(255, 255, 255, 0.3);
+
+        box-sizing: border-box;
+
+    }
+
+
+
+    .p-line:hover {
+
+        background-color: #4b6bbe;
+
+        color: #fff;
+
+    }
+
+
+
+    .p-play {
+
+        position: absolute;
+
+        top: 50%;
+
+        left: 50%;
+
+        transform: translate(-50%, -50%);
+
+    }
+
+</style>
+
+
+
+
+
+<!--右侧菜单-->
+
+<!--右侧初始菜单-->
+
+<div class="xf-show-menu xf-showMenu-fixed" id="xf-show-menu">
+
+    <div class="xf-right-bluebar">
+
+        <ul class="xf-right-barlist">
+
+            <!--右侧导航：3个二维码通用条目（由 webQRCodeMarkerModel 一次性返回3条 caad02=微官网/订阅号/微信小程序 渲染）-->
+
+
+
+                <li class="xf-right-item xf-item-wgw">
+                    <a class="wAll xf-right-icon" title="微官网">
+                        <span class="xf-right-iconwrap">
+                            <img src="/static/92/default/images/wgw.png" alt="微官网">
+                        </span>
+                        <span class="xf-right-label">微官网</span>
+                        <div class="sys-codeLogin trans">
+                                <img src="/upload//avatar/2026-05/d16dc7b0d7194166bcfec6284bcc801b.png" alt="微官网二维码"/>
+                            <p class="textCenter u-f font-15">
+                                扫描二维码<br>访问微官网
+                            </p>
+                        </div>
+                    </a>
+                </li>
+
+
+
+                <li class="xf-right-item xf-item-dyh">
+                    <a class="wAll xf-right-icon" title="订阅号">
+                        <span class="xf-right-iconwrap">
+                            <img src="/static/92/default/images/gzh.png" alt="订阅号">
+                        </span>
+                        <span class="xf-right-label">订阅号</span>
+                        <div class="sys-codeLogin trans">
+                                <img src="/upload//avatar/2019-03/10000013820085.jpg" alt="订阅号二维码"/>
+                            <p class="textCenter u-f font-15">
+                                扫描二维码<br>关注微信订阅号
+                            </p>
+                        </div>
+                    </a>
+                </li>
+
+
+
+                <li class="xf-right-item xf-item-wxxcx">
+                    <a class="wAll xf-right-icon" title="微信小程序">
+                        <span class="xf-right-iconwrap">
+                            <img src="/static/92/default/images/xcx.png" alt="微信小程序">
+                        </span>
+                        <span class="xf-right-label">微信<br/>小程序</span>
+                        <div class="sys-codeLogin trans">
+                                <img src="/upload//avatar/2026-01/6f917d39b2d44002b3d8aad8af5ae854.jpg" alt="微信小程序二维码"/>
+                            <p class="textCenter u-f font-15">
+                                扫描二维码<br>进入微信小程序
+                            </p>
+                        </div>
+                    </a>
+                </li>
+
+
+            <li class="xf-right-item xf-item-fbzw">
+
+                <a href="/admin/corp/position/layout/add" class="wAll xf-right-icon" title="发布职位">
+
+                    <span class="xf-right-iconwrap">
+
+                        <img src="/static/92/default/images/fbzw.png" alt="发布职位">
+
+                    </span>
+
+                    <span class="xf-right-label">发布<br/>职位</span>
+
+                </a>
+
+            </li>
+
+            <li class="xf-right-item xf-item-cjjl">
+
+                <a href="/admin/person/person/layout/editPersonalMessage" class="wAll xf-right-icon" title="创建简历">
+
+                    <span class="xf-right-iconwrap">
+
+                        <img src="/static/92/default/images/cjjl.png" alt="创建简历">
+
+                    </span>
+
+                    <span class="xf-right-label">创建<br/>简历</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div class="xf-right-topwrap">
+
+        <div class="xf-right-topcircle">
+
+            <a class="xf-right-topbtn" onclick="returnTop();" title="返回顶部">
+
+                <img src="/static/92/default/images/jt.png" alt="返回顶部">
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="index-banner-container">
+
+    <div class="main hAll">
+
+        <div class="new-banner-container">
+
+            <div class="new-banner-slide">
+
+                <ul class="slide">
+
+                        <li><a target="_blank" style="cursor: pointer;" onclick="addClickCount(9727,'https://www.zyrc.com.cn/com/new/thematic?thdId=983',1)">
+            <img src="/upload//avatar/2026-12/200bc0f174eb448f9ef18987ca7a6f31.jpg" alt="">
+    </a></li>
+    <li><a target="_blank" style="cursor: pointer;" onclick="addClickCount(9690,'https://www.zghnrc.gov.cn/outsideFairDetail/2113558592609628161',1)">
+            <img src="/upload//avatar/2026-11/0fa493862d9848f793e7142057446492.jpg" alt="">
+    </a></li>
+    <li><a target="_blank" style="cursor: pointer;" onclick="addClickCount(9694,'https://www.zghnrc.gov.cn/outsideFairDetail/2114611833746345985',1)">
+            <img src="/upload//avatar/2026-11/3d369d5454c74c73ba3c4bb148fa77d6.jpg" alt="">
+    </a></li>
+    <li><a target="_blank" style="cursor: pointer;" onclick="addClickCount(9462,'https://www.zyrc.com.cn/com/new/thematic?thdId=903',1)">
+            <img src="/upload//avatar/2026-07/05a5f032526645748715e055023a0bbd.jpg" alt="">
+    </a></li>
+    <li><a target="_blank" style="cursor: pointer;" onclick="addClickCount(9707,'https://www.zyrc.com.cn/fair/school/detail/10000134210040/1',1)">
+            <img src="/upload//avatar/2026-11/5f31be09a528475ba9e0e98cc3dc42a7.jpg" alt="">
+    </a></li>
+
+
+                </ul>
+
+                <div class="buttonlist"></div>
+
+            </div>
+
+        </div>
+
+        <div class="home-search-overlay">
+
+            <div class="home-search-box">
+
+                <span class="home-search-icon">
+
+                    <img src="/static/92/default/images/sousuo.png" alt="搜索">
+
+                </span>
+
+                <input type="text" id="home-keyword" placeholder="请输入单位/职位名称或关键字" onkeyup="this.value=f_replace(this.value)" class="home-search-input" onkeypress="if(event.keyCode==13){$('input.home-search-btn').click();}">
+
+                <input type="submit" class="home-search-btn" value="搜索">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!--资讯-->
+
+<div class="index-newsMove">
+    <div class="main">
+        <div class="index-newsBox">
+            <div class="index-newsTab">
+                <ul class="clearfix">
+                    <li class="index-newsTab-item active" data-tab="0" onmouseover="switchNewsTab(0)">
+                        <span>招聘公告</span>
+                        <a target="_blank" href="/news/0/1/list.html?type=ZPGG" class="news-more-link"><i class="iconfont icon-iconset0424"></i>查看更多</a>
+                    </li>
+                    <li class="index-newsTab-item" data-tab="1" onmouseover="switchNewsTab(1)">
+                        <span>招聘会讯</span>
+                        <a target="_blank" href="/news/0/1/list.html?type=ZPHX" class="news-more-link"><i class="iconfont icon-iconset0424"></i>查看更多</a>
+                    </li>
+                    <li class="index-newsTab-item" data-tab="2" onmouseover="switchNewsTab(2)">
+                        <span>机关事业单位招聘专区</span>
+                        <a target="_blank" href="/news/0/1/list.html?type=XZZQ" class="news-more-link"><i class="iconfont icon-iconset0424"></i>查看更多</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="index-newsContent">
+                <div class="index-newsContent-item active" id="news-tab-0">
+                    <div class="news-col">
+                        <ul>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322113.html" class="block ellipsis" title="河南省气象部门2027年度事业单位公开招聘应届高校毕业生公告（第1号）">
+                                        河南省气象部门2027年度事业单位公开招聘应届高校毕业生公告（第1号）
+                                    </a>
+                                    <span class="news-date">11-12</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322111.html" class="block ellipsis" title="网络空间部队信息工程大学2027年度文职人员招聘计划">
+                                        网络空间部队信息工程大学2027年度文职人员招聘计划
+                                    </a>
+                                    <span class="news-date">11-11</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322038.html" class="block ellipsis" title="郑州美术学院2026教务员招聘公告">
+                                        郑州美术学院2026教务员招聘公告
+                                    </a>
+                                    <span class="news-date">10-09</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/H4rpJB5K9iXvIDqcU8cQEQ" class="block ellipsis" title="招358人！河南这5家事业单位招聘正在报名中">
+                                        招358人！河南这5家事业单位招聘正在报名中
+                                    </a>
+                                    <span class="news-date">10-08</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322002.html" class="block ellipsis" title="华北水利水电大学2026年公开招聘工作人员100名">
+                                        华北水利水电大学2026年公开招聘工作人员100名
+                                    </a>
+                                    <span class="news-date">09-14</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/Q0H9WcWlgTbzFtf36QlAxg" class="block ellipsis" title="洛阳科技职业学院2026年招聘公告（三）">
+                                        洛阳科技职业学院2026年招聘公告（三）
+                                    </a>
+                                    <span class="news-date">07-31</span>
+                                </li>
+                        </ul>
+                    </div>
+                    <div class="news-col">
+                        <ul>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/ekDpXUmt_rTyFa26QBlIqg" class="block ellipsis" title="漯河职业技术学院2026年公开招聘工作人员40名">
+                                        漯河职业技术学院2026年公开招聘工作人员40名
+                                    </a>
+                                    <span class="news-date">07-29</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/Tt_M0LOUdFemy768Bd3qRQ" class="block ellipsis" title="漯河医学高等专科学校2026年公开招聘工作人员公告">
+                                        漯河医学高等专科学校2026年公开招聘工作人员公告
+                                    </a>
+                                    <span class="news-date">07-28</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/IM6CXgGBecPYrKQkYEvNaQ" class="block ellipsis" title="中铝郑州有色金属研究院有限公司社会招聘公告">
+                                        中铝郑州有色金属研究院有限公司社会招聘公告
+                                    </a>
+                                    <span class="news-date">07-24</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/osV0rre_n_bZmXQrbd0PnQ" class="block ellipsis" title="中州时代职员岗位热招中！">
+                                        中州时代职员岗位热招中！
+                                    </a>
+                                    <span class="news-date">07-22</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/J7WZrm7jyhE-n6dCSTZyRg" class="block ellipsis" title="河南科技学院2026年公开招聘高层次人才50名">
+                                        河南科技学院2026年公开招聘高层次人才50名
+                                    </a>
+                                    <span class="news-date">07-15</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/AWAFCLtyjppQY_zJ0On__A" class="block ellipsis" title="郑州大学2026年公开招聘工作人员500名">
+                                        郑州大学2026年公开招聘工作人员500名
+                                    </a>
+                                    <span class="news-date">07-13</span>
+                                </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="index-newsContent-item" id="news-tab-1">
+                    <div class="news-col">
+                        <ul>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/I3QK2LvWQqDDe_HVmRACBA" class="block ellipsis" title="警惕“央国企内推”等骗局风险提示">
+                                        警惕“央国企内推”等骗局风险提示
+                                    </a>
+                                    <span class="news-date">10-19</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/6uUZkKr-UalzfSDFIpyREQ" class="block ellipsis" title="找工作务必擦亮双眼！这些求职陷阱要避开">
+                                        找工作务必擦亮双眼！这些求职陷阱要避开
+                                    </a>
+                                    <span class="news-date">10-13</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/VeUhmzJ5LM0FSQ3PJDk_lQ" class="block ellipsis" title="划重点！网络平台发布招聘信息，这些行为一律禁止">
+                                        划重点！网络平台发布招聘信息，这些行为一律禁止
+                                    </a>
+                                    <span class="news-date">09-17</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322118.html" class="block ellipsis" title="职引未来 职在河南—2026年全国城市联合招聘高校毕业生专场活动暨河南省青年人才市场专场招聘会邀请函">
+                                        职引未来 职在河南—2026年全国城市联合招聘高校毕业生专场活动暨河南省青年人才市场专场招聘会邀请函
+                                    </a>
+                                    <span class="news-date">11-23</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/SskKamTNP0qOznGWDPuzfg" class="block ellipsis" title="教育部发布秋招季求职预警信息">
+                                        教育部发布秋招季求职预警信息
+                                    </a>
+                                    <span class="news-date">11-11</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322105.html" class="block ellipsis" title="龙佰集团2027年校园招聘">
+                                        龙佰集团2027年校园招聘
+                                    </a>
+                                    <span class="news-date">11-05</span>
+                                </li>
+                        </ul>
+                    </div>
+                    <div class="news-col">
+                        <ul>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/UiihBK9EaG4_SaCxjzNfZA" class="block ellipsis" title="超聚变2027届校园招聘智企生态事业部岗位推介">
+                                        超聚变2027届校园招聘智企生态事业部岗位推介
+                                    </a>
+                                    <span class="news-date">10-26</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322090.html" class="block ellipsis" title="东风汽车集团有限公司2027全球校园招聘">
+                                        东风汽车集团有限公司2027全球校园招聘
+                                    </a>
+                                    <span class="news-date">10-26</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322084.html" class="block ellipsis" title="郑州速达工业机械服务股份有限公司招聘">
+                                        郑州速达工业机械服务股份有限公司招聘
+                                    </a>
+                                    <span class="news-date">10-23</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322083.html" class="block ellipsis" title="富联精密电子（郑州）有限公司(郑州经开区厂区)招聘简章">
+                                        富联精密电子（郑州）有限公司(郑州经开区厂区)招聘简章
+                                    </a>
+                                    <span class="news-date">10-23</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322077.html" class="block ellipsis" title="职引未来 职在河南 2026年全国城市巡回招聘河南站暨宏志助航计划华北水利水电大学秋季双选会邀请函">
+                                        职引未来 职在河南 2026年全国城市巡回招聘河南站暨宏志助航计划华北水利水电大学秋季双选会邀请函
+                                    </a>
+                                    <span class="news-date">10-21</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322076.html" class="block ellipsis" title="关于邀请参加第20届中国 ·兰州人才智力交流大会暨兰州大学秋季综合招聘会的函">
+                                        关于邀请参加第20届中国 ·兰州人才智力交流大会暨兰州大学秋季综合招聘会的函
+                                    </a>
+                                    <span class="news-date">10-20</span>
+                                </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="index-newsContent-item" id="news-tab-2">
+                    <div class="news-col">
+                        <ul>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322119.html" class="block ellipsis" title="河南农业投资集团有限公司2026年社会招聘及博士后研究人员招聘公告">
+                                        河南农业投资集团有限公司2026年社会招聘及博士后研究人员招聘公告
+                                    </a>
+                                    <span class="news-date">11-24</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/7iQzrz3N9v5d8In3DNzTug" class="block ellipsis" title="中国储备粮管理集团有限公司2027年度校园招聘公告">
+                                        中国储备粮管理集团有限公司2027年度校园招聘公告
+                                    </a>
+                                    <span class="news-date">11-02</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322101.html" class="block ellipsis" title="国家数据集团2027届秋季校园招聘正式启动">
+                                        国家数据集团2027届秋季校园招聘正式启动
+                                    </a>
+                                    <span class="news-date">11-02</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/MR98FTciYxC7IjxLSrk9pA" class="block ellipsis" title="郑煤机集团2027校园招聘">
+                                        郑煤机集团2027校园招聘
+                                    </a>
+                                    <span class="news-date">10-23</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/A0W6oBMYEMgEi6QP6ZTjYw" class="block ellipsis" title="河南有岗，华润燃气2027届校园招聘正式启动！">
+                                        河南有岗，华润燃气2027届校园招聘正式启动！
+                                    </a>
+                                    <span class="news-date">10-19</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322048.html" class="block ellipsis" title="中国电科27所2027届校园招聘">
+                                        中国电科27所2027届校园招聘
+                                    </a>
+                                    <span class="news-date">10-13</span>
+                                </li>
+                        </ul>
+                    </div>
+                    <div class="news-col">
+                        <ul>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/4TNUPLiXF5HGZB7YpOt3Ww" class="block ellipsis" title="郑纺机2027届校园招聘正式启动！">
+                                        郑纺机2027届校园招聘正式启动！
+                                    </a>
+                                    <span class="news-date">10-10</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322034.html" class="block ellipsis" title="中国电建集团华中电力设计研究院有限公司2027届秋季招聘启事">
+                                        中国电建集团华中电力设计研究院有限公司2027届秋季招聘启事
+                                    </a>
+                                    <span class="news-date">09-29</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322033.html" class="block ellipsis" title="中国邮政储蓄银行河南省分行2027校园招聘">
+                                        中国邮政储蓄银行河南省分行2027校园招聘
+                                    </a>
+                                    <span class="news-date">09-29</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="https://mp.weixin.qq.com/s/18SVpur0uj8_R0p58h8wvw" class="block ellipsis" title="恒心聚力 智启新程丨恒达智控2027校园招聘正式启动！">
+                                        恒心聚力 智启新程丨恒达智控2027校园招聘正式启动！
+                                    </a>
+                                    <span class="news-date">09-24</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322029.html" class="block ellipsis" title="河南中原黄金冶炼厂有限责任公司 2027年招聘简章">
+                                        河南中原黄金冶炼厂有限责任公司 2027年招聘简章
+                                    </a>
+                                    <span class="news-date">09-23</span>
+                                </li>
+                                <li>
+                                    <a target="_blank" href="/news/detail/322026.html" class="block ellipsis" title="郑州航天电子技术有限公司2027届校园招聘开启！">
+                                        郑州航天电子技术有限公司2027届校园招聘开启！
+                                    </a>
+                                    <span class="news-date">09-22</span>
+                                </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    function switchNewsTab(index) {
+        var tabs = document.querySelectorAll('.index-newsTab-item');
+        var contents = document.querySelectorAll('.index-newsContent-item');
+        
+        tabs.forEach(function(tab, i) {
+            if (i === index) {
+                tab.classList.add('active');
+            } else {
+                tab.classList.remove('active');
+            }
+        });
+        
+        contents.forEach(function(content, i) {
+            if (i === index) {
+                content.classList.add('active');
+            } else {
+                content.classList.remove('active');
+            }
+        });
+    }
+</script>
+
+
+
+<!--网站首页资讯下方banner广告（小图）（815*80px）-->
+
+<div class="wAll">
+
+    <div class="main">
+
+        <div class="xf-highquality-bannerBox">
+
+            <!-- 父容器：控制水平排列 -->
+
+            <div class="xf-rowbanner-list-small">
+
+                                    <div class="xf-highBanner-item-small">
+
+                        <!-- 广告链接逻辑保持不变 -->
+
+                                <a title="全省就业统一发布平台" onclick="addClickCount(9506,'https://sjgj.zyrc.com.cn/',1)" class="block wAll hAll pointer">
+
+                                    <img src="/upload//avatar/2026-07/3c55f41d5c2d4f0fbb2a44378994f6b6.jpg" alt="全省就业统一发布平台">
+
+                                </a>
+
+                    </div>
+
+                    <div class="xf-highBanner-item-small">
+
+                        <!-- 广告链接逻辑保持不变 -->
+
+                                <a title="重点企业用工招聘信息公告" onclick="addClickCount(9503,'https://www.zyrc.com.cn/news/0/1/list.html?type=ZPGG',1)" class="block wAll hAll pointer">
+
+                                    <img src="/upload//avatar/2026-07/96b3d4bbb4344feab85641d8eb83638a.jpg" alt="重点企业用工招聘信息公告">
+
+                                </a>
+
+                    </div>
+
+                    <div class="xf-highBanner-item-small">
+
+                        <!-- 广告链接逻辑保持不变 -->
+
+                                <a title="河南人社服务" onclick="addClickCount(9504,'https://www.zyrc.com.cn/news/detail/316988.html',1)" class="block wAll hAll pointer">
+
+                                    <img src="/upload//avatar/2026-07/266a6d31005a451e9c1b7a101c747d11.jpg" alt="河南人社服务">
+
+                                </a>
+
+                    </div>
+
+                    <div class="xf-highBanner-item-small">
+
+                        <!-- 广告链接逻辑保持不变 -->
+
+                                <a title="事业单位、国企招聘公告" onclick="addClickCount(9505,'https://www.zyrc.com.cn/news/0/1/list.html?type=XZZQ',1)" class="block wAll hAll pointer">
+
+                                    <img src="/upload//avatar/2026-07/23ec924a57c442af8d74bdb9d9abf8e3.jpg" alt="事业单位、国企招聘公告">
+
+                                </a>
+
+                    </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!--网站首页通栏广告(1650*80px)-->
+
+<!--优质单位推荐-->
+
+<div class="wAll">
+
+    <div class="main">
+
+     <div class="xf-highquality-bannerBox">
+
+         <div class="xf-rowbanner-list">
+
+
+
+         	          	 	<div class="xf-highBanner-item">
+
+								<a title=更多招聘岗位 onclick="addClickCount(2661,'http://job.mohrss.gov.cn/202008gx/index.jhtml',1)" class="block wAll hAll pointer">
+
+									<img src="/upload//avatar/2026-07/2507e875d65543c49f1a4a9d87b17ef1.jpg" alt="更多招聘岗位">
+
+								</a>
+
+
+
+	             </div>
+
+         </div>
+
+     </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function addClickCount(obj,url,type){debugger;
+
+	if(url){
+
+		window.open(url);
+
+	}else{
+
+	}
+
+	$.post('/addClickCount?type='+type,{caae01:obj},function(data){
+
+		if(data.result == 1){
+
+			
+
+		}
+
+	});
+
+}
+
+</script>
+
+
+
+
+
+<!--新功能模块-->
+
+<div class="wAll new-module-container">
+
+    <div class="main new-module-main">
+
+        <div class="new-module-box">
+
+            <div class="nm-left">
+
+                <div class="nm-tab nm-tab-zgz active">
+
+                    <span class="nm-tab-text">找工作</span>
+
+                    <span class="nm-tab-pinyin">ZHAOGONGZUO</span>
+
+                    <a href="/personjob/index" target="_blank" class="nm-tab-more">查看更多</a>
+
+                </div>
+
+                <div class="nm-tab nm-tab-prc">
+
+                    <span class="nm-tab-text">聘人才</span>
+
+                    <span class="nm-tab-pinyin">PINRENCAI</span>
+
+                    <a href="javascript:void(0)" onclick="return checkPrcTabMore('/admin/corp/search/layout/index/0/0/0/0/0/0/0/10/1')" class="nm-tab-more">查看更多</a>
+
+                </div>
+
+                <div class="nm-tab nm-tab-zph">
+
+                    <span class="nm-tab-text">招聘会</span>
+
+                    <span class="nm-tab-pinyin">ZHAOPINHUI</span>
+
+                </div>
+
+                <div class="nm-tab nm-tab-zdqy">
+
+                    <span class="nm-tab-text">重点企业</span>
+
+                    <span class="nm-tab-pinyin">ZHONGDIANQIYE</span>
+
+                    <a href="/corp/index" target="_blank" class="nm-tab-more">查看更多</a>
+
+                </div>
+
+            </div>
+
+            <div class="nm-right">
+
+                <!--找工作面板-->
+
+                <div class="nm-panel nm-panel-zgz active">
+
+                    <div class="nm-job-grid">
+                <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188834/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="快递员/速递员">快递员/速递员</span>
+                        <span class="nm-job-salary ellipsis" title="7000-9999元">7000-9999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="其他">其他</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="2人">2人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/31257/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="洛阳云蕾物流有限公司">洛阳云蕾物流有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="交通/运输/物流">交通/运输/物流</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188881/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="生产班组长+住宿+餐补">生产班组长+住宿+餐补</span>
+                        <span class="nm-job-salary ellipsis" title="5000-6999元">5000-6999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="普通高中">普通高中</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="1人">1人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/28466/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="郑州鑫宇光电有限公司">郑州鑫宇光电有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="电子技术/半导体/集成电路">电子技术/半导体/集成电路</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188876/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="普工/操作工">普工/操作工</span>
+                        <span class="nm-job-salary ellipsis" title="4000-4999元">4000-4999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="其他">其他</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="50人">50人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/19195/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="河南信烽通讯科技有限公司">河南信烽通讯科技有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="其他">其他</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188877/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="生产组长">生产组长</span>
+                        <span class="nm-job-salary ellipsis" title="7000-9999元">7000-9999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="其他">其他</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="3人">3人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/19195/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="河南信烽通讯科技有限公司">河南信烽通讯科技有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="其他">其他</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188878/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="检验员/测试员">检验员/测试员</span>
+                        <span class="nm-job-salary ellipsis" title="5000-6999元">5000-6999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="其他">其他</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="20人">20人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/19195/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="河南信烽通讯科技有限公司">河南信烽通讯科技有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="其他">其他</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188879/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="维修工">维修工</span>
+                        <span class="nm-job-salary ellipsis" title="7000-9999元">7000-9999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="其他">其他</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="1人">1人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/19195/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="河南信烽通讯科技有限公司">河南信烽通讯科技有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="其他">其他</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/188880/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="物料员">物料员</span>
+                        <span class="nm-job-salary ellipsis" title="5000-6999元">5000-6999元</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="其他类">其他类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="其他">其他</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="2人">2人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/19195/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="河南信烽通讯科技有限公司">河南信烽通讯科技有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="其他">其他</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/187282/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="营销总监">营销总监</span>
+                        <span class="nm-job-salary ellipsis" title="1万元以上">1万元以上</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="经济学类">经济学类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="大学本科">大学本科</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="1人">1人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/28951/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="许昌市第三家电商场有限公司">许昌市第三家电商场有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="零售/批发">零售/批发</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="nm-job-card">
+                <a href="/corp/pu/jobDetail/187283/1.html" target="_blank" class="nm-job-jump nm-job-job-area block">
+                    <div class="nm-job-top">
+                        <span class="nm-job-name ellipsis" title="连锁运营总监">连锁运营总监</span>
+                        <span class="nm-job-salary ellipsis" title="1万元以上">1万元以上</span>
+                    </div>
+                    <div class="nm-job-mid">
+                        <span class="nm-job-req ellipsis" title="经济学类">经济学类</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-edu ellipsis" title="大学本科">大学本科</span>
+                        <span class="nm-job-split">|</span>
+                        <span class="nm-job-count" title="1人">1人</span>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/28951/1.html" target="_blank" class="nm-job-jump nm-job-corp-area block">
+                    <div class="nm-job-bot">
+                        <div class="nm-job-logo">
+                            <img src="/upload//" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                        </div>
+                        <div class="nm-job-corp">
+                            <p class="nm-corp-name ellipsis" title="许昌市第三家电商场有限公司">许昌市第三家电商场有限公司</p>
+                            <p class="nm-corp-industry ellipsis" title="零售/批发">零售/批发</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+</div>
+
+
+                </div>
+
+                <!--聘人才面板-->
+
+                <div class="nm-panel nm-panel-prc">
+
+                    <div class="nm-per-grid">
+                    <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552626/215175')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/upload/" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="李**">李**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学本科">大学本科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="应届毕业生">应届毕业生</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="电子/电气工程师">电子/电气工程师</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552626/215174')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/upload/" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="李**">李**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学本科">大学本科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="应届毕业生">应届毕业生</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="电子/电气工程师">电子/电气工程师</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1499716/213808')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/static/92/default/images/nan.png" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="程*">程*</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学本科">大学本科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="应届毕业生">应届毕业生</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="工程造价师/预结算经理">工程造价师/预结算经理</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552619/215173')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/static/92/default/images/nan.png" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="禹**">禹**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="">不限</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="">不限</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="工程造价师/预结算经理">工程造价师/预结算经理</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552535/215172')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/static/92/default/images/nan.png" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="王**">王**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学专科">大学专科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="1-2年">1-2年</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="毕业生">毕业生</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552520/215171')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/static/92/default/images/nan.png" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="贾**">贾**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学专科">大学专科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="应届毕业生">应届毕业生</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="项目经理/主管">项目经理/主管</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1551797/215144')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/upload/" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="李*">李*</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学本科">大学本科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="应届毕业生">应届毕业生</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="电力工程师/技术员">电力工程师/技术员</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552474/215170')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/static/92/default/images/nv.png" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="张**">张**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学本科">大学本科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="3-5年">3-5年</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="文员">文员</span>
+                </div>
+            </a>
+                <a href="javascript:void(0)" onclick="openCorpLoginPop('/admin/resume/com/resumedetail/layout/1552474/215169')" class="nm-per-card">
+                <div class="nm-per-top">
+                    <div class="nm-per-avatar">
+                        <img src="/static/92/default/images/nv.png" onerror="this.src='/static/92/default/images/nan.png';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-per-right">
+                        <p class="nm-per-name ellipsis" title="张**">张**</p>
+                        <p class="nm-per-mid">
+                            <span class="nm-per-edu ellipsis" title="大学本科">大学本科</span>
+                            <span class="nm-per-split">|</span>
+                            <span class="nm-per-exp ellipsis" title="3-5年">3-5年</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="nm-per-job">
+                    <span class="nm-per-job-title">期望职位：</span><br/>
+                    <span class="nm-per-job-name ellipsis" title="文员">文员</span>
+                </div>
+            </a>
+</div>
+<script>
+    window.__nmCorpIsLogin = false;
+    if (typeof window.openCorpLoginPop !== 'function') {
+        window.openCorpLoginPop = function (targetUrl) {
+            if (typeof targetUrl === 'string' && targetUrl !== '') {
+                try { sessionStorage.setItem('__corp_login_redirect__', targetUrl); } catch (e) {}
+            }
+            if (typeof popIframeNoclose === 'function') {
+                popIframeNoclose(CTX + '/com/pop/login/corp', '', '370px', '398px');
+            } else {
+                window.location.href = CTX + '/login/public.html';
+            }
+        };
+    }
+</script>
+
+
+                </div>
+
+                <!--招聘会面板-->
+
+                <div class="nm-panel nm-panel-zph">
+
+                    <div class="nm-fair-wrapper">
+
+                        <div class="nm-fair-data">
+
+                            <div class="nm-fair-dp nm-fair-dp-net active">
+
+                                <div class="nm-fair-grid">
+                <a href="/fair/net/detail/7682/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-net">【网络招聘会】</span>
+                    <img src="/static/92/default/images/jxz.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨能源矿产行业网络专场招聘会">职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨能源矿产行业网络专场招聘会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-11-30 至 2026-12-04</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/net/detail/7685/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-net">【网络招聘会】</span>
+                    <img src="/static/92/default/images/wks.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨旅游服务行业网络专场招聘会">职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨旅游服务行业网络专场招聘会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-12-21 至 2026-12-25</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/net/detail/7684/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-net">【网络招聘会】</span>
+                    <img src="/static/92/default/images/wks.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨食品加工行业网络专场招聘会">职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨食品加工行业网络专场招聘会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-12-14 至 2026-12-18</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/net/detail/7683/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-net">【网络招聘会】</span>
+                    <img src="/static/92/default/images/wks.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨医药卫生行业网络专场招聘会">职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动暨医药卫生行业网络专场招聘会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-12-07 至 2026-12-11</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+</div>
+
+                            </div>
+
+                            <div class="nm-fair-dp nm-fair-dp-site">
+
+                                <div class="nm-fair-grid">
+                <a href="/fair/detail/2119/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-site">【现场招聘会】</span>
+                    <img src="/static/92/default/images/jxz.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="周口市2026届高校毕业生就业岗位信息征集活动">周口市2026届高校毕业生就业岗位信息征集活动</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-06-01 至 2026-12-31</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/detail/2120/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-site">【现场招聘会】</span>
+                    <img src="/static/92/default/images/jxz.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="驻马店市2026届高校毕业生就业岗位信息征集活动">驻马店市2026届高校毕业生就业岗位信息征集活动</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-06-01 至 2026-12-31</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/detail/2118/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-site">【现场招聘会】</span>
+                    <img src="/static/92/default/images/jxz.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="信阳市2026届高校毕业生就业岗位信息征集活动">信阳市2026届高校毕业生就业岗位信息征集活动</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-06-01 至 2026-12-31</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/detail/2111/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-site">【现场招聘会】</span>
+                    <img src="/static/92/default/images/jxz.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="濮阳市2026届高校毕业生就业岗位信息征集活动">濮阳市2026届高校毕业生就业岗位信息征集活动</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-06-01 至 2026-12-31</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+</div>
+
+                            </div>
+
+                            <div class="nm-fair-dp nm-fair-dp-school">
+
+                                <div class="nm-fair-grid">
+                <a href="/fair/school/detail/10000134210040/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-school">【专项活动】</span>
+                    <img src="/static/92/default/images/wks.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="“双碳” 引领 绿色转型——河南绿色发展企业专场招聘会">“双碳” 引领 绿色转型——河南绿色发展企业专场招聘会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-12-29 至 2026-12-30</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="中华环保联合会">中华环保联合会</span>
+                </p>
+            </a>
+            <a href="/fair/school/detail/10000132730013/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-school">【专项活动】</span>
+                    <img src="/static/92/default/images/yjs.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="“职引未来 职在河南”2026年全国城市巡回招聘河南站暨“宏志助航计划”华北水利水电大学秋季双选会">“职引未来 职在河南”2026年全国城市巡回招聘河南站暨“宏志助航计划”华北水利水电大学秋季双选会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-11-05 至 2026-11-05</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+            <a href="/fair/school/detail/10000114425243/1" target="_blank" class="nm-fair-card">
+                <div class="nm-fair-card-top">
+                    <span class="nm-fair-type nm-fair-type-school">【专项活动】</span>
+                    <img src="/static/92/default/images/yjs.png" alt="" class="nm-fair-status">
+                </div>
+                <h4 class="nm-fair-name" title="职引未来 职在河南—2026年全国城市巡回招聘河南站暨“宏志助航计划”华北水利水电大学春季就业双选会">职引未来 职在河南—2026年全国城市巡回招聘河南站暨“宏志助航计划”华北水利水电大学春季就业双选会</h4>
+                <p class="nm-fair-time">
+                    <span class="nm-fair-label">时间：</span>
+                    <span>2026-05-09 至 2026-05-09</span>
+                </p>
+                <p class="nm-fair-host">
+                    <span class="nm-fair-label">主办单位：</span>
+                    <span title="河南省人才交流中心">河南省人才交流中心</span>
+                </p>
+            </a>
+                <a href="javascript:void(0)" class="nm-fair-card nm-fair-card-empty"></a>
+</div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="nm-fair-btns">
+
+                            <div class="nm-fair-btn nm-fair-btn-net nm-fair-tab active" data-fair-target="net">
+
+                                <h3 class="nm-fair-tab-title">网络招聘会</h3>
+
+                                <a href="/fair/net/index" target="_blank" class="nm-fair-btn-enter nm-fair-enter-net">点击进入</a>
+
+                            </div>
+
+                            <div class="nm-fair-btn nm-fair-btn-site nm-fair-tab" data-fair-target="site">
+
+                                <h3 class="nm-fair-tab-title">现场招聘会</h3>
+
+                                <a href="/fair/index" target="_blank" class="nm-fair-btn-enter nm-fair-enter-site">点击进入</a>
+
+                            </div>
+
+                            <div class="nm-fair-btn nm-fair-btn-school nm-fair-tab" data-fair-target="school">
+
+                                <h3 class="nm-fair-tab-title">专项活动</h3>
+
+                                <a href="/fair/school/index" target="_blank" class="nm-fair-btn-enter nm-fair-enter-school">点击进入</a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!--重点企业面板-->
+
+                <div class="nm-panel nm-panel-zdqy">
+
+                    <div class="nm-corp-grid">
+                <div class="nm-corp-card">
+                <a href="https://www.zyrc.com.cn/corp/pu/corpDetail/27210/1" target="_blank" class="nm-corp-top nm-corp-jump block">
+                    <div class="nm-corp-logo">
+                        <img src="/upload//avatar/2026-06/868e3f7843df46fcbab83c29193b6997.jpg" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-corp-info">
+                        <p class="nm-corp-title ellipsis" title="山特维克矿山工程机械（洛阳）有限公司">山特维克矿山工程机械（洛阳）有限公司</p>
+                        <p class="nm-corp-desc ellipsis" title="能源/矿产/采掘/冶炼">能源/矿产/采掘/冶炼</p>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/27210/1.html" target="_blank" class="nm-corp-btn block">
+                    共 2 个在招职位
+                </a>
+            </div>
+            <div class="nm-corp-card">
+                <a href="https://www.zyrc.com.cn/corp/pu/corpDetail/220/1" target="_blank" class="nm-corp-top nm-corp-jump block">
+                    <div class="nm-corp-logo">
+                        <img src="/upload//avatar/2026-07/5c71b98e903949ddb2a1d6d91fc98de2.jpg" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-corp-info">
+                        <p class="nm-corp-title ellipsis" title="河南黄河旋风股份有限公司">河南黄河旋风股份有限公司</p>
+                        <p class="nm-corp-desc ellipsis" title="加工制造（原料加工/模具）">加工制造（原料加工/模具）</p>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/220/1.html" target="_blank" class="nm-corp-btn block">
+                    共 7 个在招职位
+                </a>
+            </div>
+            <div class="nm-corp-card">
+                <a href="https://www.zyrc.com.cn/corp/pu/corpDetail/5509/1" target="_blank" class="nm-corp-top nm-corp-jump block">
+                    <div class="nm-corp-logo">
+                        <img src="/upload//avatar/2026-07/473938818f2748f4a4f36d2fb7660517.jpg" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-corp-info">
+                        <p class="nm-corp-title ellipsis" title="河南平棉纺织集团股份有限公司">河南平棉纺织集团股份有限公司</p>
+                        <p class="nm-corp-desc ellipsis" title="加工制造（原料加工/模具）">加工制造（原料加工/模具）</p>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/5509/1.html" target="_blank" class="nm-corp-btn block">
+                    共 1 个在招职位
+                </a>
+            </div>
+            <div class="nm-corp-card">
+                <a href="https://www.zyrc.com.cn/corp/pu/corpDetail/10844/1" target="_blank" class="nm-corp-top nm-corp-jump block">
+                    <div class="nm-corp-logo">
+                        <img src="/upload//avatar/2026-06/5b11f274465d4ea1af8720a08f5deb4d.jpg" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-corp-info">
+                        <p class="nm-corp-title ellipsis" title="龙佰集团股份有限公司">龙佰集团股份有限公司</p>
+                        <p class="nm-corp-desc ellipsis" title="石油/石化/化工">石油/石化/化工</p>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/10844/1.html" target="_blank" class="nm-corp-btn block">
+                    共 5 个在招职位
+                </a>
+            </div>
+            <div class="nm-corp-card">
+                <a href="https://www.zyrc.com.cn/corp/pu/corpDetail/30072/1" target="_blank" class="nm-corp-top nm-corp-jump block">
+                    <div class="nm-corp-logo">
+                        <img src="/upload//avatar/2026-06/48626b62f2d34addb4b9879c64c5a3bb.jpg" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-corp-info">
+                        <p class="nm-corp-title ellipsis" title="河南万洋锌业有限公司">河南万洋锌业有限公司</p>
+                        <p class="nm-corp-desc ellipsis" title="加工制造（原料加工/模具）">加工制造（原料加工/模具）</p>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/30072/1.html" target="_blank" class="nm-corp-btn block">
+                    共 6 个在招职位
+                </a>
+            </div>
+            <div class="nm-corp-card">
+                <a href="https://www.zyrc.com.cn/corp/pu/jobDetail/187061/1.html" target="_blank" class="nm-corp-top nm-corp-jump block">
+                    <div class="nm-corp-logo">
+                        <img src="/upload//avatar/2026-05/0e4b3a6289a9482a8fd88e4843aa2265.jpg" onerror="this.src='/static/92/default/images/mrdwlogo.jpg';this.onerror='';" alt="">
+                    </div>
+                    <div class="nm-corp-info">
+                        <p class="nm-corp-title ellipsis" title="万纳神核控股集团有限公司">万纳神核控股集团有限公司</p>
+                        <p class="nm-corp-desc ellipsis" title="能源/矿产/采掘/冶炼">能源/矿产/采掘/冶炼</p>
+                    </div>
+                </a>
+                <a href="/corp/pu/corpDetail/28559/1.html" target="_blank" class="nm-corp-btn block">
+                    共 0 个在招职位
+                </a>
+            </div>
+</div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!--业务办理图片-->
+
+<div class="wAll">
+
+    <div class="main">
+
+        <img class="imagesParent" src="/static/92/default/images/title.png">
+
+    </div>
+
+</div>
+
+
+
+<!--业务办理板块-->
+
+<div class="wAll ywbl-container">
+
+    <div class="main ywbl-main">
+
+        <div class="ywbl-left">
+
+            <div class="ywbl-bar">档案管理</div>
+
+            <div class="ywbl-items">
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/sqsdh.png" alt="申请商调函">
+
+                    <span>申请商调函</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/dacx.png" alt="档案查询">
+
+                    <span>档案查询</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/dazc.png" alt="档案转出">
+
+                    <span>档案转出</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/yjdacjzm.png" alt="依据档案出具证明">
+
+                    <span>依据档案<br/>出具证明</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/dwcjyfw.png" alt="单位查（借）阅服务">
+
+                    <span>单位查（借）<br/>阅服务</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/jyxxbl.png" alt="机要信息补录">
+
+                    <span>机要信息<br/>补录</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/lhdwrhsq.png" alt="立户单位入户申请">
+
+                    <span>立户单位<br/>入户申请</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/dwzskcfw.png" alt="单位政审(考察)服务">
+
+                    <span>单位政审<br/>(考察)服务</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/daclgd.png" alt="档案材料归档">
+
+                    <span>档案材料<br/>归档</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="ywbl-right">
+
+            <div class="ywbl-bar">人事代理</div>
+
+            <div class="ywbl-items">
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/hkcx.png" alt="户口查询">
+
+                    <span>户口查询</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/hjgxzrclys.png" alt="户籍关系转入材料预审">
+
+                    <span>户籍关系转入<br/>材料预审</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/hjgxzcclys.png" alt="户籍关系转出材料预审">
+
+                    <span>户籍关系转出<br/>材料预审</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/sbcx.png" alt="社保查询">
+
+                    <span>社保查询</span>
+
+                </a>
+
+                <a href="https://login.hnzwfw.gov.cn/login/index?backUrl=http://222.143.34.13/uaa/api/goverment/sidlogin/login?response_type=code&client_id=50220001&redirect_uri=https://www.hnrcjl.cn/pub/lib/index.html" target="_blank" class="ywbl-item">
+
+                    <img src="/static/92/default/images/sqhkdqc.png" alt="申请户口待迁出">
+
+                    <span>申请户口<br/>待迁出</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- 友情链接 -->
+
+<!--友情链接-->
+
+<div class="xf-friendshipLink-box">
+
+    <div class="linkBoxWeb">
+
+        <div class="linkBoxTab">
+
+                            <div class="linkTabWrap">
+
+                        <span class="linkTabItem">
+
+                            政府网站
+
+                            <i class="linkTabArrow"></i>
+
+                        </span>
+
+                    <div class="linkTab" id="yqLink_47">
+
+                            <a target="_blank" href="http://www.gov.cn/" title="中华人民共和国中央人民政府">中华人民共和国中央人民政府</a>
+
+                            <a target="_blank" href="http://www.mohrss.gov.cn/" title="中华人民共和国人力资源和社会保障部">中华人民共和国人力资源和社会保障部</a>
+
+                            <a target="_blank" href="http://www.henan.gov.cn/" title="河南省人民政府">河南省人民政府</a>
+
+                            <a target="_blank" href="http://hrss.henan.gov.cn/" title="河南省人力资源和社会保障厅">河南省人力资源和社会保障厅</a>
+
+                            <a target="_blank" href="https://gxt.henan.gov.cn/" title="河南省工业和信息化厅">河南省工业和信息化厅</a>
+
+                            <a target="_blank" href="https://jyt.henan.gov.cn/" title="河南省教育厅">河南省教育厅</a>
+
+                            <a target="_blank" href="https://wsjkw.henan.gov.cn/" title="河南省卫生健康委员会">河南省卫生健康委员会</a>
+
+                    </div>
+
+                </div>
+
+                <div class="linkTabWrap">
+
+                        <span class="linkTabItem">
+
+                            地市网站
+
+                            <i class="linkTabArrow"></i>
+
+                        </span>
+
+                    <div class="linkTab" id="yqLink_347">
+
+                            <a target="_blank" href="https://jycy.zzrs.zhengzhou.gov.cn/portal-online/#" title="乐业郑州">乐业郑州</a>
+
+                            <a target="_blank" href="https://www.kfsrlzyw.com/" title="开封市人力资源网">开封市人力资源网</a>
+
+                            <a target="_blank" href="https://www.lyhero.com/" title="洛阳人才网">洛阳人才网</a>
+
+                            <a target="_blank" href="https://www.pdsjob.cn/" title="平顶山公共就业人才网">平顶山公共就业人才网</a>
+
+                            <a target="_blank" href="https://www.ayrlzy.com/" title="安阳人力资源网">安阳人力资源网</a>
+
+                            <a target="_blank" href="http://www.xxrsrc.cn/" title="新乡人事人才网">新乡人事人才网</a>
+
+                            <a target="_blank" href="https://www.jzsrczx.com.cn/" title="焦作市人才交流中心">焦作市人才交流中心</a>
+
+                            <a target="_blank" href="https://www.xcsggjy.com/" title="许昌市公共就业网">许昌市公共就业网</a>
+
+                            <a target="_blank" href="https://www.lhhr.com.cn/" title="漯河市人才交流中心人才网">漯河市人才交流中心人才网</a>
+
+                            <a target="_blank" href="https://www.sqsjycyfw.cn/" title="商丘市就业创业服务网">商丘市就业创业服务网</a>
+
+                            <a target="_blank" href="https://rcjlzx.hrss.zhumadian.gov.cn/" title="驻马店人才信息网">驻马店人才信息网</a>
+
+                            <a target="_blank" href="https://www.nysrcjlzx.cn/" title="南阳人才网">南阳人才网</a>
+
+                            <a target="_blank" href="https://rbj.jiyuan.gov.cn/" title="济源产城融合示范区人力资源和社会保障局">济源产城融合示范区人力资源和社会保障局</a>
+
+                    </div>
+
+                </div>
+
+                <div class="linkTabWrap">
+
+                        <span class="linkTabItem">
+
+                            高校网站
+
+                            <i class="linkTabArrow"></i>
+
+                        </span>
+
+                    <div class="linkTab" id="yqLink_49">
+
+                            <a target="_blank" href="https://job.zzu.edu.cn/" title="郑州大学就业创业服务网">郑州大学就业创业服务网</a>
+
+                            <a target="_blank" href="https://job.henu.edu.cn/" title="河南大学就业创业信息网">河南大学就业创业信息网</a>
+
+                            <a target="_blank" href="https://huel.goworkla.cn/" title="河南财经政法大学就业创业信息网">河南财经政法大学就业创业信息网</a>
+
+                            <a target="_blank" href="https://jyxx.ncwu.edu.cn/" title="华北水利水电大学智慧就业云平台">华北水利水电大学智慧就业云平台</a>
+
+                            <a target="_blank" href="https://job.henau.edu.cn/" title="河南农业大学就业创业信息网">河南农业大学就业创业信息网</a>
+
+                            <a target="_blank" href="https://job.haut.edu.cn/" title="河南工业大学就业创业信息网">河南工业大学就业创业信息网</a>
+
+                    </div>
+
+                </div>
+
+                <div class="linkTabWrap">
+
+                        <span class="linkTabItem">
+
+                            行业网站
+
+                            <i class="linkTabArrow"></i>
+
+                        </span>
+
+                    <div class="linkTab" id="yqLink_48">
+
+                            <a target="_blank" href="https://www.newjobs.com.cn/" title="中国国家人才网">中国国家人才网</a>
+
+                            <a target="_blank" href="http://job.mohrss.gov.cn/" title="中国公共招聘网">中国公共招聘网</a>
+
+                            <a target="_blank" href="https://www.jobonline.cn/" title="就业在线">就业在线</a>
+
+                            <a target="_blank" href="https://hnjy.hrss.henan.gov.cn/jyweb/" title="河南就业网上办事大厅">河南就业网上办事大厅</a>
+
+                            <a target="_blank" href="https://www.zghnrc.gov.cn/" title="河南招才引智创新发展平台">河南招才引智创新发展平台</a>
+
+                    </div>
+
+                </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- 飘窗图-->
+
+       <div  data-bay="true" data-bay-index="0" style="position: absolute;z-index: 99999;top:0px;left:0px;">
+
+           <div onclick="closeByWindow(this)" class="pointer" style="width:60px;height:22px;position:absolute;right:0;background-color: #000; color: #fff;text-align: center;">X 关闭</div>
+
+           <img src="/upload//avatar/2026-11/88bed15e40454aebb59d1c5c7061b0a6.jpg"  onclick="addClickCount(9693,'https://mp.weixin.qq.com/s/6uUZkKr-UalzfSDFIpyREQ',1)"  class="pointer" border="0">
+
+       </div>
+
+ <script>
+
+
+
+     var step = 1;
+
+     var delay = 15;
+
+     var bayWinArr,xin ,yin,winTime;
+
+     $(function(){
+
+         var bayWin=$("div[data-bay='true']");
+
+         bayWinArr=new Array(bayWin.length);
+
+         xin=new Array(bayWin.length);
+
+         yin=new Array(bayWin.length)
+
+         winTime=new Array(bayWin.length);
+
+         var i=0;
+
+         $(bayWin).each(function(t){
+
+             bayWinArr[i]=$(this);
+
+             xin[i]=true;
+
+             yin[i]=true
+
+             var  $obj =bayWinArr[i];
+
+             winTime[i]= window.setInterval("move("+i+")", delay);
+
+             $obj.mouseover(function() {
+
+                 var index=$(this).attr("data-bay-index");
+
+                 console.info("mouseover>>>"+index);
+
+                 if(index){
+
+                     clearInterval(winTime[index]);
+
+                 }
+
+             });
+
+             $obj.mouseout(function() {
+
+                 var index=$(this).attr("data-bay-index");
+
+                 console.info("mouseout>>>"+index);
+
+                 if(index){
+
+                     winTime[index] = window.setInterval("move("+index+")", delay);
+
+                 }
+
+             });
+
+             i++;
+
+         });
+
+     });
+
+
+
+     function move(i) {
+
+         var  $obj =bayWinArr[i];
+
+         var left = 0;
+
+         var top = 0;
+
+
+
+         if($obj.length > 0){
+
+             left = $obj.offset().left;
+
+             top = $obj.offset().top;
+
+         }
+
+         var L = T = 0; //左边界和顶部边界
+
+         var R = $(window).width() - $obj.width(); // 右边界
+
+         var B = $(window).height() - $obj.height(); //下边界
+
+
+
+         //难点:怎样判断广告的4个边框有没有超出可视化范围!
+
+         if (left < L) {
+
+             xin[i] = true; // 水平向右移动
+
+         }
+
+         if (left > R) {
+
+             xin[i] = false;
+
+         }
+
+         if (top < T) {
+
+             yin[i] = true;
+
+         }
+
+         if (top > B) {
+
+             yin[i] = false;
+
+         }
+
+         //根据有没有超出范围来确定广告的移动方向
+
+         left += step * (xin[i] == true ? 1 : -1);
+
+         top  += step * (yin[i] == true ? 1 : -1);
+
+         // 给div 元素重新定位
+
+         $obj.offset({
+
+             top: top,
+
+             left: left
+
+         })
+
+     }
+
+     //关闭
+
+     function closeByWindow(t){
+
+         var b = $(t).parent();
+
+         $(b).remove();
+
+     }
+
+
+
+
+
+     function addClickCount(obj,url,type){
+
+         if(url){
+
+             window.open(url);
+
+         }else{
+
+         }
+
+         $.post('/addClickCount?type='+type,{caae01:obj},function(data){
+
+             if(data.result == 1){
+
+
+
+             }
+
+         });
+
+     }
+
+
+
+ </script>
+
+
+
+
+
+
+
+
+
+<!--城市联盟旋转木马-->
+
+<script src="/static/92/default/js/slides-1.1.1-min.js"></script>
+
+<!--楼层效果js-->
+
+<script src="/static/92/default/js/index.js"></script>
+
+<script>
+
+
+
+    (function () {
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            var tabs = document.querySelectorAll('.nm-left .nm-tab');
+
+            if (tabs.length === 0) return;
+
+            tabs.forEach(function (tab) {
+
+                tab.addEventListener('mouseenter', function () {
+
+                    tabs.forEach(function (t) { t.classList.remove('active'); });
+
+                    tab.classList.add('active');
+
+                });
+
+            });
+
+        });
+
+    })();
+
+
+
+
+
+    $(function(){
+
+    slide('.new-banner-slide');
+
+    
+
+    $('.home-search-btn').click(function(){
+
+        var keyword = $('#home-keyword').val();
+
+        if(!keyword){
+
+            keyword = "0";
+
+        }
+
+        var workCity = 0;
+
+        var salar = 0;
+
+        var workExp = 0;
+
+        var education = 0;
+
+        var workType = 0;
+
+        var welfare = 0;
+
+        var jobType = 0;
+
+        var corpNature = 0;
+
+        var corpSize = 0;
+
+        var updateDate = 0;
+
+        var welfTypePid = 0;
+
+        location.href = "" + encodeURI(encodeURI("/personjob/index/0/" + keyword + "/" + workCity + "/" + salar + "/" + workExp + "/" + education + "/" + workType + "/" + welfare + "/" + jobType + "/" + corpNature + "/" + corpSize + "/" + updateDate + "/1?welfTypePid=" + welfTypePid));
+
+    });
+
+});
+
+
+
+function clickHomeHotKeyword(k){
+
+    $("#home-keyword").val(k);
+
+    $(".home-search-btn").click();
+
+}
+
+</script>
+
+<script src="/static/92/default/js/myPlugin.js"></script>
+
+<script src="/static/92/default/js/jump.js"></script>
+
+<script src="/static/92/default/js/newModuleTab.js"></script>
+
+
+
+ <script>
+
+ $(function(){
+
+  $('body').addClass('xf-index-page');
+
+  $('.main').css('width', '1648px');
+
+ });
+
+ </script>
+
+ 
+
+
+
+<!--底部-->
+<footer class="wAll indexFooterBg">
+ <div class="main xf-footer-box">
+   <div class="xf-footer-left">
+       <div>
+           <a href="https://beian.miit.gov.cn/" title="豫ICP备05013307号"  target="_blank" ><span class="u-9">豫ICP备05013307号</span></a>
+           <a href="https://beian.miit.gov.cn/" title="郑公备：41010502000036"  target="_blank" ><span class="u-9">郑公备：41010502000036</span></a>
+           &nbsp;网站支持IPV6访问<br>
+           主办单位：河南省人才交流中心&nbsp;&nbsp;技术支持：
+           <a href="http://www.xfxxgs.com" title="河南讯丰信息技术有限公司"  target="_blank" ><span class="u-9">河南讯丰信息技术有限公司</span></a>
+       </div>
+       <div style="margin: -70px 0px 40px 645px">
+             <span id="_ideConac"><a href="http://bszs.conac.cn/sitename?method=show&amp;id=A1CDF498BB92B4D5E05310291AACBFDE" target="_blank">
+               <img id="imgConac" vspace="0" hspace="0" border="0" src="//pic.zyrc.com.cn/upload//sys/site/logo/2020-03/10000015540175.png" data-bd-imgshare-binded="1">
+             </a>
+             </span>
+       </div>
+   </div>
+
+   <div class="xf-footer-right">
+       <div class="xf-footer-contact" style="margin-top: 82px; margin-left: 110px;">
+           <!-- 第一行：服务时间 + 业务咨询电话 -->
+           <div style="display: flex; align-items: flex-start; gap: 35px; white-space: nowrap;">
+               <div style="display: flex; flex-direction: column;">
+                   <span class="xf-service-time">服务时间：工作日 早9：00至下午17：00</span>
+                   <span class="xf-footer-tel">0371-65957490</span>
+               </div>
+               <div style="display: flex; flex-direction: column;">
+                   <span class="xf-service-time">【档案/职称社保户口/流动党员】业务咨询电话：</span>
+                   <span class="xf-footer-tel">0371-65957033</span>
+               </div>
+           </div>
+           <!-- 第二行：技术支持 + 技术监督电话 -->
+           <div style="display: flex; align-items: flex-start; gap: 50px; margin-top: 10px; white-space: nowrap;">
+               <div style="display: flex; flex-direction: column;">
+                   <span class="xf-service-time">技术支持：</span>
+                   <span class="xf-footer-tel">0371-86502017</span>
+               </div>
+               <div style="display: flex; flex-direction: column;">
+                   <span class="xf-service-time">技术支持监督：</span>
+                   <span class="xf-footer-tel">0371-61612368</span>
+               </div>
+           </div>
+       </div>
+   </div>
+ </div>
+</footer>
+
+
+</body>
+
+
+
+</html>

@@ -1,0 +1,295 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head><title>
+
+	中国海峡人才市场企事业单位公开招聘平台
+
+</title><link href="css/common.css" rel="stylesheet" type="text/css" /><link href="css/inst.css" rel="stylesheet" type="text/css" />
+
+<script type="text/javascript" src="css/jquery.min.js"></script>
+
+<script type="text/javascript" src="css/jquery.layer.js"></script>
+
+<script type="text/javascript" src="css/listTable.state.js"></script>
+
+<script src="css/jquery.pagination.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+
+    $(document).ready(function () {
+
+        getData(0, "", "InstAllNotice", "15", "showStateList");
+
+    });
+
+</script>
+
+    <style type="text/css">
+
+        #noti h3, #zk_search h3 {
+
+             border-bottom:none;
+
+        }
+
+      .clearfix:after {visibility:hidden;display:block;font-size:0;content:" ";clear:both;height:0;}
+
+.clearfix {zoom:1; /* for IE6 IE7 */}
+
+.clear{ clear:both;}
+
+#noti .notitop{ width:100%;border-bottom:1px solid #1167bf;}
+
+#noti .notitop h3{font-size:18px; font-family:微软雅黑; font-weight:bold;  margin:15px 5px; color:#1f79d5; text-indent:10px; line-height:36px; text-align:left; display:block; width:50%; float:left;}
+
+#noti .notitop select{ height:32px; line-height:32px; width:150px; float:right;font-size:16px; margin-top:16px;-webkit-border-radius: 3px;-moz-border-radius: 3px;border-radius: 3px;border:0; border:#98b8e3 1px solid; padding-left:6px; color:#1f79d5; outline: medium none;cursor:pointer}    
+
+#noti li span {color: #999999;float: right;}
+
+        </style>
+
+</head>
+
+<body>
+
+    <form name="form1" method="post" action="inst_state.aspx" id="form1">
+
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="1D4C7FAB" />
+
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEWBwKjoaKNDQKujrixAwLtnOLhCgL72NXsCgKl0c76CgLT4N70CgK2z9qmCWj1UahOOw0I3Sbp4LzuNFmG+6pq" />
+
+    <div class="wrapper">
+
+ 
+
+<div id="header">
+
+    <h1>中国海峡人才市场企事业单位公开招聘平台</h1>
+
+     <ul>
+
+      <li><a href="index.aspx">首页</a></li>
+
+      <li><a href="inst_state.aspx">招聘公告</a></li>
+
+      <li><a href="inst_public.aspx">录用公示</a></li>
+
+      <li><a href="inst_login.aspx">报考登录</a></li>
+
+    </ul>
+
+</div> 
+
+ 
+
+ 
+
+
+
+
+
+ <script type="text/javascript">
+
+     $(function () {
+
+         var menuid = null;
+
+         if (menuid != null)
+
+             $('#user-nav li:eq(' + menuid + ')').addClass("current");
+
+     })
+
+  </script>
+
+  <div id="user-nav">
+
+    <p class="time"><marquee scrollamount="2" direction="left" width="400">本网站仅支持IE8+,火狐,谷歌浏览器！友情提醒：本次招考未指定教材，未与任何培训机构合作，未开展任何培训课程。</marquee></p>
+
+    
+
+    <!-- <p class="username">欢迎您，王伟</p> -->
+
+    <ul>
+
+     <li><a href="inst_user_info.aspx">个人信息</a></li>
+
+      <li><a href="inst_user_index.aspx">岗位报名</a></li>
+
+      <li><a href="BaoMingList.aspx">已报岗位</a></li>
+
+      <li><a href="inst_user_pass.aspx">修改密码</a></li>
+
+      <li><a href="gg.aspx">退出系统</a></li>
+
+    </ul>
+
+    
+
+    
+
+    <ul></ul>
+
+    
+
+  </div>
+
+ <div id="noti">
+
+     <div class="notitop clearfix">
+
+            <h3>招聘公告</h3>
+
+     <select name="ddl_area" id="ddl_area">
+
+	<option selected="selected" value="全部地区">全部地区</option>
+
+	<option value="福州">福州</option>
+
+	<option value="龙岩">龙岩</option>
+
+	<option value="南平">南平</option>
+
+	<option value="宁德">宁德</option>
+
+	<option value="厦门">厦门</option>
+
+
+
+</select>
+
+         </div>
+
+ 
+
+     
+
+        <ul id="cont">
+
+        
+
+             <li>
+
+                 <span>宁德&nbsp;&nbsp;|&nbsp;&nbsp;2026/12/01</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116669'>宁德市闽东医院2026年公开招聘编外人员通过资格初审名单的公示</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>南平&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/30</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116663'>建阳区属国有集团2026下半年公开招聘笔试通知</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>福州&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/30</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116662'>福州市鼓楼区城投集团2026年下半年第三批（含校招）招聘综合成绩及拟进入体检、考察人员名单公示</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>宁德&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/30</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116667'>（拟聘用公示）寿宁县国有企业2026年公开招聘工作人员拟聘用人员公示</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>厦门&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/30</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116659'>思明区中华街道、梧村街道社区卫生服务中心简化程序招聘自聘人员（2026年11月）面试及综合成绩公示</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>厦门&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/30</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116658'>思明区中华、梧村、嘉莲街道社区卫生服务中心联合招聘自聘人员（2026年11月）面试及综合成绩公示</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>厦门&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/27</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116649'>厦门市翔发集团有限公司招聘简章（2026年第二期）</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>南平&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/25</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116644'>2026年南平市霖润生态农业有限公司自主招聘残疾人面试通知</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>南平&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/25</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116641'>邵武市金塘投资发展有限公司2026年公开招聘企业员工笔试成绩、拟入围面试前资格复审环节人员名单公示及资格复审相关事项通知</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>宁德&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/13</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116567'>福安市属国有企业2026年市场化选聘职业经理人公告</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>福州&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/12</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116552'>福建智和置业有限公司招聘电工</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>龙岩&nbsp;&nbsp;|&nbsp;&nbsp;2026/11/12</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116548'>2026年漳平市国有资产投资集团有限公司和漳平市景弘文旅发展集团有限公司关于公开招聘工作人员水利水电工程技术员岗位的补充公告</a><img src='css/images/new.gif' /></li>
+
+        
+
+             <li>
+
+                 <span>龙岩&nbsp;&nbsp;|&nbsp;&nbsp;2026/10/20</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=116080'>2026年漳平市国有资产投资集团有限公司和漳平市景弘文旅发展集团有限公司关于公开招聘工作人员的公告</a></li>
+
+        
+
+             <li>
+
+                 <span>福州&nbsp;&nbsp;|&nbsp;&nbsp;2026/09/07</span><a  target='_blank' href='https://ksbm.hxrc.com/PG/SHOW.ASPX?ID=115765'>福州路港交通工程试验检测有限责任公司2026年项目合同制人员公开招聘公告（延长检测工程师岗报名时间）</a></li>
+
+        
+
+        </ul>
+
+        
+
+    <div class="flickr" id="Pagination"><span class="disabled">&lt;&lt; 上一页</span><span class="current">1</span><span class="disabled">下一页 &gt;&gt;</span></div>
+
+ </div>
+
+
+
+
+
+
+
+<div id="footer">
+ 
+  <p>运营维护：福建海峡人才网络资讯有限公司</p>
+  <p>  地址：福建省福州市软件大道89号软件园F区7号楼三层<br />技术服务电话：0591-87383060（仅处理账号密码无法登录等相关问题，其他报名审核相关问题请咨询对应公告中联系电话）<br /> 服务时间：上午8:00-12:00 下午14:30-17:30（工作日）
+<span style ="display:none">上午8:00-12:00 下午14:30-17:30</span> </p>
+  <p></p>
+</div>
+
+
+
+</div>
+
+    </form>
+
+</body>
+
+</html>

@@ -240,6 +240,15 @@ def write_gongkao(data_dir: str | Path) -> dict[str, Any]:
             raise ValueError("server-gongkao.json must contain a JSON object")
         server_payload = value
 
+    talent_path = target / "server-talent-gongkao.json"
+    if talent_path.exists():
+        value = json.loads(talent_path.read_text(encoding="utf-8"))
+        talent_items = _items(value, talent_path.name)
+        server_payload = {
+            **(server_payload or {}),
+            "items": [*(_items(server_payload, "server-gongkao.json") if server_payload else []), *talent_items],
+        }
+
     output = merge_gongkao_payloads(base_payload, sheet_payload, server_payload)
     dedup_by_pool = output["status"].get("dedup_pool_duplicate_counts", {})
     xiaozhaoya_duplicate_count = dedup_by_pool.get("xiaozhaoya", 0)

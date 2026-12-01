@@ -57,6 +57,13 @@ PUBLIC_INFORMATION_FIELDS = (
 OFFICIAL_HOSTS = {
     "www.impta.com.cn", "impta.com.cn", "81rc.81.cn", "jobs.cas.cn",
     "www.hbrc.com.cn", "hbrc.com.cn", "www.cpta.com.cn", "cpta.com.cn",
+    # Public talent-service announcement hosts independently verified against
+    # the Ministry/JLU directory and their real list/detail pages.
+    "www.tjrc.com.cn", "zxbm.tjtalents.com.cn", "ksbm.hxrc.com",
+    "sydw.gxrc.com", "www.gxrc.com", "www.shrc.com.cn", "www.zyrc.com.cn",
+    "www.gszhaopin.com", "www.cqrc.net", "www.rc.com.cn",
+    "www.scrc168.com", "www.snhrm.com",
+    "www.jobhb.com", "www.jlrc.com.cn", "www.hnrcsc.com",
 }
 
 

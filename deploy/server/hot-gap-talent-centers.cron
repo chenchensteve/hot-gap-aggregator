@@ -1,0 +1,5 @@
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+# Asia/Shanghai: finish talent capture before the 05:00 export/sync and 07:00 digest.
+# Share the refresh lock: no concurrent exports or snapshot replacements.
+15 4 * * * root /usr/bin/flock -w 300 /run/lock/hot-gap-feishu-sync.lock /bin/bash -lc 'cd /opt/hot-gap-aggregator && .venv/bin/python -m app.capture_talent_centers --notify-failures' >> /var/log/hot-gap-talent-centers.log 2>&1
