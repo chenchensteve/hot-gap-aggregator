@@ -23,12 +23,12 @@ expected=json.loads((source/'deploy/server/stage-refresh-baseline.json').read_te
 for name,digest in expected.items():
     target=Path(name) if name.startswith('/') else Path(name)
     staged=source/('deploy/server/hot-gap-feishu-refresh' if name.startswith('/') else name)
+    accepted=digest if isinstance(digest,list) else [digest]
     if target.exists():
         actual=target.read_text()
-        accepted=digest if isinstance(digest,list) else [digest]
         if hashlib.sha256(actual.encode()).hexdigest() not in accepted and actual!=staged.read_text():
             raise SystemExit('Unrecognized production change; refused overwrite: '+name)
-    elif digest is not None:
+    elif None not in accepted:
         raise SystemExit('Missing production baseline: '+name)
 PY
 for relative in "${files[@]}"; do .venv/bin/python -m py_compile "$source_root/$relative"; done
