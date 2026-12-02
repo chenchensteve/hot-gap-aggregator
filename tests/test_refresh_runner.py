@@ -53,6 +53,16 @@ def test_cancelled_stage_is_not_retried(monkeypatch):
     assert runner.run_stage('export_qiuzhao')==130
 
 
+def test_guard_exception_alerts_and_stops_without_sync(monkeypatch):
+    alerts=[]
+    def broken(*args,**kwargs):
+        raise OSError('preflight unavailable')
+    monkeypatch.setattr(guard,'execute',broken)
+    monkeypatch.setattr(guard,'notify',lambda *a:alerts.append(a))
+    assert runner.run_sequence(['export_qiuzhao','sync_public'])==1
+    assert len(alerts)==1 and 'OSError' in alerts[0][1]
+
+
 def test_statistics_failure_occurs_after_both_syncs(monkeypatch):
     calls=[]
     monkeypatch.setattr(guard,'execute',lambda p,*a,**kw:calls.append(p) or (1 if p=='daily_volume' else 0))

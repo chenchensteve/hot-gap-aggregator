@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import json
 import os
-import signal
 import time
 from pathlib import Path
 
@@ -16,7 +15,15 @@ def run_stage(profile: str) -> int:
     started = time.monotonic()
     print(json.dumps({'event': 'workflow_stage_start', 'profile': profile}), flush=True)
     while True:
-        status = execute(profile, Limits(), alerts=False)
+        try:
+            status = execute(profile, Limits(), alerts=False)
+        except Exception as exc:
+            # Preflight/Popen failures also need an alert; do not log secret
+            # environment values or retry an unknown exception as contention.
+            print(json.dumps({'event': 'workflow_stage_exception', 'profile': profile,
+                              'error_type': type(exc).__name__}), flush=True)
+            notify(profile, f'guard exception {type(exc).__name__}; stage did not complete')
+            return 1
         if status != 75:
             break
         if time.monotonic() - started >= QUEUE_TIMEOUT:
