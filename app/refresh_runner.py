@@ -55,6 +55,12 @@ def refresh_profiles() -> list[str]:
     ]
 
 
+def publish_profiles() -> list[str]:
+    """Retry captured inputs without starting government/browser collection."""
+    profiles = refresh_profiles()
+    return profiles[:profiles.index('collect_gongkao')] + profiles[profiles.index('export_qiuzhao'):]
+
+
 def run_workflow(profile: str) -> int:
     import fcntl
     from dotenv import load_dotenv
@@ -70,4 +76,4 @@ def run_workflow(profile: str) -> int:
         except BlockingIOError:
             print(json.dumps({'event': 'workflow_busy', 'profile': profile}), flush=True)
             return 75
-        return run_sequence(refresh_profiles())
+        return run_sequence(publish_profiles() if profile == 'publish' else refresh_profiles())

@@ -128,7 +128,7 @@ def notify(profile: str, reason: str) -> None:
 
 
 def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: bool = True) -> int:
-    if profile in {'refresh', 'daily'} and not check_only:
+    if profile in {'refresh', 'daily', 'publish'} and not check_only:
         from app.refresh_runner import run_workflow
         return run_workflow(profile)
     import fcntl
@@ -210,7 +210,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('profile', choices=['refresh', 'talent', 'export_qiuzhao', 'export_gongkao',
         'enrich_gongkao', 'sync_internal', 'sync_public', 'daily_volume', 'daily', 'smoke', 'containment_test',
-        'prepare', 'collect_xiaozhaoya', 'collect_gongkao', 'capture_codefather', 'talent_refresh', 'portals', 'digest'])
+        'prepare', 'collect_xiaozhaoya', 'collect_gongkao', 'capture_codefather', 'talent_refresh', 'portals', 'digest', 'publish'])
     parser.add_argument('--check-only', action='store_true')
     args = parser.parse_args()
     # Acceptance test uses a smaller cgroup; production cannot raise these limits via CLI/env.

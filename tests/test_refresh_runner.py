@@ -80,3 +80,11 @@ def test_prepare_only_handles_incoming_and_all_worker_commands_are_explicit():
         assert '--property=MemoryMax=256M' in command
         assert '--property=CPUQuota=20%' in command
         assert '--property=RuntimeMaxSec=1800s' in command
+
+
+def test_captured_input_retry_preserves_export_dependencies_without_browsers():
+    profiles=runner.publish_profiles()
+    assert profiles[0]=='prepare'
+    assert 'collect_gongkao' not in profiles and 'talent_refresh' not in profiles
+    assert profiles.index('export_qiuzhao') < profiles.index('export_gongkao') < profiles.index('sync_internal')
+    assert profiles.index('sync_public') < profiles.index('daily_volume')
