@@ -3,6 +3,27 @@ from __future__ import annotations
 from app.pipeline.qiuzhao_dedup import deduplicate_qiuzhao_items
 
 
+def test_position_short_circuit_preserves_original_similarity_values():
+    from difflib import SequenceMatcher
+    from itertools import product
+    import app.pipeline.qiuzhao_dedup as m
+    values=['算法工程师','算法/软件工程师','2027届-算法工程师','金融产品经理','','软件开发','AI研发（北京）']
+    for a,b in product(values, repeat=2):
+        original=max(m.title_similarity(a,b),SequenceMatcher(None,m.normalize_position(a),m.normalize_position(b),autojunk=False).ratio())
+        assert m._position_pair_similarity(a,b)==original
+
+
+def test_exact_variant_match_does_not_scan_remaining_cartesian_product(monkeypatch):
+    import app.pipeline.qiuzhao_dedup as m
+    calls=[]
+    def score(a,b):
+        calls.append((a,b))
+        return 1.0
+    monkeypatch.setattr(m,'_position_pair_similarity',score)
+    assert m._position_similarity({'position':'软件、算法'},{'position':'软件、算法、硬件'})==1.0
+    assert calls==[('软件','软件')]
+
+
 def test_source_generator_is_consumed_incrementally_and_originals_stay_unchanged(monkeypatch):
     import copy
     import app.pipeline.qiuzhao_dedup as module

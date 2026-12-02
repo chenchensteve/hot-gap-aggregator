@@ -195,7 +195,9 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
                 signal.signal(sig, handler)
             if process is not None and process.poll() is None:
                 subprocess.run(['/usr/bin/systemctl', 'stop', unit], check=False, timeout=12)
-        status = 75 if reason else result
+        # A user cancellation must end the workflow, not enter the resource
+        # queue and restart the task fifteen seconds later.
+        status = 130 if interrupted else 75 if reason else result
         print(json.dumps({'event': 'batch_guard_finished', 'profile': profile, 'unit': unit,
             'returncode': status, 'reason': reason, 'min_available_mb': min_available,
             'peak_worker_mb_sampled': peak_worker, 'elapsed_seconds': round(time.monotonic() - started, 1)}), flush=True)

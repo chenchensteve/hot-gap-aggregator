@@ -48,6 +48,8 @@ def _position_variants(row: Mapping[str, Any]) -> list[str]:
 
 @lru_cache(maxsize=4096)
 def _position_pair_similarity(left: str, right: str) -> float:
+    if normalize_position(left) == normalize_position(right):
+        return 1.0
     return max(
         title_similarity(left, right),
         SequenceMatcher(None, normalize_position(left), normalize_position(right), autojunk=False).ratio(),
@@ -55,11 +57,16 @@ def _position_pair_similarity(left: str, right: str) -> float:
 
 
 def _position_similarity(left: Mapping[str, Any], right: Mapping[str, Any]) -> float:
-    return max(
-        _position_pair_similarity(left_value, right_value)
-        for left_value in _position_variants(left)
-        for right_value in _position_variants(right)
-    )
+    best = 0.0
+    right_variants = _position_variants(right)
+    for left_value in _position_variants(left):
+        for right_value in right_variants:
+            best = max(best, _position_pair_similarity(left_value, right_value))
+            # Both similarity functions have an upper bound of one. Further
+            # Cartesian comparisons cannot improve an exact match.
+            if best == 1.0:
+                return best
+    return best
 
 
 def _origin(row: Mapping[str, Any]) -> str:

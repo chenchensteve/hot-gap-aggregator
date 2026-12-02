@@ -4,7 +4,7 @@ project=/opt/hot-gap-aggregator
 stage=$(mktemp -d /tmp/hot-gap-stage-refresh.XXXXXX)
 backup="$project/.deploy-backups/$(date +%Y%m%d-%H%M%S)-before-stage-refresh"
 installed=0
-files=(app/refresh_runner.py app/resource_guard.py app/daily_volume.py)
+files=(app/refresh_runner.py app/resource_guard.py app/daily_volume.py app/pipeline/qiuzhao_dedup.py)
 trap '[[ "$stage" == /tmp/hot-gap-stage-refresh.* ]] && rm -rf -- "$stage"' EXIT
 exec 9>/run/lock/hot-gap-feishu-sync.lock
 flock -w 5 9
@@ -25,7 +25,8 @@ for name,digest in expected.items():
     staged=source/('deploy/server/hot-gap-feishu-refresh' if name.startswith('/') else name)
     if target.exists():
         actual=target.read_text()
-        if hashlib.sha256(actual.encode()).hexdigest()!=digest and actual!=staged.read_text():
+        accepted=digest if isinstance(digest,list) else [digest]
+        if hashlib.sha256(actual.encode()).hexdigest() not in accepted and actual!=staged.read_text():
             raise SystemExit('Unrecognized production change; refused overwrite: '+name)
     elif digest is not None:
         raise SystemExit('Missing production baseline: '+name)

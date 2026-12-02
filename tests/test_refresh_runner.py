@@ -46,6 +46,13 @@ def test_queue_timeout_alerts_and_never_runs_the_next_stage(monkeypatch):
     assert calls==['daily_volume'] and len(alerts)==1
 
 
+def test_cancelled_stage_is_not_retried(monkeypatch):
+    monkeypatch.setattr(guard,'execute',lambda *a,**kw:130)
+    monkeypatch.setattr(guard,'notify',lambda *a:None)
+    monkeypatch.setattr(runner.time,'sleep',lambda *a:(_ for _ in ()).throw(AssertionError('cancel must not retry')))
+    assert runner.run_stage('export_qiuzhao')==130
+
+
 def test_statistics_failure_occurs_after_both_syncs(monkeypatch):
     calls=[]
     monkeypatch.setattr(guard,'execute',lambda p,*a,**kw:calls.append(p) or (1 if p=='daily_volume' else 0))
