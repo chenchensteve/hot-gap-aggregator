@@ -330,11 +330,9 @@ def test_server_refresh_cleans_only_stale_marked_playwright_processes() -> None:
     assert marker in script
     assert "HOT_GAP_PLAYWRIGHT_MAX_AGE_SECONDS:-600" in script
     assert 'command_line" == *"chromium"*"--headless"*' in script
-    assert (
-        "\ncleanup_stale_hot_gap_playwright\n"
-        "refresh_stage=collect_gongkao\n"
-        ".venv/bin/python -m app.collect_gongkao\n"
-    ) in script
+    assert "\ncleanup_stale_hot_gap_playwright\n" in script
+    from app.refresh_runner import refresh_profiles
+    assert refresh_profiles().index('prepare') < refresh_profiles().index('collect_gongkao')
 
 
 def test_server_refresh_alerts_on_any_failed_stage() -> None:
@@ -345,8 +343,8 @@ def test_server_refresh_alerts_on_any_failed_stage() -> None:
     assert "trap 'notify_refresh_failure" in script
     assert "refresh-alert-b64" in script
     assert '--record "$persistent_dir/refresh-failures.jsonl"' in script
-    assert "refresh_stage=sync_feishu\n.venv/bin/python -m app.sync_feishu" in script
-    assert "refresh_stage=sync_feishu_public" in script
+    from app.refresh_runner import refresh_profiles
+    assert 'sync_internal' in refresh_profiles() and 'sync_public' in refresh_profiles()
     assert "/usr/bin/flock -E 200 -w 300" in script
 
 

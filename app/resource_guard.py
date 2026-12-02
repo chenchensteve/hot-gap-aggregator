@@ -67,6 +67,14 @@ def command_for(profile: str) -> list[str]:
         'sync_public': [python, '-m', 'app.sync_feishu_public'],
         'daily_volume': [python, '-m', 'app.daily_volume'],
         'daily': ['/bin/bash', '/usr/local/sbin/hot-gap-daily-volume'],
+        'prepare': ['/usr/bin/env', 'HOT_GAP_FEISHU_LOCKED=1',
+                    '/bin/bash', '/usr/local/sbin/hot-gap-feishu-refresh'],
+        'collect_xiaozhaoya': [python, '-m', 'app.collect_xiaozhaoya'],
+        'collect_gongkao': [python, '-m', 'app.collect_gongkao'],
+        'capture_codefather': [python, '-m', 'app.capture_codefather'],
+        'talent_refresh': [python, '-m', 'app.capture_talent_centers', '--min-hours', '20', '--notify-failures'],
+        'portals': [python, '-m', 'app.recruitment_portals', '--output', '/var/www/hot-gap/data/portals.json'],
+        'digest': [python, '-m', 'app.notify_gongkao_digest'],
         'smoke': [python, '-c', "import time; print('guard smoke OK', flush=True); time.sleep(5)"],
         # Fixed, tiny acceptance workload. Never accepts arbitrary shell commands.
         'containment_test': [python, '-c', "bytearray(96 * 1024 * 1024)"],
@@ -81,6 +89,7 @@ def unit_command(profile: str, unit: str, limits: Limits) -> list[str]:
         '/usr/bin/systemd-run', '--quiet', '--wait', '--pipe', '--collect',
         '--service-type=exec', f'--unit={unit}', f'--working-directory={ROOT}',
         '--setenv=HOT_GAP_RESOURCE_GUARDED=1',
+        '--setenv=GONGKAO_DISABLE_SEEDS=true',
         '--property=MemoryAccounting=yes', f'--property=MemoryMax={limits.memory_mb}M',
         f'--property=MemoryHigh={limits.memory_mb}M', '--property=MemorySwapMax=0',
         '--property=CPUQuota=20%', '--property=CPUWeight=10', '--property=IOWeight=10',
@@ -119,6 +128,9 @@ def notify(profile: str, reason: str) -> None:
 
 
 def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: bool = True) -> int:
+    if profile in {'refresh', 'daily'} and not check_only:
+        from app.refresh_runner import run_workflow
+        return run_workflow(profile)
     import fcntl
     if os.geteuid() != 0:
         raise PermissionError('batch isolation requires root; no unguarded fallback')
@@ -195,7 +207,8 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('profile', choices=['refresh', 'talent', 'export_qiuzhao', 'export_gongkao',
-        'enrich_gongkao', 'sync_internal', 'sync_public', 'daily_volume', 'daily', 'smoke', 'containment_test'])
+        'enrich_gongkao', 'sync_internal', 'sync_public', 'daily_volume', 'daily', 'smoke', 'containment_test',
+        'prepare', 'collect_xiaozhaoya', 'collect_gongkao', 'capture_codefather', 'talent_refresh', 'portals', 'digest'])
     parser.add_argument('--check-only', action='store_true')
     args = parser.parse_args()
     # Acceptance test uses a smaller cgroup; production cannot raise these limits via CLI/env.

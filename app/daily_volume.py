@@ -45,6 +45,31 @@ def _read_items(path: Path) -> list[Mapping[str, Any]]:
     return read_consumer_items(path)
 
 
+def _read_qiuzhao_stats_items(path: Path) -> list[Mapping[str, Any]]:
+    """Validate each full row once, then retain only intake/date/key inputs.
+
+    Full row content remains in the canonical snapshot. Classification uses
+    full Gongkao rows; Qiuzhao statistics need neither body nor audit history.
+    """
+    from app.snapshot_reader import iter_snapshot_items
+    from app.sync_feishu_public import map_public_qiuzhao, qiuzhao_key
+    keys = {'company_name', 'company', 'position', 'job', 'job_name', 'title_zh', 'title',
+            'source_record_id', 'upstream_source', 'source_label', 'published_source_label',
+            'published_at', 'updated_at', 'first_seen', 'date', '日期', '公司名称', '招聘岗位'}
+    result = []
+    for row in iter_snapshot_items(path):
+        small = {key: value for key, value in row.items() if key in keys}
+        small['extra'] = {key: value for key, value in _extra(row).items()
+                          if key in {'company', 'first_seen', 'original_id'}}
+        try:
+            fields = map_public_qiuzhao(row)
+            small['_daily_public'] = (qiuzhao_key(fields), fields.get('日期'))
+        except (TypeError, ValueError):
+            small['_daily_public'] = None
+        result.append(small)
+    return result
+
+
 def _date(value: object) -> date | None:
     if value in (None, ""):
         return None
@@ -190,7 +215,8 @@ def _normalized_gongkao_source(key: str, value: object) -> str:
 
 def _load_json(path: Path, fallback: dict[str, Any]) -> dict[str, Any]:
     try:
-        value = json.loads(path.read_text(encoding="utf-8"))
+        with path.open(encoding="utf-8") as handle:
+            value = json.load(handle)
         return value if isinstance(value, dict) else fallback
     except (OSError, ValueError, json.JSONDecodeError):
         return fallback
@@ -383,7 +409,7 @@ def _public_table_volume(
         _gongkao_id(row): _gongkao_source(row) for row in gongkao if _gongkao_id(row)
     }
 
-    gongkao_by_key: dict[str, tuple[Mapping[str, Any], str]] = {}
+    gongkao_by_key: dict[str, tuple[object, str]] = {}
     gongkao_invalid = 0
     for row in gongkao_current:
         try:
@@ -395,18 +421,23 @@ def _public_table_volume(
         key = gongkao_key(fields)
         if key:
             # diff_public_records uses the last mapped row for a shared URL.
-            gongkao_by_key[key] = (fields, _gongkao_source(row))
+            gongkao_by_key[key] = (fields.get("首次收录"), _gongkao_source(row))
 
-    qiuzhao_by_key: dict[str, tuple[Mapping[str, Any], str]] = {}
+    qiuzhao_by_key: dict[str, tuple[object, str]] = {}
     qiuzhao_invalid = 0
     for row in qiuzhao_merged:
         try:
-            fields = map_public_qiuzhao(row)
+            if '_daily_public' in row:
+                if row['_daily_public'] is None:
+                    raise ValueError('invalid original Qiuzhao mapping')
+                key, stamp = row['_daily_public']
+            else:
+                fields = map_public_qiuzhao(row)
+                key, stamp = qiuzhao_key(fields), fields.get('日期')
         except (TypeError, ValueError):
             if on_day(_qiuzhao_source_date(row)):
                 qiuzhao_invalid += 1
             continue
-        key = qiuzhao_key(fields)
         if not key:
             continue
         if str(row.get("upstream_source") or "") == "gongkao_routed":
@@ -414,15 +445,15 @@ def _public_table_volume(
             source = f"公考源分流·{routed_sources.get(original_id, '其他来源')}"
         else:
             source = _qiuzhao_publication_source(row)
-        qiuzhao_by_key[key] = (fields, source)
+        qiuzhao_by_key[key] = (stamp, source)
 
     gongkao_counts: dict[str, int] = {}
-    for fields, source in gongkao_by_key.values():
-        if on_day(fields.get("首次收录")):
+    for stamp, source in gongkao_by_key.values():
+        if on_day(stamp):
             gongkao_counts[source] = gongkao_counts.get(source, 0) + 1
     qiuzhao_counts: dict[str, int] = {}
-    for fields, source in qiuzhao_by_key.values():
-        if on_day(fields.get("日期")):
+    for stamp, source in qiuzhao_by_key.values():
+        if on_day(stamp):
             qiuzhao_counts[source] = qiuzhao_counts.get(source, 0) + 1
 
     return {
@@ -464,6 +495,11 @@ def update_daily_volume(
     recorded_at: datetime | None = None,
 ) -> dict[str, Any]:
     report_date = report_date or today
+    # Mapping needs the input rows, but not the full historical intake ledger.
+    # Finish/release its temporary pools before loading that ledger.
+    public = _public_table_volume(
+        gongkao, qiuzhao, report_date=report_date, today=today,
+    )
     state = _load_json(
         state_path,
         {"alerts_sent": []},
@@ -594,9 +630,6 @@ def update_daily_volume(
     }
     # Keep the historic intake ledger for audit, but never present its
     # ever-observed IDs as rows newly visible in the public Feishu tables.
-    public = _public_table_volume(
-        gongkao, qiuzhao, report_date=report_date, today=today,
-    )
     gongkao_counts = public["gongkao_source_new"]
     qiuzhao_counts = public["qiuzhao_source_new"]
     gongkao_new = public["gongkao_new"]
@@ -791,7 +824,7 @@ def main(argv: list[str] | None = None) -> int:
     now = datetime.now().astimezone()
     window_start, _window_end = previous_day_window(now)
     gongkao_items = _read_items(data_dir / "gongkao_enriched.json")
-    qiuzhao_items = _read_items(data_dir / "qiuzhao.json")
+    qiuzhao_items = _read_qiuzhao_stats_items(data_dir / "qiuzhao.json")
     repair_result = None
     gongkao_repair_result = None
     report_date = (
@@ -831,6 +864,9 @@ def main(argv: list[str] | None = None) -> int:
         today=now.astimezone(CHINA_TZ).date(), report_date=report_date, recorded_at=now,
         state_path=Path(args.state), output_path=data_dir / "daily-volume.json",
     )
+    del gongkao_items, qiuzhao_items
+    import gc
+    gc.collect()
     if repair_result is not None:
         result["repair"] = repair_result
     if gongkao_repair_result is not None:
