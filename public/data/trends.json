@@ -1,1103 +1,132 @@
 {
-  "generated_at": "2026-12-01T19:32:34.408523+00:00",
+  "generated_at": "2026-12-03T00:41:28.602922+00:00",
   "rising": [
     {
-      "source": "bilibili",
-      "rank": 5,
-      "title": "我真的只是在徒步而已",
-      "title_zh": "我真的只是在徒步而已",
-      "url": "https://b23.tv/BV159ykzGECh",
-      "hot_value": "2131453",
-      "summary_zh": null,
-      "thumbnail": "http://i2.hdslb.com/bfs/archive/87cb39d0d4f4f8431bcd66177dcea7881e3d2b81.jpg",
-      "published_at": "2026-11-26T12:00:00+00:00",
-      "extra": {
-        "bvid": "BV159ykzGECh",
-        "owner": "卯月Utsuki"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 7,
-      "cluster_id": "4832d4abacf4",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 5
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 6,
-      "title": "PGFST: a progressive multimodal graph fusion framework for spatial domain identification in spatial transcriptomics",
-      "title_zh": "PGFST：一种用于空间转录组学空间域识别的渐进式多模态图融合框架",
-      "url": "https://doi.org/10.1186/s12864-026-13604-y",
-      "hot_value": null,
-      "summary_zh": "摘要 背景 空间转录组学提供基因表达、空间位置和组织形态信息以表征组织结构。整合这些模态所代表的独特关系仍然具有挑战性。我们开发了PGFST，一种用于无监督空间域识别的渐进式图融合框架。结果 PGFST为基因表达相似性、空间邻近性和组织形态学相似性构建单独的图。渐进式图卷积编码器整合这些图的信息，而图解码器重建共享拓扑。我们在使用10x Visium、STARmap、osmFISH和MERFISH生成的数据集上评估PGFST，并将其空间域与参考注释和基准方法进行比较。PGFST与参考注释显示一致，相对性能因数据集和评估指标而异。在乳腺癌组织中，PGFST在注释为导管原位癌/小叶原位癌的区域中识别出空间上不同的子区域，所选基因表达模式存在差异。在小鼠胚胎组织中，识别出的域与Myl7、Pax1和Olig2的表达模式显示空间对应。结论 PGFST支持所评估组织和平台中的空间域识别，并为空间组织分",
-      "thumbnail": null,
-      "published_at": "2026-11-27",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "BMC Genomics",
-        "mode": "filter",
-        "issn": "1471-2164",
-        "doi": "10.1186/s12864-026-13604-y",
-        "description": "Abstract Background Spatial transcriptomics provides information on gene expression, spatial location and tissue morphology for characterizing tissue organization. Integrating the distinct relationships represented by these modalities remains challenging. We developed PGFST, a progressive graph fusion framework for unsupervised spatial domain identification. Results PGFST constructs separate graphs for gene-expression similarity, spatial proximity and histomorphological similarity. A progressive graph convolutional encoder integrates information across these graphs, while a graph decoder reconstructs a shared topology. We evaluated PGFST on datasets generated using 10x Visium, STARmap, osmFISH and MERFISH and compared its spatial domains with reference annotations and benchmark methods. PGFST showed agreement with reference annotations, with relative performance varying across datasets and evaluation metrics. In breast cancer tissue, PGFST identified spatially distinct subregions within a region annotated as ductal carcinoma in situ/lobular carcinoma in situ, with differences in selected gene-expression patterns. In mouse embryonic tissues, the identified domains showed spatial correspondence with the expression patterns of Myl7, Pax1 and Olig2. Conclusions PGFST supports spatial domain identification in the evaluated tissues and platforms and provides a framework for exploratory analysis of spatially organized molecular heterogeneity.",
-        "dedupe_key": "doi:10.1186/s12864-026-13604-y",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "benchmark"
-        ]
-      },
-      "days_on_board": 4,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "a5eec2841dd6",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 6
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 7
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 6
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 7,
-      "title": "mirCCC: Repression-aware graph learning for miRNA-mediated cell-cell communication inference",
-      "title_zh": "mirCCC：用于miRNA介导的细胞间通讯推断的抑制感知图学习",
-      "url": "https://doi.org/10.1371/journal.pcbi.1014494",
-      "hot_value": null,
-      "summary_zh": "细胞间通讯分析通常关注蛋白质配体和受体，因此错过了细胞外囊泡转移microRNA这一癌症中的重要信号通路。在这里我们表明，可以通过检测已验证miRNA靶基因表达的协调下降，从标准单细胞RNA测序推断microRNA介导的通讯。我们开发了mirCCC，一个计算框架，估计细胞特异性microRNA活性，建模细胞外囊泡转移的细胞发送和接收能力，并从转录组数据学习microRNA解析的通讯图。在具有强混杂信号的合成基准中，mirCCC有所改善，而所有比较方法都下降。应用于人类结直肠癌图谱，mirCCC恢复了已知的结直肠癌相关microRNA，并识别了汇聚于与TGF-β和Wnt/β-catenin信号相关的可塑性程序的基质和髓系到上皮通讯。这些结果为在现有单细胞图谱中研究细胞外囊泡介导的通讯提供了实用途径。",
-      "thumbnail": null,
-      "published_at": "2026-11-25",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "PLOS Computational Biology",
-        "mode": "all",
-        "issn": "1553-7358",
-        "doi": "10.1371/journal.pcbi.1014494",
-        "description": "Cell-cell communication analyses usually focus on protein ligands and receptors and therefore miss extracellular vesicle transfer of microRNAs, an important route of signalling in cancer. Here we show that microRNA-mediated communication can be inferred from standard single-cell RNA sequencing by detecting coordinated decreases in the expression of validated miRNA target genes. We developed mirCCC, a computational framework that estimates cell-specific microRNA activity, models cellular sending and receiving capacity for extracellular vesicle transfer, and learns microRNA-resolved communication graphs from transcriptomic data. In synthetic benchmarks with strong confounding signals, mirCCC improved whereas all comparison methods declined. Applied to a human colorectal cancer atlas, mirCCC recovered known colorectal cancer-associated microRNAs and identified stromal- and myeloid-to-epithelial communication converging on a plasticity program linked to TGF- β and Wnt/ β -catenin signalling. These results provide a practical route for studying extracellular vesicle-mediated communication in existing single-cell atlases.",
-        "dedupe_key": "doi:10.1371/journal.pcbi.1014494",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "benchmark"
-        ]
-      },
-      "days_on_board": 6,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "f783b940af7b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 7
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 6
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 7
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 8
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 7
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 8,
-      "title": "Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder",
-      "title_zh": "使用高斯混合变分自编码器从bulk RNA-seq生成scRNA-seq数据",
-      "url": "https://doi.org/10.1371/journal.pcbi.1014979",
-      "hot_value": null,
-      "summary_zh": "单细胞RNA测序（scRNA-seq）在单细胞分辨率提供详细的、全基因组范围的基因表达谱，能够识别驱动疾病的细胞类型和基因。然而，scRNA-seq仍然昂贵，即使在最广泛的人类疾病研究中生成的样本也极其有限。相比之下，bulk RNA-seq数据丰富，但对所有细胞类型的基因表达取平均，丢失了细胞特异性细节。为了进一步利用丰富的RNA-seq数据，已开发出使用scRNA-seq作为参考从bulk数据推断细胞类型比例和平均表达的方法。此外，生成式AI模型已被开发用于生成更多现有scRNA-seq数据集、从bulk生成空间转录组数据，以及从bulk生成完整的单细胞数据集（带有不完整的单细胞数据），用于大型队列研究。然而，缺乏专门致力于从bulk RNA-seq数据生成代表性单细胞RNA-seq的工具。为解决这个问题，我们开发了一个创新的模块化框架，称为Bulk2SC，充分利用强大的生成式AI方法",
-      "thumbnail": null,
-      "published_at": "2026-11-25",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "PLOS Computational Biology",
-        "mode": "all",
-        "issn": "1553-7358",
-        "doi": "10.1371/journal.pcbi.1014979",
-        "description": "Single-cell RNA sequencing (scRNA-seq) provides detailed, genome-wide gene expression profiles at single-cell resolution, enabling the identification of disease-driving cell types and genes. However, scRNA-seq remains costly, and there are extremely limited samples generated in even the most extensive human disease studies. In contrast, bulk RNA-seq data is abundant but averages gene expression across all cell types, losing cell-specific detail. To further leverage this abundance of RNA-seq data, methods have been developed to infer cell type proportions and average expression from bulk data using scRNA-seq as a reference. Additionally, generative AI models have been developed to generate more of an existing scRNA-seq dataset, spatial transcriptome data from bulk, and a complete single-cell dataset from bulk, with an incomplete set of single-cell data, for large cohort studies. However, there is a lack of tools specifically dedicated to generating representative single-cell RNA-seq from bulk RNA-seq data. To address this, we develop an innovative, modular framework, termed Bulk2SC, that takes full advantage of powerful generative AI approaches and existing scRNA-seq data to generate representative scRNA-seq data from bulk RNA-seq. Bulk2SC uses a Gaussian mixture variational autoencoder for data generation together with any tool that predicts cell type proportions from bulk RNA-seq data. We demonstrate the superior performance of Bulk2SC relative to tools that generate scRNA-seq from bulk RNA-seq as part of broader computational frameworks on published datasets from multiple tissue types. We also apply and assess Bulk2SC on a benchmark deconvolution dataset that contains paired bulk and single nucleus RNA-seq data. The modular design of Bulk2SC allows for deconvolution of single datasets as well as straightforward implementation within larger computational frameworks.",
-        "dedupe_key": "doi:10.1371/journal.pcbi.1014979",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "autoencoder",
-          "variational",
-          "benchmark"
-        ]
-      },
-      "days_on_board": 6,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "29311f6f01f4",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 8
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 7
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 8
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 9
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 8
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 9,
-      "title": "ZipAEr: A compressive convolutional autoencoder for high-dimensional spatial omics data at subcellular resolution",
-      "title_zh": "ZipAEr：一种用于亚细胞分辨率高维空间组学数据的压缩卷积自编码器",
-      "url": "https://doi.org/10.1186/s12859-026-06682-y",
-      "hot_value": null,
-      "summary_zh": "摘要 背景 空间转录组学的最新进展，如CosMx空间分子成像仪，使得能够在亚细胞分辨率下检测和定量数千种RNA转录本。虽然这些数据提供了前所未有的洞察，但计算分析仍然是一个重大瓶颈。当前方法通常依赖精确的细胞分割在细胞水平上聚合转录本——这在脑等复杂组织中是一项众所周知的困难任务。深度学习自编码器提供了一种无需分割的像素级替代方案，但面临重大工程障碍：标准卷积架构在扩展通道深度的同时降低空间分辨率。当应用于高plex数据时，这种“通道扩展”产生 prohibitive 的内存需求，超出当前可用硬件的限制。结果 为克服这一计算障碍，我们推出ZipAEr，一个深度学习框架，具有新颖的“双重压缩”架构，同时沿空间和通道轴降低维度。我们在CosMx人额叶皮层数据集上验证了ZipAEr——这是一个公开可用资源，提供人脑组织中单分子亚细胞分辨率（20–50 nm）和超高plex覆盖（超过6,000个基",
-      "thumbnail": null,
-      "published_at": "2026-11-24",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "BMC Bioinformatics",
-        "mode": "all",
-        "issn": "1471-2105",
-        "doi": "10.1186/s12859-026-06682-y",
-        "description": "Abstract Background Recent advances in spatial transcriptomics, such as the CosMx Spatial Molecular Imager, enable the detection and quantification of thousands of RNA transcripts at subcellular resolution. While these data offer unprecedented insight, computational analysis remains a significant bottleneck. Current methods typically aggregate transcripts at the cell level, relying on precise cell segmentation—a notoriously difficult task in complex tissues like the brain. Deep learning autoencoders offer a segmentation-free, pixel-level alternative but face a major engineering hurdle: standard convolutional architectures expand channel depth while reducing spatial resolution. When applied to high-plex data, this “channel expansion” creates prohibitive memory requirements that exceed the limits of currently available hardware. Results To overcome this computational barrier, we introduce ZipAEr, a deep learning framework featuring a novel “dual-compression” architecture that simultaneously reduces dimensionality along both the spatial and channel axes. We validated ZipAEr on the CosMx human frontal cortex dataset—a publicly available resource that provides single-molecule subcellular resolution (20–50 nm) and ultra-high-plex coverage (more than 6,000 genes) in human brain tissue. ZipAEr effectively compressed these high-dimensional data, reducing memory requirements by factors of 195 × to 1,649 × (depending on model depth) while preserving essential biological information. In a downstream classification task identifying MAPT -positive neurons, a classifier trained on ZipAEr’s latent representations outperformed a baseline model with the same architecture but trained on raw data, with similar accuracy (69% vs. 68%) but substantially higher precision (75% vs. 68%) and specificity (69% vs. 48%). Conclusions ZipAEr establishes a scalable, segmentation-free framework for pixel-level analysis of high-plex spatial omics data. By resolving the channel-expansion problem, ZipAEr enables researchers to investigate subcellular mechanisms in complex tissues.",
-        "dedupe_key": "doi:10.1186/s12859-026-06682-y",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "autoencoder",
-          "deep learning"
-        ]
-      },
-      "days_on_board": 8,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "88e2afc407fe",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 7
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 9
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 8
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 9
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 10
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 9
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 10,
-      "title": "AnnST: robust cross-section tissue domain label transfer in spatial transcriptomics via contrastive learning and optimal transport",
-      "title_zh": "AnnST：通过对比学习和最优传输在空间转录组学中实现稳健的跨切片组织域标签转移",
-      "url": "https://doi.org/10.1186/s12859-026-06754-z",
-      "hot_value": null,
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-11-13",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "BMC Bioinformatics",
-        "mode": "all",
-        "issn": "1471-2105",
-        "doi": "10.1186/s12859-026-06754-z",
-        "description": "",
-        "dedupe_key": "doi:10.1186/s12859-026-06754-z",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "contrastive learning"
-        ]
-      },
-      "days_on_board": 18,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "670bdf865334",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 11
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 11
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 9
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 11
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 16
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 10
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 11,
-      "title": "ASAOT: an accentuated structure-differentiated asymmetric optimal transport model for cell type and single-cell spatial mapping",
-      "title_zh": "ASAOT：一种用于细胞类型和单细胞空间映射的增强结构差异化非对称最优传输模型",
-      "url": "https://doi.org/10.1093/bib/bbag615",
-      "hot_value": null,
-      "summary_zh": "摘要 空间转录组学（STs）表征时空基因表达，并促进对组织微环境中细胞结构和细胞间通讯的分析。然而，现有空间解卷积方法采用全局固定平滑而无局部锐化，这会模糊细胞边界并阻碍脑组织中分层、异质性细胞模式的重建。在此，我们提出增强结构差异化非对称最优传输（ASAOT），一个基于结构增强非对称最优传输的解卷积框架。结合空间邻域约束，ASAOT引入差异化增强锐化项以维持全局空间连续性、增强边界检测并保留斑点级表达异质性。利用非对称最优传输，该框架联合估计斑点级细胞类型比例并对参考单细胞坐标进行空间分配。在多种模拟数据集上的基准测试表明，ASAOT在中等空间分辨率下实现了有竞争力的整体准确性和稳健性，在测试方法中平均综合排名最佳。应用于小鼠嗅球和大脑皮层数据集表明，ASAOT减少了信号扩散和边界失真，有效恢复分层脑解剖结构和分层细胞分布，从而构建参考单细胞图谱的可解释空间图。总体而言，ASAOT通过锐",
-      "thumbnail": null,
-      "published_at": "2026-11-01",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "Briefings in Bioinformatics",
-        "mode": "filter",
-        "issn": "1477-4054",
-        "doi": "10.1093/bib/bbag615",
-        "description": "Abstract Spatial transcriptomics (STs) characterizes spatiotemporal gene expression and facilitates analysis of cellular architecture and cell–cell crosstalk within tissue microenvironments. However, existing spatial deconvolution methods employ globally fixed smoothing without local sharpening, which blurs cellular boundaries and impedes reconstruction of layered, heterogeneous cellular patterns in brain tissue. Here, we present Accentuated Structure-differentiated Asymmetric Optimal Transport (ASAOT), a deconvolution framework built on structure-enhanced asymmetric optimal transport. Coupled with spatial neighborhood constraints, ASAOT introduces a differentiated accentuated sharpening term to maintain global spatial continuity, enhance boundary detection, and preserve spot-level expression heterogeneity. Using asymmetric optimal transport, the framework jointly estimates spot-wise cell-type proportions and performs spatial assignment of reference single-cell coordinates. Benchmarks on diverse simulated datasets demonstrate that ASAOT achieves competitive overall accuracy and robustness across moderate spatial resolutions, with the best average comprehensive rank among tested methods. Applications to mouse olfactory bulb and cerebral cortex datasets demonstrate that ASAOT reduces signal diffusion and boundary distortion, effectively recovering layered brain anatomy and stratified cell distributions to build interpretable spatial maps of reference single-cell profiles. Collectively, ASAOT addresses critical drawbacks of conventional methods via a sharpening regularization term, serving as a reliable tool for STs analysis and mechanism exploration of tissue spatial organization.",
-        "dedupe_key": "doi:10.1093/bib/bbag615",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "benchmark"
-        ]
-      },
-      "days_on_board": 18,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "4d274d9769c7",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 10
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 17
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 11
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 12,
-      "title": "spOT-NMF: gene expression deconvolution via optimal transport with proximity-aware niche mapping for spatial transcriptomics",
-      "title_zh": "spOT-NMF：通过最优传输与邻近感知生态位映射进行基因表达反卷积用于空间转录组学",
-      "url": "https://doi.org/10.1093/bib/bbag606",
-      "hot_value": null,
-      "summary_zh": "摘要 空间转录组学能够直接分析完整组织内的细胞组织，然而两个挑战限制了其充分利用：混合表达信号（包括异种移植等物种混合模型）的准确无参考反卷积，以及缺乏能将每个斑点的程序使用值转化为空间生态位的工具。我们开发了spOT-NMF，一种基于最优传输的非负矩阵分解方法，用Wasserstein距离替代标准重建损失，无需匹配的单细胞图谱即可解开混合信号。虽然广义OT-NMF分解适用于任何表达矩阵，但基于邻近性的生态位推断模块进一步将空间转录组中的程序共使用转化为定义组织区室及其边界的方向共现网络。在涵盖亚细胞到多细胞分辨率、多个平台和两种物种混合场景的五个金标准数据集上进行基准测试，spOT-NMF在无参考方法中排名第一，在异种移植特有的信号不平衡条件下尤其具有优势。我们表明无参考反卷积能够恢复匹配单细胞图谱中缺失的细胞群体，突显了无监督分析的价值。应用于胶质母细胞瘤异种移植和人类结直肠癌，spO",
-      "thumbnail": null,
-      "published_at": "2026-11-01",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "Briefings in Bioinformatics",
-        "mode": "filter",
-        "issn": "1477-4054",
-        "doi": "10.1093/bib/bbag606",
-        "description": "Abstract Spatial transcriptomics enables direct profiling of cellular organization within intact tissues, yet two challenges limit its full exploitation: accurate reference-free deconvolution of mixed expression signals (including species-admixed models such as xenografts), and lack of tools that can translate per-spot program usage values into spatial niches. We developed spOT-NMF, an optimal transport-based non-negative matrix factorization method that replaces standard reconstruction loss with the Wasserstein distance to disentangle mixed signals without requiring matched single-cell atlases. While the generalized OT-NMF factorization is applicable to any expression matrix, a proximity-based niche inference module further translates program co-usage from spatial transcriptomes into directional co-occurrence networks that define tissue compartments and their boundaries. Benchmarking across five gold-standard datasets spanning sub-cellular to multi-cellular resolutions, multiple platforms, and two-species admixture scenarios, spOT-NMF ranks first among reference-free methods, with particular advantage under the signal imbalance conditions characteristic of xenografts. We show that reference-free deconvolution recovers cell populations absent from matched single-cell atlases, highlighting the value of unsupervised analysis. Applied to glioblastoma xenografts and human colorectal cancer, spOT-NMF reveals spatially restricted interferon signaling, invasion routes, and CAF–tumor boundaries. spOT-NMF is available as an open-source Python package with GPU, CPU, and HPC support.",
-        "dedupe_key": "doi:10.1093/bib/bbag606",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "benchmark"
-        ]
-      },
-      "days_on_board": 26,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "10ad055e4b6e",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 11
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 18
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 12
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 13,
-      "title": "MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis",
-      "title_zh": "MitoLODE：一个具有知识图谱先验的虚拟线粒体框架，用于轨迹建模和机制扰动分析",
-      "url": "https://doi.org/10.1093/bib/bbag536",
-      "hot_value": null,
-      "summary_zh": "摘要 线粒体在重大疾病发病机制中发挥核心作用。追踪它们在疾病条件下如何演变对于理解病理机制和识别干预窗口很有价值。现有的单细胞轨迹推断方法依赖伪时间而非真实时间轴，且很少将疾病和对照建模为独立轨迹。虚拟细胞方法针对一次性药物扰动响应，不处理疾病表型的连续时间演变。为解决这些差距，我们提出虚拟线粒体研究范式。我们首先整理并构建了MitoKG，一个从五个权威数据库整合的线粒体特异性异质知识图谱。MitoKG包含4种类型的2549个节点和5种关系类型的23019条边。基于这些先验，我们开发了MitoLODE，一个条件双轨迹神经常微分方程框架。MitoLODE在编码、连续时间动力学和解码过程中嵌入图先验和时间特征，将疾病和对照演变建模为两条耦合路径。在涵盖帕金森病、心脏和胰腺分化的四个数据集上与八个基线进行基准测试，MitoLODE在大多数设置中领先，并在低数据状态和向未见时间点外推时保持稳健。两",
-      "thumbnail": null,
-      "published_at": "2026-11-01",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "Briefings in Bioinformatics",
-        "mode": "filter",
-        "issn": "1477-4054",
-        "doi": "10.1093/bib/bbag536",
-        "description": "Abstract Mitochondria play a central role in the pathogenesis of major diseases. Tracking how they evolve under disease conditions is valuable for understanding pathological mechanisms and identifying intervention windows. Existing single-cell trajectory inference methods rely on pseudotime rather than a real temporal axis, and rarely model disease and control as independent trajectories. Virtual cell methods target one-shot drug perturbation responses and do not handle the continuous temporal evolution of disease phenotypes. To address these gaps, we propose a virtual mitochondrion research paradigm. We first curate and construct MitoKG, a mitochondria-specific heterogeneous knowledge graph integrated from five authoritative databases. MitoKG contains 2549 nodes of four types and 23 019 edges of five relation types. Building on these priors, we develop MitoLODE, a conditioned dual-trajectory neural ordinary differential equation framework. MitoLODE embeds graph priors and temporal features throughout encoding, continuous-time dynamics, and decoding, modeling disease and control evolution as two coupled paths. Benchmarked against eight baselines across four datasets covering Parkinson’s disease, cardiac, and pancreatic differentiation, MitoLODE leads in most settings and remains robust under low-data regimes and extrapolation to unseen time points. Two synthetic datasets with known ground truth validate its trajectory recovery under controlled conditions. Building on the trained model, we design a gradient-guided perturbation procedure that identifies potential intervention targets aligned with known Parkinson’s pathology. We develop MGMI, a large language model-based reasoning module that grounds model outputs in MitoKG nodes and turns them into confidence-graded mechanistic hypotheses, which nonetheless require experimental validation.",
-        "dedupe_key": "doi:10.1093/bib/bbag536",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "benchmark"
-        ]
-      },
-      "days_on_board": 7,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "8184b4cadc28",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 19
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 13
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 14,
-      "title": "Identifying multi-omics spatial domains via masked autoencoder and diffusion-based latent regularization with SpaMEDM",
-      "title_zh": "通过掩码自编码器和基于扩散的潜在正则化与SpaMEDM识别多组学空间域",
-      "url": "https://doi.org/10.1093/bib/bbag520",
-      "hot_value": null,
-      "summary_zh": "摘要 空间多组学数据提供了组织组织的互补分子视图。然而，由于数据稀疏性、技术噪声和模态特异性分布，其整合仍然具有挑战性。在这里，我们提出了空间掩码自编码器和基于扩散的模型（SpaMEDM），一个端到端图表示学习框架，它增强了双注意力图整合骨干，并加入了掩码重建和基于扩散的潜在噪声预测正则化。在掩码轨道中，通过利用模态和图特定的邻域信息来恢复随机掩码的斑点特征。同时，在随机采样的噪声水平下对模态特定的潜在表示施加高斯扰动，并训练一个空间图信息网络来预测注入的噪声。这种基于扩散的目标仅在训练期间使用，以鼓励对潜在扰动的鲁棒性，而不是在推理期间执行迭代反向扩散或采样。此外，基于余弦的配对斑点方向对齐和邻接重建鼓励兼容的跨模态表示并保留所选图结构。SpaMEDM灵活支持纯空间、双特征-空间和模态特定特征修剪的空间图配置。在不同空间多组学数据集上的评估展示了有竞争力的空间域识别性能，并产生促进下游探",
-      "thumbnail": null,
-      "published_at": "2026-11-01",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "Briefings in Bioinformatics",
-        "mode": "filter",
-        "issn": "1477-4054",
-        "doi": "10.1093/bib/bbag520",
-        "description": "Abstract Spatial multi-omics data provide complementary molecular views of tissue organization. However, their integration remains challenging due to data sparsity, technical noise, and modality-specific distributions. Here, we present Spatial Masked autoEncoder and Diffusion-based Model (SpaMEDM), an end-to-end graph representation learning framework that augments a dual-attention graph-integration backbone with masked reconstruction and diffusion-based latent noise-prediction regularization. In the masked track, randomly masked spot features are recovered by leveraging modality- and graph-specific neighborhood information. In parallel, Gaussian perturbations are applied to modality-specific latent representations at randomly sampled noise levels, and a spatial-graph-informed network is trained to predict the injected noise. This diffusion-based objective is used exclusively during training to encourage robustness to latent perturbations, rather than to perform iterative reverse diffusion or sampling during inference. Furthermore, cosine-based paired-spot directional alignment and adjacency reconstruction encourage compatible cross-modality representations and preservation of the selected graph structure. SpaMEDM flexibly supports purely spatial, dual feature–spatial, and modality-specific feature-pruned spatial graph configurations. Evaluations across diverse spatial multi-omics datasets demonstrate competitive spatial-domain identification performance and produce integrated embeddings that facilitate downstream exploratory analyses.",
-        "dedupe_key": "doi:10.1093/bib/bbag520",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "graph representation",
-          "autoencoder",
-          "representation learning",
-          "attention"
-        ]
-      },
-      "days_on_board": 26,
-      "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "91fe3aa8b90f",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 16
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 20
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 14
-        }
-      ]
-    },
-    {
       "source": "nowcoder",
-      "rank": 15,
-      "title": "签约银行",
-      "title_zh": "签约银行",
-      "url": "https://www.nowcoder.com/feed/main/detail/9532d19d50f74e4fbcff303b4de3cbac",
-      "hot_value": null,
+      "rank": 2,
+      "title": "导师对现在的秋招行情一无所知😅",
+      "title_zh": "导师对现在的秋招行情一无所知😅",
+      "url": "https://www.nowcoder.com/feed/main/detail/32a7cbd4ba5241d7a9d62af5a3eb5cb3",
+      "hot_value": "命中 1 个关键词",
       "summary_zh": null,
       "thumbnail": null,
       "published_at": null,
       "extra": {
         "subsource": "rsshub",
-        "keyword_hit": [],
+        "keyword_hit": [
+          "秋招"
+        ],
         "description": ""
       },
-      "days_on_board": 2,
+      "days_on_board": 1,
       "is_new": false,
-      "rank_delta": 5,
-      "cluster_id": "78e60cec1ab6",
+      "rank_delta": 2,
+      "cluster_id": "7f0cfaabe1aa",
       "cluster_size": 1,
       "rank_history": [
         {
           "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 20
+          "rank": 6
         },
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 15
+          "rank": 4
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
-      "source": "feed",
-      "rank": 71,
-      "title": "1.12.5",
-      "title_zh": "1.12.5",
-      "url": "https://github.com/scverse/scanpy/releases/tag/1.12.5",
-      "hot_value": null,
-      "summary_zh": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-5",
+      "source": "telegram",
+      "rank": 38,
+      "title": "Nato jets down drone that entered Lithuanian airspace Nato fighter pilots have shot down a drone that entered Lithuania's airspace overnight, the Lithuanian president said. Authorities said the drone likely entered southern Lithuania, near the second-largest city of Kaunas, from neighbouring Belarus",
+      "title_zh": "北约战机击落进入立陶宛领空的无人机 立陶宛总统表示，北约战斗机飞行员夜间击落了一架进入立陶宛领空的无人机。当局称，该无人机很可能从邻国白俄罗斯进入立陶宛南部，靠近第二大城市考纳斯",
+      "url": "https://t.me/BBCWorld/83852",
+      "hot_value": "12.8K",
+      "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-11-13T15:38:44+00:00",
+      "published_at": "2026-09-15T10:00:02+00:00",
       "extra": {
-        "feed_name": "scanpy 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scanpy/releases.atom",
-        "translate": true,
-        "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-5",
-        "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.12.5"
+        "channel": "BBCWorld",
+        "translate": true
       },
-      "days_on_board": 33,
+      "days_on_board": 1,
       "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 70
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 77
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 59
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 73
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 76
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 73
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 71
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 72,
-      "title": "1.13.0b1",
-      "title_zh": "1.13.0b1",
-      "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0b1",
-      "hot_value": null,
-      "summary_zh": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0b1",
-      "thumbnail": null,
-      "published_at": "2026-11-13T15:37:56+00:00",
-      "extra": {
-        "feed_name": "scanpy 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scanpy/releases.atom",
-        "translate": true,
-        "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0b1",
-        "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.0b1"
-      },
-      "days_on_board": 26,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "e016cd8c0f7c",
+      "rank_delta": 1,
+      "cluster_id": "e312e329d219",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 71
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 78
-        },
-        {
           "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 60
+          "rank": 39
         },
         {
           "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 74
+          "rank": 38
         },
         {
           "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 77
+          "rank": 39
         },
         {
           "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 74
+          "rank": 38
         },
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 72
+          "rank": 39
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 38
         }
       ]
     },
     {
-      "source": "feed",
-      "rank": 73,
-      "title": "1.13.0a2",
-      "title_zh": "1.13.0a2",
-      "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0a2",
-      "hot_value": null,
-      "summary_zh": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0a2",
+      "source": "telegram",
+      "rank": 39,
+      "title": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More",
+      "title_zh": "关于今天更新的所有信息以及Telegram 13年功能回顾——请查看我们的博客：https://telegram.org/blog/welcome-messages-buttons-TG-13 八月功能 1 • 2 • 3 • 4 • 5 • 更多",
+      "url": "https://t.me/telegram/460",
+      "hot_value": "2.95M",
+      "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-11-13T15:37:51+00:00",
+      "published_at": "2026-08-26T19:12:34+00:00",
       "extra": {
-        "feed_name": "scanpy 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scanpy/releases.atom",
-        "translate": true,
-        "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0a2",
-        "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.0a2"
+        "channel": "telegram",
+        "translate": true
       },
-      "days_on_board": 47,
+      "days_on_board": 1,
       "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "768fc0d2e613",
+      "rank_delta": 1,
+      "cluster_id": "3e7cca968a7c",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 72
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 79
-        },
-        {
           "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 61
+          "rank": 40
         },
         {
           "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 75
+          "rank": 39
         },
         {
           "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 78
+          "rank": 40
         },
         {
           "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 75
+          "rank": 39
         },
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 73
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 74,
-      "title": "1.12.6",
-      "title_zh": "1.12.6",
-      "url": "https://github.com/scverse/scanpy/releases/tag/1.12.6",
-      "hot_value": null,
-      "summary_zh": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-6",
-      "thumbnail": null,
-      "published_at": "2026-11-13T15:36:13+00:00",
-      "extra": {
-        "feed_name": "scanpy 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scanpy/releases.atom",
-        "translate": true,
-        "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-6",
-        "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.12.6"
-      },
-      "days_on_board": 18,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "90d50a6fc59b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 73
+          "rank": 40
         },
         {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 62
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 76
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 79
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 76
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 74
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 75,
-      "title": "1.13.0",
-      "title_zh": "1.13.0",
-      "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0",
-      "hot_value": null,
-      "summary_zh": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0",
-      "thumbnail": null,
-      "published_at": "2026-11-13T15:35:01+00:00",
-      "extra": {
-        "feed_name": "scanpy 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scanpy/releases.atom",
-        "translate": true,
-        "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0",
-        "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.0"
-      },
-      "days_on_board": 18,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 74
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 63
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 77
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 77
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 75
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 76,
-      "title": "Version 6.0.0",
-      "title_zh": "版本6.0.0",
-      "url": "https://github.com/satijalab/seurat/releases/tag/v6.0.0",
-      "hot_value": null,
-      "summary_zh": "变更 新增 向Seurat添加了scSLIDE（使用密度估计的单细胞样本级推断），实现了单细胞数据的样本级分析 添加了PrepareSampleObject以选择标志细胞并将每个细胞映射到其最近的标志 添加了SketchDataByGroup以使用均匀或杠杆分数采样在元数据组内对细胞进行草图，每组可配置细胞数量和",
-      "thumbnail": null,
-      "published_at": "2026-11-09T15:18:25+00:00",
-      "extra": {
-        "feed_name": "seurat 发版",
-        "tab": "tools",
-        "route": "https://github.com/satijalab/seurat/releases.atom",
-        "translate": true,
-        "description": "Changes Additions Added scSLIDE (Single-cell Sample-Level Inference using Density Estimation) to Seurat, enabling sample-level analysis of single-cell data Added PrepareSampleObject to select landmark cells and map every cell to its nearest landmarks Added SketchDataByGroup to sketch cells within metadata groups using uniform or leverage-score sampling, with configurable cell counts per group and ",
-        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v6.0.0"
-      },
-      "days_on_board": 22,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "673b7c72f7bc",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 75
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 82
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 64
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 78
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 78
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 76
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 77,
-      "title": "scvi-tools 1.5.2",
-      "title_zh": "scvi-tools 1.5.2",
-      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.2",
-      "hot_value": null,
-      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
-      "thumbnail": null,
-      "published_at": "2026-10-28T19:18:46+00:00",
-      "extra": {
-        "feed_name": "scvi-tools 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scvi-tools/releases.atom",
-        "translate": true,
-        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
-        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.2"
-      },
-      "days_on_board": 34,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "a4b844e40db0",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 76
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 83
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 65
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 79
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 82
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 79
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 77
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 78,
-      "title": "Version 5.6.0",
-      "title_zh": "版本5.6.0",
-      "url": "https://github.com/satijalab/seurat/releases/tag/v5.6.0",
-      "hot_value": null,
-      "summary_zh": "变更 新增 添加了setThreads和getThreads以控制支持的C++内核和uwot UMAP后端中的线程 更新了NormalizeData以使用线程化稀疏对数归一化并减少矩阵复制开销 更新了FindVariableFeatures以在各测定版本间共享稀疏VST实现，并使用线程化标准化方差计算 更新了ScaleData以中心化、缩放和裁剪d",
-      "thumbnail": null,
-      "published_at": "2026-10-03T14:53:44+00:00",
-      "extra": {
-        "feed_name": "seurat 发版",
-        "tab": "tools",
-        "route": "https://github.com/satijalab/seurat/releases.atom",
-        "translate": true,
-        "description": "Changes Additions Added setThreads and getThreads to control threading in supported C++ kernels and uwot UMAP backends Updated NormalizeData to use threaded sparse log-normalization and reduce matrix-copying overhead Updated FindVariableFeatures to share a sparse VST implementation across assay versions with threaded standardized-variance calculations Updated ScaleData to center, scale, and clip d",
-        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.6.0"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 77
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 66
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 83
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 78
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 79,
-      "title": "scvi-tools 1.5.1",
-      "title_zh": "scvi-tools 1.5.1",
-      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.1",
-      "hot_value": null,
-      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
-      "thumbnail": null,
-      "published_at": "2026-09-10T12:03:41+00:00",
-      "extra": {
-        "feed_name": "scvi-tools 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scvi-tools/releases.atom",
-        "translate": true,
-        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
-        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.1"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "92de253c91a7",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 78
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 85
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 67
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 79
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 39
         }
       ]
     }
@@ -1106,25 +135,25 @@
     {
       "source": "bilibili",
       "rank": 1,
-      "title": "当领域展开变成跨维度会怎么样？",
-      "title_zh": "当领域展开变成跨维度会怎么样？",
-      "url": "https://b23.tv/BV1Bz1Yz9EgC",
-      "hot_value": "211048",
+      "title": "《我乘着风飞过来》素不相识的网友一人一句",
+      "title_zh": "《我乘着风飞过来》素不相识的网友一人一句",
+      "url": "https://b23.tv/BV1Mr1ezGEva",
+      "hot_value": "996427",
       "summary_zh": null,
-      "thumbnail": "http://i2.hdslb.com/bfs/archive/00cf885ace578cd8334a0f82a4e569ca411f49fb.jpg",
-      "published_at": "2026-12-01T04:07:41+00:00",
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/6af0e747f99856408b166fbdaf1aaa70f074a9d1.jpg",
+      "published_at": "2026-12-01T11:36:43+00:00",
       "extra": {
-        "bvid": "BV1Bz1Yz9EgC",
-        "owner": "梳余-SlYc"
+        "bvid": "BV1Mr1ezGEva",
+        "owner": "别叫我虚哥up"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "f41a066022ad",
+      "cluster_id": "5c1363c443ec",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 1
         }
       ]
@@ -1132,24 +161,24 @@
     {
       "source": "douyin",
       "rank": 1,
-      "title": "“中餐”申遗成功",
-      "title_zh": "“中餐”申遗成功",
-      "url": "https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
-      "hot_value": "12096201",
+      "title": "东部战区就东海战备巡航发声",
+      "title_zh": "东部战区就东海战备巡航发声",
+      "url": "https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0",
+      "hot_value": "12112803",
       "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oglAADMNzIAZmuYCSHkJNfBJQgE4fBDArIP9KF~noop.jpeg?lk3s=bfd515bb&x-expires=1796173200&x-signature=U8J08OPG9TU6d9bfZCXhZ7XglpQ%3D&from=3218412987",
+      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oI6f1AIzqBBSgtAgIzQABDoP9CioehIiMtu5Ps~noop.jpeg?lk3s=bfd515bb&x-expires=1796277600&x-signature=HVzcNNT8yiQlFzURyHKou8E9Qt4%3D&from=3218412987",
       "published_at": null,
       "extra": {
-        "sentence_id": "2774271"
+        "sentence_id": "2776774"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "70776e212780",
-      "cluster_size": 2,
+      "cluster_id": "d3f8e28c5380",
+      "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 1
         }
       ]
@@ -1157,29 +186,29 @@
     {
       "source": "feed",
       "rank": 1,
-      "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-      "title_zh": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-      "url": "https://www.ithome.com/1/035/372.htm",
+      "title": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+      "title_zh": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+      "url": "https://www.ithome.com/1/036/070.htm",
       "hot_value": null,
-      "summary_zh": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。 今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当劳、日本经济新闻、日本航空（JAL）、KDDI、第一兴商、IDC Frontier、Sakura Internet、日本交通、日本新百伦、NHK 文化中心、京王集团、乐天证券、Paiza、无印良品、松",
+      "summary_zh": "感谢IT之家网友 华南吴彦祖 的线索投递！ IT之家 12 月 3 日消息，科技媒体 Business Insider 昨日（12 月 2 日）发布博文， 披露了一份谷歌内部路线图，透露谷歌正酝酿重塑其核心搜索业务，将定位升级为“个人知识管家”。 报道称谷歌搜索负责人莉兹 · 里德于 10 月向部分员工展示该路线图，规划了 2027 年及以后的发展路线，目标是将搜索从查找信息的工具，转变为更主动、更了解用户，并能代替用户完成任务的智能平台。 IT之家援引博文介绍，根据该路线图设想，未来的谷歌搜索将不再仅限于查找网页和提供链接，会融合搜索引擎、聊天机器人和个人 AI 智能体三类能力，形成统一系统。 系统将学习用户的兴趣、使用情境、偏好信息来源、关注的创作者、订阅服务及正在推进的项目，从而提供更个性化的学习、建议和行动支持。 在这份内部文件中，里德概括该转变为谷歌搜索要从“主要帮助用户查找”转",
       "thumbnail": null,
-      "published_at": "2026-12-01T14:56:23+00:00",
+      "published_at": "2026-12-02T23:39:26+00:00",
       "extra": {
         "feed_name": "IT之家",
         "tab": "ai",
         "route": "/ithome/it",
         "translate": false,
-        "description": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。 今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当劳、日本经济新闻、日本航空（JAL）、KDDI、第一兴商、IDC Frontier、Sakura Internet、日本交通、日本新百伦、NHK 文化中心、京王集团、乐天证券、Paiza、无印良品、松",
-        "dedupe_key": "https://www.ithome.com/1/035/372.htm"
+        "description": "感谢IT之家网友 华南吴彦祖 的线索投递！ IT之家 12 月 3 日消息，科技媒体 Business Insider 昨日（12 月 2 日）发布博文， 披露了一份谷歌内部路线图，透露谷歌正酝酿重塑其核心搜索业务，将定位升级为“个人知识管家”。 报道称谷歌搜索负责人莉兹 · 里德于 10 月向部分员工展示该路线图，规划了 2027 年及以后的发展路线，目标是将搜索从查找信息的工具，转变为更主动、更了解用户，并能代替用户完成任务的智能平台。 IT之家援引博文介绍，根据该路线图设想，未来的谷歌搜索将不再仅限于查找网页和提供链接，会融合搜索引擎、聊天机器人和个人 AI 智能体三类能力，形成统一系统。 系统将学习用户的兴趣、使用情境、偏好信息来源、关注的创作者、订阅服务及正在推进的项目，从而提供更个性化的学习、建议和行动支持。 在这份内部文件中，里德概括该转变为谷歌搜索要从“主要帮助用户查找”转",
+        "dedupe_key": "https://www.ithome.com/1/036/070.htm"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "b03277875a65",
+      "cluster_id": "4b9a93846652",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 1
         }
       ]
@@ -1187,20 +216,20 @@
     {
       "source": "jobs",
       "rank": 1,
-      "title": "数据分析管理岗(005608)",
-      "title_zh": "数据分析管理岗(005608)",
-      "url": "https://www.iguopin.com/job/detail?id=229509427655344156&source=social",
+      "title": "账户管理岗实习生",
+      "title_zh": "账户管理岗实习生",
+      "url": "https://www.iguopin.com/job/detail?id=229677626694832122&source=campus",
       "hot_value": null,
-      "summary_zh": "岗位职责: 1）能够独立完成财司核心系统监管数据报送平台日常数据管理和系统运维保障，具备落实核心系统优化开发、监管数据报送平台数据和安全管理、业务影响分析管理及定期开展应急演练能力； 2）负责系统代码检查、开发质量和性能优化等，配合解决业务部门使用信息系统过程中的代码级系统问题和功能缺陷； 3）负责开展数据治理和数据分析管理工作； 4）可统筹管理基础网络、机房、云平台等基础服务； 5）熟练掌握开发",
+      "summary_zh": "【岗位描述】 1. 协助开展成员单位账户材料的收集、审核、整理及相关数据统计工作。 2. 协助与各银行对接开展账户授权工作。 3. 协助办理成员单位银行询证函。 4. 辅助各业务岗位开展工作。 【岗位要求】 1. 财经类专业。 2. 为人诚信有耐心，工作认真细致、责任心强，熟练使用WPS等办公软件，有一定数据统计分析能力。 3. 实习期三个月起，时间更长者优先。 【实习待遇】 1. 提供实习津贴；",
       "thumbnail": null,
-      "published_at": "2026-12-01 15:45:31",
+      "published_at": "2026-12-02 19:52:02",
       "extra": {
         "subsource": "guopin",
-        "company": "中国物流集团财务有限公司",
-        "city": "北京",
-        "education": "本科",
+        "company": "中铝财务有限责任公司",
+        "city": "北京-西城区",
+        "education": "硕士",
         "company_type": "国企",
-        "recruitment_type": "社会招聘",
+        "recruitment_type": "校园招聘",
         "keywords_hit": [
           "财务"
         ],
@@ -1210,11 +239,685 @@
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "f36e107bfe7a",
+      "cluster_id": "ce1842998068",
       "cluster_size": 1,
       "rank_history": [
         {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 1,
+      "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning.",
+      "title_zh": "REMAG：使用非对比自监督学习从宏基因组数据中恢复真核基因组。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119894/",
+      "hot_value": null,
+      "summary_zh": "宏基因组组装基因组（MAGs）是探索微生物群落的核心。然而，尽管原生生物和真菌对多样生态系统具有相关性，真核MAG的恢复仍落后于原核生物。一个主要瓶颈是大多数最先进的分箱流程完全依赖原核单拷贝核心基因参考数据库，并针对较小基因组进行了优化。为填补这一空白，我们提出了REMAG（真核MAG恢复），一种设计用于从长读长宏基因组数据中恢复高质量真核基因组的工具。REMAG使用微调的HyenaDNA基因组基础模型高效过滤真核contig。然后，它采用双编码器Siamese网络，使用非对比Barlow Twins损失训练，通过整合contig组成和差异覆盖度来学习共享嵌入空间。最后，使用经真核单拷贝核心基因约束优化的贪婪迭代Leiden聚类提取高质量分箱。在基于模拟混合原核/真核群落和不同大小与来源的真实数据集的基准测试中，我们证明了REMAG比最先进工具能恢复更多接近完整的真核基因组，而后者通常产",
+      "thumbnail": null,
+      "published_at": "2026-12-01",
+      "extra": {
+        "subsource": "pubmed",
+        "journal": "Bioinformatics (Oxford, England)",
+        "doi": "10.1093/bioinformatics/btag901",
+        "tier": "英文顶刊",
+        "mode": "filter",
+        "description": "Metagenome-assembled genomes (MAGs) are central to exploring microbial communities. Yet, despite the relevance of protists and fungi to diverse ecosystems, eukaryotic MAG recovery lags behind that of prokaryotes. A major bottleneck is that most state-of-the-art binning pipelines exclusively rely on prokaryotic single-copy core gene reference databases and are optimized for smaller genomes. To address this gap, we present REMAG (Recovery of Eukaryotic MAGs), a tool designed to recover high-quality eukaryotic genomes suited for long-read metagenomic data. REMAG uses a fine-tuned HyenaDNA genomic foundation model to efficiently filter eukaryotic contigs. It then employs a dual-encoder Siamese network trained with the non-contrastive Barlow Twins loss to learn a shared embedding space by integrating contig composition and differential coverage. Finally, high-quality bins are extracted using greedy iterative Leiden clustering optimized with eukaryotic single-copy core gene constraints. In benchmarks based on simulated mixed prokaryotic/eukaryotic communities and real datasets of varying sizes and origin, we demonstrate REMAG's ability to recover more near-complete eukaryotic genomes than state-of-the-art tools, which often produce highly fragmented eukaryotic bins. REMAG provides an automated eukaryotic binning method that scales effectively with the increasing size and sequencing depth of metagenomic datasets. REMAG is open source and available at https://github.com/danielzmbp/remag under MIT license. An archived release (v0.6.2) is available at https://doi.org/10.5281/zenodo.23942988. Supplementary data are available at Bioinformatics online.",
+        "identifier": "43119894",
+        "dedupe_key": "doi:10.1093/bioinformatics/btag901",
+        "topic_hit": [
+          "单细胞聚类",
+          "生物信息"
+        ],
+        "priority_rank": 0,
+        "keyword_hit": [
+          "foundation model",
+          "self-supervised",
+          "benchmark"
+        ]
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "f66f09cf3aea",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 1,
+      "title": "At a House hearing, Democrats signaled investigations and new security and reporting rules for AI companies after agent-led hacks, including the Hugging Face incident; Republicans and industry voices favored using existing laws and authorities. 🔗 https://cyber.hendryadrian.com/article/20634/house-de",
+      "title_zh": "在众议院听证会上，民主党人表示将展开调查，并为AI公司制定新的安全和报告规则，此前发生了由代理主导的黑客攻击，包括Hugging Face事件；共和党人和行业人士则倾向于使用现有法律和权限。🔗 https://cyber.hendryadrian.com/article/20634/house-de",
+      "url": "https://t.me/cybernotif/39546",
+      "hot_value": "1",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-03T00:36:05+00:00",
+      "extra": {
+        "channel": "cybernotif",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "72466a783785",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 1,
+      "title": "张雪峰公司现状曝光",
+      "title_zh": "张雪峰公司现状曝光",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23",
+      "hot_value": "1119214",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "e4c0861f06b7",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 1,
+      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027",
+      "title_zh": "圣诞歌曲歌单🎅 史上最经典圣诞歌曲歌单🎄 2027最佳圣诞音乐",
+      "url": "https://youtube.com/watch?v=QR2YVlOAzLw",
+      "hot_value": "149615",
+      "summary_zh": "三小时圣诞经典歌曲合集，节日氛围拉满，适合聚会装饰背景音乐。",
+      "thumbnail": "https://i.ytimg.com/vi/QR2YVlOAzLw/hqdefault.jpg",
+      "published_at": "2026-12-01T12:45:22Z",
+      "extra": {
+        "video_id": "QR2YVlOAzLw",
+        "region": "US",
+        "channel": "Christmas Songs and Carols - Love to Sing",
+        "description": "# Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027\n\nCelebrate the magic of Christmas with our **Top 3 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, compl"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "6796aead8202",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 2,
+      "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "title_zh": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "url": "https://b23.tv/BV1FR1azREJk",
+      "hot_value": "1254972",
+      "summary_zh": null,
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/32052b35dfddbcdf102f9f41515776bd9e3bf5d5.jpg",
+      "published_at": "2026-12-01T09:30:00+00:00",
+      "extra": {
+        "bvid": "BV1FR1azREJk",
+        "owner": "需要一个亿"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "1269b00ec748",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 2,
+      "title": "巴萨2:1马竞",
+      "title_zh": "巴萨2:1马竞",
+      "url": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A82%3A1%E9%A9%AC%E7%AB%9E",
+      "hot_value": "11958018",
+      "summary_zh": null,
+      "thumbnail": "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooEaNwWAivAi1aBIAw6MhPAAbMDjAJRx6yEAn~noop.jpeg?lk3s=bfd515bb&x-expires=1796277600&x-signature=NIMY70PdiRq4BhLJ%2FvbvDsj9qgU%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2776593"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "4163e158a41b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 2,
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "title_zh": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "url": "https://sspai.com/post/119930",
+      "hot_value": null,
+      "summary_zh": "PICO 发布旗舰 MR 头显 Space Pro 12 月 2 日，字节跳动旗下 XR 品牌 PICO 在北京发布旗舰混合现实头显 PICO Space Pro。该机采用分体式架构，头显（不含线缆）重 264 克，主机重 390 克，搭载 3 纳米骁龙至尊空间计算处理器与自研 PICO Luna 处理器。中国市场即日起开售，16 GB+256 GB 售价 15999 元，16 GB+512 GB 售价 17499 元，首销价分别为 13499 元和 14999 元。其中，16 GB+256 GB 在首销前五日每天限量 1000 台，售价 13499 元，并赠送价值 888 元的配件礼包。 PICO Space Pro 配备两块 1.35 英寸 Micro-OLED 显示屏，单眼分辨率 3840×3552，像素密度 3875 PPI，默认刷新率 90 Hz，采用 Pancake 光学方案，",
+      "thumbnail": null,
+      "published_at": "2026-12-02T23:35:33+00:00",
+      "extra": {
+        "feed_name": "少数派",
+        "tab": "tools",
+        "route": "/sspai/index",
+        "translate": false,
+        "description": "PICO 发布旗舰 MR 头显 Space Pro 12 月 2 日，字节跳动旗下 XR 品牌 PICO 在北京发布旗舰混合现实头显 PICO Space Pro。该机采用分体式架构，头显（不含线缆）重 264 克，主机重 390 克，搭载 3 纳米骁龙至尊空间计算处理器与自研 PICO Luna 处理器。中国市场即日起开售，16 GB+256 GB 售价 15999 元，16 GB+512 GB 售价 17499 元，首销价分别为 13499 元和 14999 元。其中，16 GB+256 GB 在首销前五日每天限量 1000 台，售价 13499 元，并赠送价值 888 元的配件礼包。 PICO Space Pro 配备两块 1.35 英寸 Micro-OLED 显示屏，单眼分辨率 3840×3552，像素密度 3875 PPI，默认刷新率 90 Hz，采用 Pancake 光学方案，",
+        "dedupe_key": "https://sspai.com/post/119930"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "c355db1b0fd9",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 2,
+      "title": "技术工程师",
+      "title_zh": "技术工程师",
+      "url": "https://www.iguopin.com/job/detail?id=229657760407490739&source=social",
+      "hot_value": null,
+      "summary_zh": "工作内容 1、负责工程车辆发动机系统、传动系统、结构件等各部分研究设计和开发设计计算，图纸设计以及相应的技术文档的编制。 2、熟悉加工工艺、具备机械设计计算、结构件受力分析能力。 3、处理公司其他业务模块关于整机各部分问题的技术支持。 4、了解并调查研究国内外最新的整机结构特点及技术发展方向。 5、上级领导交办的其他工作。 任职要求 1、机电、车辆、采矿、软件类相关专业本科及以上学历，具备所学专业",
+      "thumbnail": null,
+      "published_at": "2026-12-02 18:46:09",
+      "extra": {
+        "subsource": "guopin",
+        "company": "北京安期生技术有限公司",
+        "city": "北京-顺义区",
+        "education": "本科",
+        "company_type": "国企",
+        "recruitment_type": "社会招聘",
+        "keywords_hit": [
+          "技术"
+        ],
+        "is_central_soe": false,
+        "is_state_owned": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "1bb95b9dac93",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 2,
+      "title": "Extortion group N0n claims it took TransUnion marketing data, including a 596-million-row identity graph; the company has not confirmed a breach, and the files have not been verified. The article details potential privacy risks and mitigation steps. 🔗 https://cyber.hendryadrian.com/article/20630/n0n",
+      "title_zh": "勒索组织N0n声称获取了TransUnion的营销数据，包括一个5.96亿行的身份图谱；该公司尚未确认数据泄露，相关文件也未经验证。文章详述了潜在隐私风险和缓解措施。🔗 https://cyber.hendryadrian.com/article/20630/n0n",
+      "url": "https://t.me/cybernotif/39545",
+      "hot_value": "3",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-03T00:24:03+00:00",
+      "extra": {
+        "channel": "cybernotif",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "3f5bb0e68c1c",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 2,
+      "title": "华为6万员工工资升一等",
+      "title_zh": "华为6万员工工资升一等",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89%23",
+      "hot_value": "792756",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "1e24f2254fac",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 2,
+      "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
+      "title_zh": "Marvel's Iron Man - 官方揭晓预告片",
+      "url": "https://youtube.com/watch?v=sUSTvtIm3Tk",
+      "hot_value": "836227",
+      "summary_zh": "EA Motive开发的钢铁侠第三人称动作游戏预告，漫威粉丝必看。",
+      "thumbnail": "https://i.ytimg.com/vi/sUSTvtIm3Tk/hqdefault.jpg",
+      "published_at": "2026-12-02T17:18:53Z",
+      "extra": {
+        "video_id": "sUSTvtIm3Tk",
+        "region": "US",
+        "channel": "IGN",
+        "description": "Take a look at the Reveal Teaser Trailer for Marvel's Iron Man, an upcoming third-person action game developed by EA Motive. Players can get a brief look at Iron Man suiting up for his big return to video games with a new look at the upcoming title. Marvel's Iron Man is coming soon to PlayStation 5 "
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "afb756e42861",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 3,
+      "title": "【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！",
+      "title_zh": "【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！",
+      "url": "https://b23.tv/BV1tBkezYELo",
+      "hot_value": "286323",
+      "summary_zh": null,
+      "thumbnail": "http://i1.hdslb.com/bfs/archive/f9219b6bb8b0238533219d07c11ec62fa35a9952.jpg",
+      "published_at": "2026-12-02T15:30:52+00:00",
+      "extra": {
+        "bvid": "BV1tBkezYELo",
+        "owner": "人好嘴甜凯尔希"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "45f49d6c7b71",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 3,
+      "title": "中国首次迈入极高人类发展水平",
+      "title_zh": "中国首次迈入极高人类发展水平",
+      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3",
+      "hot_value": "11601568",
+      "summary_zh": null,
+      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4PeAHGEZIWML8S7hEeC7n3l4mWpt2BfAIBo0I~noop.jpeg?lk3s=bfd515bb&x-expires=1796277600&x-signature=tDjnMEmPBvD4%2FMXrQfOVoiwT5Jw%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2776211"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "0c213babf271",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 3,
+      "title": "IT早报 1203：英伟达黄仁勋首次公开承认有多起婚外情；曝快手开启新一轮大裁员；21.68 万元比亚迪方程豹鲨鱼皮卡上市；中国首次迈入极高人类发展水平...",
+      "title_zh": "IT早报 1203：英伟达黄仁勋首次公开承认有多起婚外情；曝快手开启新一轮大裁员；21.68 万元比亚迪方程豹鲨鱼皮卡上市；中国首次迈入极高人类发展水平...",
+      "url": "https://www.ithome.com/1/036/066.htm",
+      "hot_value": null,
+      "summary_zh": "“IT早报”时间，大家好，现在是 2026 年 12 月 3 日星期四，今天的重要科技资讯有： 1. 英伟达黄仁勋首次公开承认有多起婚外情 科技媒体 Business Insider 12 月 1 日发布博文，报道称英伟达首席执行官黄仁勋首次公开承认，自己曾有多段婚外情。在向美国国会议员提交的书面声明中，黄仁勋表示这些私人事务给英伟达带来了混乱，并称自己辜负了公司所有人的行为标准，愿意为错误承担全部责任，对此深感抱歉。>> 查看详情 2. 消息称快手开启新一轮大裁员：涉主站、商业化等多部门，比例或达 20% 涉及主站、海外、安全、商业化等多个部门，赔偿方案从 N+1 到 N+3 不等，有员工估算裁员比例或达 20%。>> 查看详情 3. 比亚迪方程豹鲨鱼皮卡海外王者归来：21.68 万元，DMO 混动平台 方程豹鲨鱼正式在国内上市，该车是比亚迪首款皮卡车型，此前已在海外十余个国家发售。比亚",
+      "thumbnail": null,
+      "published_at": "2026-12-02T23:25:31+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "“IT早报”时间，大家好，现在是 2026 年 12 月 3 日星期四，今天的重要科技资讯有： 1. 英伟达黄仁勋首次公开承认有多起婚外情 科技媒体 Business Insider 12 月 1 日发布博文，报道称英伟达首席执行官黄仁勋首次公开承认，自己曾有多段婚外情。在向美国国会议员提交的书面声明中，黄仁勋表示这些私人事务给英伟达带来了混乱，并称自己辜负了公司所有人的行为标准，愿意为错误承担全部责任，对此深感抱歉。>> 查看详情 2. 消息称快手开启新一轮大裁员：涉主站、商业化等多部门，比例或达 20% 涉及主站、海外、安全、商业化等多个部门，赔偿方案从 N+1 到 N+3 不等，有员工估算裁员比例或达 20%。>> 查看详情 3. 比亚迪方程豹鲨鱼皮卡海外王者归来：21.68 万元，DMO 混动平台 方程豹鲨鱼正式在国内上市，该车是比亚迪首款皮卡车型，此前已在海外十余个国家发售。比亚",
+        "dedupe_key": "https://www.ithome.com/1/036/066.htm"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "0c213babf271",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 3,
+      "title": "投资管理岗",
+      "title_zh": "投资管理岗",
+      "url": "https://www.iguopin.com/job/detail?id=229648583572328459&source=social",
+      "hot_value": null,
+      "summary_zh": "岗位职责： 1.参与制订公司非上市公司股权直接投资有关策略和投资计划编制工作； 2.负责发现、挖掘、筛选项目，开展项目储备库入库、维护及投前立项工作； 3.对正式立项的项目进行项目尽职调查、投资价值及风险分析，确定投资项目的成本、收益和风险测算、投资交易结构及条款设计、商务谈判及投融资方案设计、撰写可行性分析报告等项目文件； 4.负责已投项目的投后管理及赋能，推动与成员单位的战略协同； 5.负责已",
+      "thumbnail": null,
+      "published_at": "2026-12-02 18:09:07",
+      "extra": {
+        "subsource": "guopin",
+        "company": "中国航发资产管理有限公司",
+        "city": "北京-海淀区",
+        "education": "硕士",
+        "company_type": "国企",
+        "recruitment_type": "社会招聘",
+        "keywords_hit": [
+          "管理"
+        ],
+        "is_central_soe": false,
+        "is_state_owned": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "7da12047c90a",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 3,
+      "title": "Yazio says an unauthorized third party used compromised technical credentials to access an internal data-analysis environment in mid-November. User data may include health and profile details; the number of affected accounts is unknown. 🔗 https://cyber.hendryadrian.com/article/20632/yazio-says-attac",
+      "title_zh": "Yazio表示，一个未经授权的第三方在11月中旬利用被泄露的技术凭证访问了一个内部数据分析环境。用户数据可能包括健康和资料详情；受影响账户数量未知。🔗 https://cyber.hendryadrian.com/article/20632/yazio-says-attac",
+      "url": "https://t.me/cybernotif/39544",
+      "hot_value": "4",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-03T00:12:04+00:00",
+      "extra": {
+        "channel": "cybernotif",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "e3294d58a96b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 3
+        }
+      ]
+    }
+  ],
+  "dropped": [],
+  "longest_on_board": [
+    {
+      "source": "bilibili",
+      "rank": 1,
+      "title": "《我乘着风飞过来》素不相识的网友一人一句",
+      "title_zh": "《我乘着风飞过来》素不相识的网友一人一句",
+      "url": "https://b23.tv/BV1Mr1ezGEva",
+      "hot_value": "996427",
+      "summary_zh": null,
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/6af0e747f99856408b166fbdaf1aaa70f074a9d1.jpg",
+      "published_at": "2026-12-01T11:36:43+00:00",
+      "extra": {
+        "bvid": "BV1Mr1ezGEva",
+        "owner": "别叫我虚哥up"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "5c1363c443ec",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "conf_deadlines",
+      "rank": 1,
+      "title": "ACL 2027 截止",
+      "title_zh": "ACL 2027 截止",
+      "url": "https://2027.aclweb.org/",
+      "hot_value": "距截止 34 天",
+      "summary_zh": "Annual Meeting of the Association for Computational Linguistics · Kyoto, Japan · 官网",
+      "thumbnail": null,
+      "published_at": "2027-01-05T11:59:59+00:00",
+      "extra": {
+        "subsource": "ai-deadlines",
+        "conference": "ACL",
+        "deadline": "2027-01-05T11:59:59+00:00",
+        "days_left": 34,
+        "link": "https://2027.aclweb.org/",
+        "full_name": "Annual Meeting of the Association for Computational Linguistics",
+        "location": "Kyoto, Japan"
+      },
+      "days_on_board": 1,
+      "is_new": false,
+      "rank_delta": 0,
+      "cluster_id": "416521fdefd2",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-11-27T11:01:24.181007+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-11-28T10:37:54.812538+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-11-29T10:38:23.975555+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-11-30T11:51:18.278431+00:00",
+          "rank": 1
+        },
+        {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 1,
+      "title": "东部战区就东海战备巡航发声",
+      "title_zh": "东部战区就东海战备巡航发声",
+      "url": "https://www.douyin.com/search/%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%B0%B1%E4%B8%9C%E6%B5%B7%E6%88%98%E5%A4%87%E5%B7%A1%E8%88%AA%E5%8F%91%E5%A3%B0",
+      "hot_value": "12112803",
+      "summary_zh": null,
+      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oI6f1AIzqBBSgtAgIzQABDoP9CioehIiMtu5Ps~noop.jpeg?lk3s=bfd515bb&x-expires=1796277600&x-signature=HVzcNNT8yiQlFzURyHKou8E9Qt4%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2776774"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "d3f8e28c5380",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 1,
+      "title": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+      "title_zh": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+      "url": "https://www.ithome.com/1/036/070.htm",
+      "hot_value": null,
+      "summary_zh": "感谢IT之家网友 华南吴彦祖 的线索投递！ IT之家 12 月 3 日消息，科技媒体 Business Insider 昨日（12 月 2 日）发布博文， 披露了一份谷歌内部路线图，透露谷歌正酝酿重塑其核心搜索业务，将定位升级为“个人知识管家”。 报道称谷歌搜索负责人莉兹 · 里德于 10 月向部分员工展示该路线图，规划了 2027 年及以后的发展路线，目标是将搜索从查找信息的工具，转变为更主动、更了解用户，并能代替用户完成任务的智能平台。 IT之家援引博文介绍，根据该路线图设想，未来的谷歌搜索将不再仅限于查找网页和提供链接，会融合搜索引擎、聊天机器人和个人 AI 智能体三类能力，形成统一系统。 系统将学习用户的兴趣、使用情境、偏好信息来源、关注的创作者、订阅服务及正在推进的项目，从而提供更个性化的学习、建议和行动支持。 在这份内部文件中，里德概括该转变为谷歌搜索要从“主要帮助用户查找”转",
+      "thumbnail": null,
+      "published_at": "2026-12-02T23:39:26+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "感谢IT之家网友 华南吴彦祖 的线索投递！ IT之家 12 月 3 日消息，科技媒体 Business Insider 昨日（12 月 2 日）发布博文， 披露了一份谷歌内部路线图，透露谷歌正酝酿重塑其核心搜索业务，将定位升级为“个人知识管家”。 报道称谷歌搜索负责人莉兹 · 里德于 10 月向部分员工展示该路线图，规划了 2027 年及以后的发展路线，目标是将搜索从查找信息的工具，转变为更主动、更了解用户，并能代替用户完成任务的智能平台。 IT之家援引博文介绍，根据该路线图设想，未来的谷歌搜索将不再仅限于查找网页和提供链接，会融合搜索引擎、聊天机器人和个人 AI 智能体三类能力，形成统一系统。 系统将学习用户的兴趣、使用情境、偏好信息来源、关注的创作者、订阅服务及正在推进的项目，从而提供更个性化的学习、建议和行动支持。 在这份内部文件中，里德概括该转变为谷歌搜索要从“主要帮助用户查找”转",
+        "dedupe_key": "https://www.ithome.com/1/036/070.htm"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "4b9a93846652",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "github",
+      "rank": 1,
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_zh": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "hot_value": "1,595 stars today",
+      "summary_zh": "Claude漏洞狩猎技能包，含85技能与681报告模式，红队必备。",
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python"
+      },
+      "days_on_board": 1,
+      "is_new": false,
+      "rank_delta": 0,
+      "cluster_id": "2b3bd62acc09",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-11-27T11:01:24.181007+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-11-28T10:37:54.812538+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-11-29T10:38:23.975555+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-11-30T11:51:18.278431+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-01T19:32:34.408523+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 1,
+      "title": "账户管理岗实习生",
+      "title_zh": "账户管理岗实习生",
+      "url": "https://www.iguopin.com/job/detail?id=229677626694832122&source=campus",
+      "hot_value": null,
+      "summary_zh": "【岗位描述】 1. 协助开展成员单位账户材料的收集、审核、整理及相关数据统计工作。 2. 协助与各银行对接开展账户授权工作。 3. 协助办理成员单位银行询证函。 4. 辅助各业务岗位开展工作。 【岗位要求】 1. 财经类专业。 2. 为人诚信有耐心，工作认真细致、责任心强，熟练使用WPS等办公软件，有一定数据统计分析能力。 3. 实习期三个月起，时间更长者优先。 【实习待遇】 1. 提供实习津贴；",
+      "thumbnail": null,
+      "published_at": "2026-12-02 19:52:02",
+      "extra": {
+        "subsource": "guopin",
+        "company": "中铝财务有限责任公司",
+        "city": "北京-西城区",
+        "education": "硕士",
+        "company_type": "国企",
+        "recruitment_type": "校园招聘",
+        "keywords_hit": [
+          "财务"
+        ],
+        "is_central_soe": false,
+        "is_state_owned": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "ce1842998068",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 1
         }
       ]
@@ -1238,544 +941,17 @@
         "description": ""
       },
       "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
+      "is_new": false,
+      "rank_delta": 0,
       "cluster_id": "343b1721114b",
       "cluster_size": 1,
       "rank_history": [
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
           "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 1,
-      "title": "Speed gains across Telegram apps in the last 7 weeks : 💬 Chat updates — 5× faster 🚀 Video downloads — 4× faster 👥 Opening groups — 8× faster 📞 Call connection — 3× faster ⚡️ File uploads — 3× faster The fastest messaging app got faster. Our loading spinner is job-hunting 🥲",
-      "title_zh": "过去7周Telegram各应用的提速情况：💬 聊天更新 — 快5倍 🚀 视频下载 — 快4倍 👥 打开群组 — 快8倍 📞 通话连接 — 快3倍 ⚡️ 文件上传 — 快3倍 最快的通讯应用变得更快了。我们的加载转圈正在找工作🥲",
-      "url": "https://t.me/durov/580",
-      "hot_value": "150K",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-01T19:16:53+00:00",
-      "extra": {
-        "channel": "durov",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "6cc105afec44",
-      "cluster_size": 1,
-      "rank_history": [
+        },
         {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 1,
-      "title": "杉杉来了赶上好时候了",
-      "title_zh": "杉杉来了赶上好时候了",
-      "url": "https://s.weibo.com/weibo?q=%23%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E8%B5%B6%E4%B8%8A%E5%A5%BD%E6%97%B6%E5%80%99%E4%BA%86%23",
-      "hot_value": "120874",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "7f310ca040c7",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "youtube",
-      "rank": 1,
-      "title": "Suzuki",
-      "title_zh": "铃木",
-      "url": "https://youtube.com/watch?v=fdXxs_ZDxps",
-      "hot_value": "1369481",
-      "summary_zh": "Fuerza Regida新歌Suzuki，GTA6专辑收录曲。",
-      "thumbnail": "https://i.ytimg.com/vi/fdXxs_ZDxps/hqdefault.jpg",
-      "published_at": "2026-11-30T14:03:23Z",
-      "extra": {
-        "video_id": "fdXxs_ZDxps",
-        "region": "US",
-        "channel": "Release - Topic",
-        "description": "Provided to YouTube by Atlantic Records\n\nSuzuki · Fuerza Regida\n\nGrand Theft Auto VI: The Album\n\n℗ 2026 Fuerza Regida Corp., under exclusive license to Atlantic Recording Corporation & Rockstar Games, Inc.\n\nVocals: Fuerza Regida\nMixer: Luis Flores\nMasterer, Mixer: MOSTY\nProducer: Synthetic\nWriter: J"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "87c2581df5ab",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 2,
-      "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
-      "title_zh": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
-      "url": "https://b23.tv/BV1q91DzMEDw",
-      "hot_value": "1444594",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/22a6c48c78e51ac8e5a8f0b069a51faa1ec26acd.jpg",
-      "published_at": "2026-11-30T07:13:36+00:00",
-      "extra": {
-        "bvid": "BV1q91DzMEDw",
-        "owner": "末影大黑"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "41ee01b8b030",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 2,
-      "title": "2026旅行最快乐瞬间",
-      "title_zh": "2026旅行最快乐瞬间",
-      "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4",
-      "hot_value": "11144011",
-      "summary_zh": null,
-      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oknAVfjOQw29DPuICmxEAUBoNEDFEoqyriYeFY~noop.jpeg?lk3s=bfd515bb&x-expires=1796173200&x-signature=YNzK4C%2BNV4DYhqrQMNwrudSxuoo%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2774462"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "cd6bb5b2bb06",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 2,
-      "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-      "title_zh": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-      "url": "https://www.ithome.com/1/035/371.htm",
-      "hot_value": null,
-      "summary_zh": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐述了美国人工智能产业竞争和芯片出口管制政策方面的立场。 在谈及个人生活时，黄仁勋公开承认自己曾对妻子不忠，并向妻子、子女和家人道歉。他表示，自己的行为伤害了家人，也给自己与同事共同建立的公司带来了动荡",
-      "thumbnail": null,
-      "published_at": "2026-12-01T14:56:22+00:00",
-      "extra": {
-        "feed_name": "IT之家",
-        "tab": "ai",
-        "route": "/ithome/it",
-        "translate": false,
-        "description": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐述了美国人工智能产业竞争和芯片出口管制政策方面的立场。 在谈及个人生活时，黄仁勋公开承认自己曾对妻子不忠，并向妻子、子女和家人道歉。他表示，自己的行为伤害了家人，也给自己与同事共同建立的公司带来了动荡",
-        "dedupe_key": "https://www.ithome.com/1/035/371.htm"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "dd257ed0d53e",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "jobs",
-      "rank": 2,
-      "title": "党群宣传岗(005241)",
-      "title_zh": "党群宣传岗(005241)",
-      "url": "https://www.iguopin.com/job/detail?id=229509677182877711&source=social",
-      "hot_value": null,
-      "summary_zh": "岗位职责: 1）协助做好公司党务和宣传工作； 2）负责开展基层党组织规范化建设、企业文化建设等工作； 3）做好党员教育、管理等工作； 4）起草党建工作相关材料等。 任职要求: 1）具有5年以上国企党建工作经验； 2）政治、经济、管理、新闻类专业优先，大学本科及以上文化程度； 3）中共党员，具有较高的思想政治素质和职业素养，能够在思想上、政治上、行动上与党中央保持高度一致； 4）具有履行岗位职责所必",
-      "thumbnail": null,
-      "published_at": "2026-12-01 15:45:31",
-      "extra": {
-        "subsource": "guopin",
-        "company": "中国物流集团财务有限公司",
-        "city": "北京",
-        "education": "本科",
-        "company_type": "国企",
-        "recruitment_type": "社会招聘",
-        "keywords_hit": [
-          "财务"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "f40be2fd25b8",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "nowcoder",
-      "rank": 2,
-      "title": "27双非本0offer",
-      "title_zh": "27双非本0offer",
-      "url": "https://www.nowcoder.com/feed/main/detail/b269669051924eea8fb229a845a2e4a9",
-      "hot_value": "命中 1 个关键词",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "subsource": "rsshub",
-        "keyword_hit": [
-          "offer"
-        ],
-        "description": ""
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "327582e659bb",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 2,
-      "title": "🔴 CVE Digest — 01 Dec 2026 1 critical vulnerability 🔴 CVE-2026-133347 · CVSS 9.4 Joomla! Core - [20261201] - Core - PHP object injection through file cache guard handling in Joomla 1.5.0-5.4.11,... #CVE #Critical #Vulnerability",
-      "title_zh": "🔴 CVE摘要 — 2026年12月1日 1个严重漏洞 🔴 CVE-2026-133347 · CVSS 9.4 Joomla! Core - [20261201] - Core - 通过Joomla 1.5.0-5.4.11中文件缓存防护处理导致的PHP对象注入，... #CVE #Critical #Vulnerability",
-      "url": "https://t.me/cyber_security_feed/37874",
-      "hot_value": "4",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-01T19:07:22+00:00",
-      "extra": {
-        "channel": "cyber_security_feed",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 2,
-      "title": "24岁女主播遭入室杀害知情人发声",
-      "title_zh": "24岁女主播遭入室杀害知情人发声",
-      "url": "https://s.weibo.com/weibo?q=%2324%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E7%9F%A5%E6%83%85%E4%BA%BA%E5%8F%91%E5%A3%B0%23",
-      "hot_value": "91315",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "46540a024393",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "youtube",
-      "rank": 2,
-      "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
-      "title_zh": "星球大战：星际战机 | 预告片 | 2027年5月28日上映",
-      "url": "https://youtube.com/watch?v=-2--8j4JRcI",
-      "hot_value": "16975875",
-      "summary_zh": "星球大战新片星战机预告，高斯林主演2027年上映。",
-      "thumbnail": "https://i.ytimg.com/vi/-2--8j4JRcI/hqdefault.jpg",
-      "published_at": "2026-11-30T17:00:00Z",
-      "extra": {
-        "video_id": "-2--8j4JRcI",
-        "region": "US",
-        "channel": "Star Wars",
-        "description": "Ryan Gosling is Kade Auberon.\n \nExperience Star Wars: Starfighter, only in theaters May 28, 2027.\n\n► SUBSCRIBE to the channel to get notified when new Star Wars videos are posted: https://www.youtube.com/starwars?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Star Wars sho"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3c7478afd087",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 3,
-      "title": "多 动 症 4.0（宋老虎番外篇）",
-      "title_zh": "多 动 症 4.0（宋老虎番外篇）",
-      "url": "https://b23.tv/BV1dhyrzME9J",
-      "hot_value": "373071",
-      "summary_zh": null,
-      "thumbnail": "http://i0.hdslb.com/bfs/archive/7d5825b4807d52ee11e0f13562d8690c1ff35fa5.jpg",
-      "published_at": "2026-12-01T04:00:00+00:00",
-      "extra": {
-        "bvid": "BV1dhyrzME9J",
-        "owner": "岩罗Crv"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "9a251e2b2c24",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 3,
-      "title": "发展智能经济新形态新趋势",
-      "title_zh": "发展智能经济新形态新趋势",
-      "url": "https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF",
-      "hot_value": "10993558",
-      "summary_zh": null,
-      "thumbnail": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oMiorAQ5oPDEgJAyQAIAB7qOSDFs9DXEcxQ0ff~noop.jpeg?lk3s=bfd515bb&x-expires=1796173200&x-signature=b%2BIVpEO1MP1bIH4bwUHj86FXZYU%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2775172"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "c73cbbd94f40",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 3,
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "title_zh": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "url": "https://www.qbitai.com/2026/12/514272.html",
-      "hot_value": null,
-      "summary_zh": "让怪兽在游戏中跳“闪身步”，总共分几步？ 衡宇 2026-12-01 21:33:08 来源： 量子位 技术红利正在向建模之外的制作链条扩散。 听雨 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI 谁能想到，检验AI 3D的新技术，还得请一匹画着眼线的矮脚马来走维密。 四条腿各有各的节奏，合起来却走得行云流水，身体的起伏和重心切换也相当自然。 好一个自带翅膀的四驱超模！ 你甚至可以更敢想——比如，让一个自己设计的巨人怪兽在游戏里跳起“闪身步”。 要知道，这些搁传统3D制作流程里可不是件轻松的活儿。 但今天我们并没有劳烦专业的3D工作团队手动搭骨架、刷权重、重拓扑减面，全是AI给安排的。 喏，AI 3D头部玩家影眸Hyper3D刚刚上线了两项新功能： Hyper3D Low-Poly （智能低模生成） ，以及Hyper3D Rigging （智能绑定） 。 有了这俩功能，创作者可以一键",
-      "thumbnail": null,
-      "published_at": "2026-12-01T13:33:08+00:00",
-      "extra": {
-        "feed_name": "量子位",
-        "tab": "ai",
-        "route": "/qbitai/category/%E8%B5%84%E8%AE%AF",
-        "translate": false,
-        "description": "让怪兽在游戏中跳“闪身步”，总共分几步？ 衡宇 2026-12-01 21:33:08 来源： 量子位 技术红利正在向建模之外的制作链条扩散。 听雨 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI 谁能想到，检验AI 3D的新技术，还得请一匹画着眼线的矮脚马来走维密。 四条腿各有各的节奏，合起来却走得行云流水，身体的起伏和重心切换也相当自然。 好一个自带翅膀的四驱超模！ 你甚至可以更敢想——比如，让一个自己设计的巨人怪兽在游戏里跳起“闪身步”。 要知道，这些搁传统3D制作流程里可不是件轻松的活儿。 但今天我们并没有劳烦专业的3D工作团队手动搭骨架、刷权重、重拓扑减面，全是AI给安排的。 喏，AI 3D头部玩家影眸Hyper3D刚刚上线了两项新功能： Hyper3D Low-Poly （智能低模生成） ，以及Hyper3D Rigging （智能绑定） 。 有了这俩功能，创作者可以一键",
-        "dedupe_key": "https://www.qbitai.com/2026/12/514272.html"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "75581c92036b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "jobs",
-      "rank": 3,
-      "title": "财务人员（合并报表方向）",
-      "title_zh": "财务人员（合并报表方向）",
-      "url": "https://www.iguopin.com/job/detail?id=229479099683311627&source=social",
-      "hot_value": null,
-      "summary_zh": "岗位职责 1、负 责公司月度合并报表、国资委快报编制与分析工作； 2、负责组织开展公司年度财务决算，编制公司财务决算报告； 3、对接审计、评估等中介机构，配合完成相关工作； 4、完成领导交办的其他工作。 任职条件 1、本科及以上学历，会计、财务或相关专业优先，必须具备cpa证书； 2、具备3年以上大型企业合并报表编制经验或会计师事务所工作经历； 3、熟练使用用友或金蝶财务软件； 4、工作认真、严谨",
-      "thumbnail": null,
-      "published_at": "2026-12-01 14:03:52",
-      "extra": {
-        "subsource": "guopin",
-        "company": "北京保利剧院管理有限公司",
-        "city": "北京-东城区",
-        "education": "本科",
-        "company_type": "国企",
-        "recruitment_type": "社会招聘",
-        "keywords_hit": [
-          "管理"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "cc773bcbf692",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 3
-        }
-      ]
-    }
-  ],
-  "dropped": [
-    {
-      "source": "bilibili",
-      "rank": 1,
-      "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
-      "title_zh": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
-      "url": "https://b23.tv/BV1Xf1xzoEiG",
-      "hot_value": "2273066",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/01f603e2d72c12a3251256e8d9d282f6484b2179.jpg",
-      "published_at": "2026-11-30T02:00:00+00:00",
-      "extra": {
-        "bvid": "BV1Xf1xzoEiG",
-        "owner": "少女前线蓝蝶契约"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "b1440db08c79",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 1,
-      "title": "金正恩将访华",
-      "title_zh": "金正恩将访华",
-      "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E",
-      "hot_value": "12157676",
-      "summary_zh": null,
-      "thumbnail": "https://p11-sign.douyinpic.com/tos-cn-p-0015/o8e8BAfFA2sIlE41jmNiiWjhIBKPmDjMhgByAz~noop.jpeg?lk3s=bfd515bb&x-expires=1796058000&x-signature=E4jTR0i1uWfvEH78TDUgu5Jr2WQ%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2771692"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "57e6baf54d0e",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 1,
-      "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
-      "title_zh": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
-      "url": "https://www.ithome.com/1/034/702.htm",
-      "hot_value": null,
-      "summary_zh": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 大众集团称，IAV 面向的汽车、航空航天、工业设备、能源与国防领域的 SDP 开发与工程转型市场， 2026 年规模约为 698 亿美元 （IT之家注：现汇率约合 4,651.4 亿元人民币） ，预计",
-      "thumbnail": null,
-      "published_at": "2026-11-30T11:46:58+00:00",
-      "extra": {
-        "feed_name": "IT之家",
-        "tab": "ai",
-        "route": "/ithome/it",
-        "translate": false,
-        "description": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 大众集团称，IAV 面向的汽车、航空航天、工业设备、能源与国防领域的 SDP 开发与工程转型市场， 2026 年规模约为 698 亿美元 （IT之家注：现汇率约合 4,651.4 亿元人民币） ，预计",
-        "dedupe_key": "https://www.ithome.com/1/034/702.htm"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "41604b5590af",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "nowcoder",
-      "rank": 1,
-      "title": "2027届秋招复盘｜Java后端 & Agent开发50道高频面试题",
-      "title_zh": "2027届秋招复盘｜Java后端 & Agent开发50道高频面试题",
-      "url": "https://www.nowcoder.com/feed/main/detail/dc7bd526f85d43b5941289eac726e10d",
-      "hot_value": "命中 1 个关键词",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "subsource": "rsshub",
-        "keyword_hit": [
-          "秋招"
-        ],
-        "description": ""
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3e9e5cece765",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 1
         }
       ]
@@ -1783,58 +959,41 @@
     {
       "source": "papers",
       "rank": 1,
-      "title": "GapCNV: A comprehensive framework for CNV detection in low-input DNA sequencing data",
-      "title_zh": "GapCNV：低输入DNA测序数据CNV检测的综合框架",
-      "url": "https://doi.org/10.1371/journal.pcbi.1014959",
+      "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning.",
+      "title_zh": "REMAG：使用非对比自监督学习从宏基因组数据中恢复真核基因组。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119894/",
       "hot_value": null,
-      "summary_zh": "拷贝数变异（CNV）在二倍体和单倍体基因组中均普遍存在， contribute to genome evolution and phenotypic diversity。然而，由于读数浅且高度不均以及扩增偏差，低输入数据（包括低细胞和单细胞测序数据）中的CNV检测仍具挑战性。另一个挑战在于选择参考样本，其用于提供定义拷贝数丢失或获得的基线。使用含常见CNV的参考进行归一化可能导致真实CNV信号抵消或假CNV调用。在此，我们开发了GapCNV，一个用于单倍体和二倍体基因组低输入DNA测序数据CNV检测的统计框架。GapCNV利用初步细胞聚类和共享CNV谱，从推断为拷贝中性状态的细胞构建bin特异性伪参考。该策略减少了常见CNV纳入归一化基线，从而保留常见CNV信号。我们使用含和不含扩增偏差的模拟以及恶性疟原虫、人乳腺癌和黑色素瘤数据集评估了GapCNV。在模拟中，GapCNV实现了高精确率同",
+      "summary_zh": "宏基因组组装基因组（MAGs）是探索微生物群落的核心。然而，尽管原生生物和真菌对多样生态系统具有相关性，真核MAG的恢复仍落后于原核生物。一个主要瓶颈是大多数最先进的分箱流程完全依赖原核单拷贝核心基因参考数据库，并针对较小基因组进行了优化。为填补这一空白，我们提出了REMAG（真核MAG恢复），一种设计用于从长读长宏基因组数据中恢复高质量真核基因组的工具。REMAG使用微调的HyenaDNA基因组基础模型高效过滤真核contig。然后，它采用双编码器Siamese网络，使用非对比Barlow Twins损失训练，通过整合contig组成和差异覆盖度来学习共享嵌入空间。最后，使用经真核单拷贝核心基因约束优化的贪婪迭代Leiden聚类提取高质量分箱。在基于模拟混合原核/真核群落和不同大小与来源的真实数据集的基准测试中，我们证明了REMAG比最先进工具能恢复更多接近完整的真核基因组，而后者通常产",
       "thumbnail": null,
-      "published_at": "2026-11-17",
+      "published_at": "2026-12-01",
       "extra": {
-        "subsource": "crossref",
+        "subsource": "pubmed",
+        "journal": "Bioinformatics (Oxford, England)",
+        "doi": "10.1093/bioinformatics/btag901",
         "tier": "英文顶刊",
-        "journal": "PLOS Computational Biology",
-        "mode": "all",
-        "issn": "1553-7358",
-        "doi": "10.1371/journal.pcbi.1014959",
-        "description": "Copy number variants (CNVs) are prevalent in both diploid and haploid genomes and contribute to genome evolution and phenotypic diversity. However, CNV detection in low-input data, including low-cell and single-cell sequencing data, remains challenging due to the shallow and highly uneven read counts and amplification bias. Another challenge lies in selecting reference samples, which are used to provide a baseline for defining copy-number losses or gains. Normalization using references containing common CNVs can lead to cancellation of true CNV signals or false CNV calls. Here, we develop GapCNV, a statistical framework for CNV detection in low-input DNA sequencing data from both haploid and diploid genomes. GapCNV uses preliminary cell clustering and shared CNV profiles to construct bin-specific pseudo-references from cells inferred to have the copy-neutral state. This strategy reduces the incorporation of common CNVs into the normalization baseline and thereby preserves common CNV signals. We evaluated GapCNV using simulations with and without amplification biases and datasets from Plasmodium falciparum , human breast cancer and melanoma. In simulations, GapCNV achieved high precision rate while maintaining competitive sensitivity, with advantages for detecting short and common CNVs. In P. falciparum , GapCNV detected the known CNVs and recovered the short CNV more frequently than the benchmarking methods. In the melanoma cell line and human breast tumors, GapCNV recovered bulk or single-cell derived copy number profile across individual cells. These results show that adaptive, bin-specific pseudo-reference construction can improve CNV detection when reliable normal controls are unavailable.",
-        "dedupe_key": "doi:10.1371/journal.pcbi.1014959",
+        "mode": "filter",
+        "description": "Metagenome-assembled genomes (MAGs) are central to exploring microbial communities. Yet, despite the relevance of protists and fungi to diverse ecosystems, eukaryotic MAG recovery lags behind that of prokaryotes. A major bottleneck is that most state-of-the-art binning pipelines exclusively rely on prokaryotic single-copy core gene reference databases and are optimized for smaller genomes. To address this gap, we present REMAG (Recovery of Eukaryotic MAGs), a tool designed to recover high-quality eukaryotic genomes suited for long-read metagenomic data. REMAG uses a fine-tuned HyenaDNA genomic foundation model to efficiently filter eukaryotic contigs. It then employs a dual-encoder Siamese network trained with the non-contrastive Barlow Twins loss to learn a shared embedding space by integrating contig composition and differential coverage. Finally, high-quality bins are extracted using greedy iterative Leiden clustering optimized with eukaryotic single-copy core gene constraints. In benchmarks based on simulated mixed prokaryotic/eukaryotic communities and real datasets of varying sizes and origin, we demonstrate REMAG's ability to recover more near-complete eukaryotic genomes than state-of-the-art tools, which often produce highly fragmented eukaryotic bins. REMAG provides an automated eukaryotic binning method that scales effectively with the increasing size and sequencing depth of metagenomic datasets. REMAG is open source and available at https://github.com/danielzmbp/remag under MIT license. An archived release (v0.6.2) is available at https://doi.org/10.5281/zenodo.23942988. Supplementary data are available at Bioinformatics online.",
+        "identifier": "43119894",
+        "dedupe_key": "doi:10.1093/bioinformatics/btag901",
         "topic_hit": [
-          "单细胞聚类"
+          "单细胞聚类",
+          "生物信息"
         ],
         "priority_rank": 0,
         "keyword_hit": [
+          "foundation model",
+          "self-supervised",
           "benchmark"
         ]
       },
-      "days_on_board": 10,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "6e10157aff26",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "f66f09cf3aea",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 1
         }
       ]
@@ -1842,148 +1001,13 @@
     {
       "source": "telegram",
       "rank": 1,
-      "title": "🙃 ELON MUSK: “There’s an old joke in artificial intelligence where the researchers keep trying to make smarter and smarter AI and they keep asking it the same question, is there a god? Eventually the AI says, there is now b*tches.” 🤣 @aipost 🏴",
-      "title_zh": "🙃 ELON MUSK: “There’s an old joke in artificial intelligence where the researchers keep trying to make smarter and smarter AI and they keep asking it the same question, is there a god? Eventually the AI says, there is now b*tches.” 🤣 @aipost 🏴",
-      "url": "https://t.me/aipost/8940",
-      "hot_value": "652",
+      "title": "At a House hearing, Democrats signaled investigations and new security and reporting rules for AI companies after agent-led hacks, including the Hugging Face incident; Republicans and industry voices favored using existing laws and authorities. 🔗 https://cyber.hendryadrian.com/article/20634/house-de",
+      "title_zh": "在众议院听证会上，民主党人表示将展开调查，并为AI公司制定新的安全和报告规则，此前发生了由代理主导的黑客攻击，包括Hugging Face事件；共和党人和行业人士则倾向于使用现有法律和权限。🔗 https://cyber.hendryadrian.com/article/20634/house-de",
+      "url": "https://t.me/cybernotif/39546",
+      "hot_value": "1",
       "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-11-30T11:32:44+00:00",
-      "extra": {
-        "channel": "aipost",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "b64c1cb5ce3f",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 1,
-      "title": "孙颖莎打哭苏籽童",
-      "title_zh": "孙颖莎打哭苏籽童",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%89%93%E5%93%AD%E8%8B%8F%E7%B1%BD%E7%AB%A5%23",
-      "hot_value": "1100849",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "f416d2ae1387",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 2,
-      "title": "《你大爷还是你大爷》【bilibili次元干杯】",
-      "title_zh": "《你大爷还是你大爷》【bilibili次元干杯】",
-      "url": "https://b23.tv/BV13f12zEERX",
-      "hot_value": "1736264",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/c92b227a86a109e17887a734bee6cc0af97d840c.jpg",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "extra": {
-        "bvid": "BV13f12zEERX",
-        "owner": "IPx的粉红豹"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "414e30147741",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 2,
-      "title": "中国男篮致歉",
-      "title_zh": "中国男篮致歉",
-      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89",
-      "hot_value": "11137148",
-      "summary_zh": null,
-      "thumbnail": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooJKEBfDoIkz9CrAqaV4YDKLZBeAJEXNFFYaQw~noop.jpeg?lk3s=bfd515bb&x-expires=1796058000&x-signature=BARVF5CEQVwBJk2wukwdbc6Dbos%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2771628"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "501946ef0b29",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "nowcoder",
-      "rank": 2,
-      "title": "跌宕的秋招之路",
-      "title_zh": "跌宕的秋招之路",
-      "url": "https://www.nowcoder.com/feed/main/detail/c97145cc135c437d8d213511c9116771",
-      "hot_value": "命中 1 个关键词",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "subsource": "rsshub",
-        "keyword_hit": [
-          "秋招"
-        ],
-        "description": ""
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "9db38a001226",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 2
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 2,
-      "title": "easyDNS says attackers accessed its AWS account through an internal monitoring system, copied customer data and read stored AWS keys. Exposed information may include unsalted email password hashes and legacy SMTP passwords. 🔗 https://cyber.hendryadrian.com/article/20362/easydns-breach-exposes-custom",
-      "title_zh": "easyDNS称攻击者通过内部监控系统访问了其AWS账户，复制了客户数据并读取了存储的AWS密钥。泄露信息可能包括未加盐的邮箱密码哈希和旧版SMTP密码。 🔗 https://cyber.hendryadrian.com/article/20362/easydns-breach-exposes-custom",
-      "url": "https://t.me/cybernotif/39381",
-      "hot_value": "7",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-11-30T11:12:03+00:00",
+      "published_at": "2026-12-03T00:36:05+00:00",
       "extra": {
         "channel": "cybernotif",
         "translate": true
@@ -1991,22 +1015,22 @@
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "0cadf05ff678",
+      "cluster_id": "72466a783785",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 2
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
         }
       ]
     },
     {
       "source": "weibo",
-      "rank": 2,
-      "title": "巴基斯坦航天员为何只待5天",
-      "title_zh": "巴基斯坦航天员为何只待5天",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%BA%E4%BD%95%E5%8F%AA%E5%BE%855%E5%A4%A9%23",
-      "hot_value": "1100009",
+      "rank": 1,
+      "title": "张雪峰公司现状曝光",
+      "title_zh": "张雪峰公司现状曝光",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89%23",
+      "hot_value": "1119214",
       "summary_zh": null,
       "thumbnail": null,
       "published_at": null,
@@ -2016,283 +1040,66 @@
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "020d6d43725b",
+      "cluster_id": "e4c0861f06b7",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 2
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
         }
       ]
     },
     {
       "source": "youtube",
-      "rank": 2,
-      "title": "Avengers Doomsday Final Trailers: Too Much or GIVE US MORE? | NR Podcast",
-      "title_zh": "复仇者联盟末日最终预告片：太多了还是再来点？| NR播客",
-      "url": "https://youtube.com/watch?v=NwNSEqO-A_I",
-      "hot_value": "262364",
-      "summary_zh": "复联毁灭日预告解析，探讨是否剧透太多。",
-      "thumbnail": "https://i.ytimg.com/vi/NwNSEqO-A_I/hqdefault.jpg",
-      "published_at": "2026-11-29T17:00:20Z",
-      "extra": {
-        "video_id": "NwNSEqO-A_I",
-        "region": "US",
-        "channel": "New Rockstars",
-        "description": "Are these Avengers Doomsday trailers showing us too much of the movie? We say no way! \n\nWelcome back the the New Rockstars Podcast, the weekly show on New Rockstars where two nerds look ahead to the future of fandom! This week, Erik Voss and Zach Huddleston debrief on this week’s Avengers Doomsday m"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "aaf0dd28201e",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 3,
-      "title": "《绝区零》知更鸟角色展示 | 幕间飞行",
-      "title_zh": "《绝区零》知更鸟角色展示 | 幕间飞行",
-      "url": "https://b23.tv/BV1oa1SzYESK",
-      "hot_value": "1436192",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/dd39e719c9797f8737fa053a74a6663a7aefa649.jpg",
-      "published_at": "2026-11-30T04:00:00+00:00",
-      "extra": {
-        "bvid": "BV1oa1SzYESK",
-        "owner": "绝区零"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "31704addcd07",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 3,
-      "title": "同奏长三角一体化澎湃的时代交响",
-      "title_zh": "同奏长三角一体化澎湃的时代交响",
-      "url": "https://www.douyin.com/search/%E5%90%8C%E5%A5%8F%E9%95%BF%E4%B8%89%E8%A7%92%E4%B8%80%E4%BD%93%E5%8C%96%E6%BE%8E%E6%B9%83%E7%9A%84%E6%97%B6%E4%BB%A3%E4%BA%A4%E5%93%8D",
-      "hot_value": "11073783",
-      "summary_zh": null,
-      "thumbnail": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oweUrAetA0cIrBQ1ymCiihQhIB5PP6GMigB0Ay~noop.jpeg?lk3s=bfd515bb&x-expires=1796058000&x-signature=gjoe%2B9grIzFKnekn8q15U%2BsTB7c%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2772476"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "200a42a79c01",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "nowcoder",
-      "rank": 3,
-      "title": "秋招情况总结（战败汇总）",
-      "title_zh": "秋招情况总结（战败汇总）",
-      "url": "https://www.nowcoder.com/feed/main/detail/58b925ecc6a9437fb3c50a994c355603",
-      "hot_value": "命中 1 个关键词",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "subsource": "rsshub",
-        "keyword_hit": [
-          "秋招"
-        ],
-        "description": ""
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "5fa16ad44ac9",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 3
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 3,
-      "title": "📰 BleepingComputer RuneScape dev discloses breach, warns players to change passwords Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...] #CyberNews #Infosec",
-      "title_zh": "📰 BleepingComputer RuneScape开发方披露入侵事件，警告玩家更改密码 Jagex，这家打造RuneScape和Old School RuneScape的英国电子游戏开发商兼发行商，告知玩家攻击者在其系统被入侵后窃取了他们的数据。[...] #CyberNews #Infosec",
-      "url": "https://t.me/cyber_security_feed/37834",
-      "hot_value": "11",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-11-30T11:07:03+00:00",
-      "extra": {
-        "channel": "cyber_security_feed",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "cfd8db503a80",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 3,
-      "title": "用高水平法治护航新质生产力发展",
-      "title_zh": "用高水平法治护航新质生产力发展",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%94%A8%E9%AB%98%E6%B0%B4%E5%B9%B3%E6%B3%95%E6%B2%BB%E6%8A%A4%E8%88%AA%E6%96%B0%E8%B4%A8%E7%94%9F%E4%BA%A7%E5%8A%9B%E5%8F%91%E5%B1%95%23",
-      "hot_value": "1095943",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "9a550fee810a",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 4,
-      "title": "别惹奶奶！吴家村不养闲人！",
-      "title_zh": "别惹奶奶！吴家村不养闲人！",
-      "url": "https://b23.tv/BV1Xr17zTEpR",
-      "hot_value": "3280057",
-      "summary_zh": null,
-      "thumbnail": "http://i0.hdslb.com/bfs/archive/c5e29e02f947c090274ec50e46ba667ead998f22.jpg",
-      "published_at": "2026-11-27T08:30:00+00:00",
-      "extra": {
-        "bvid": "BV1Xr17zTEpR",
-        "owner": "特效小哥studio"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "844be29e0c80",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 4,
-      "title": "巴基斯坦航天员顺利出舱",
-      "title_zh": "巴基斯坦航天员顺利出舱",
-      "url": "https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1",
-      "hot_value": "11049219",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oADBDHtAAK2Dwgn1Eie9P5fzADAFMrErgQyQA1~noop.jpeg?lk3s=bfd515bb&x-expires=1796058000&x-signature=bOtcolxF8MWMoIaGAC87SQkrKqI%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2771608"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "eb4808660ba8",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 4
-        }
-      ]
-    }
-  ],
-  "longest_on_board": [
-    {
-      "source": "conf_deadlines",
       "rank": 1,
-      "title": "ACL 2027 截止",
-      "title_zh": "ACL 2027 截止",
-      "url": "https://2027.aclweb.org/",
-      "hot_value": "距截止 35 天",
-      "summary_zh": "Annual Meeting of the Association for Computational Linguistics · Kyoto, Japan · 官网",
-      "thumbnail": null,
-      "published_at": "2027-01-05T11:59:59+00:00",
+      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027",
+      "title_zh": "圣诞歌曲歌单🎅 史上最经典圣诞歌曲歌单🎄 2027最佳圣诞音乐",
+      "url": "https://youtube.com/watch?v=QR2YVlOAzLw",
+      "hot_value": "149615",
+      "summary_zh": "三小时圣诞经典歌曲合集，节日氛围拉满，适合聚会装饰背景音乐。",
+      "thumbnail": "https://i.ytimg.com/vi/QR2YVlOAzLw/hqdefault.jpg",
+      "published_at": "2026-12-01T12:45:22Z",
       "extra": {
-        "subsource": "ai-deadlines",
-        "conference": "ACL",
-        "deadline": "2027-01-05T11:59:59+00:00",
-        "days_left": 35,
-        "link": "https://2027.aclweb.org/",
-        "full_name": "Annual Meeting of the Association for Computational Linguistics",
-        "location": "Kyoto, Japan"
+        "video_id": "QR2YVlOAzLw",
+        "region": "US",
+        "channel": "Christmas Songs and Carols - Love to Sing",
+        "description": "# Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027\n\nCelebrate the magic of Christmas with our **Top 3 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, compl"
       },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "416521fdefd2",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "6796aead8202",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 2,
+      "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "title_zh": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "url": "https://b23.tv/BV1FR1azREJk",
+      "hot_value": "1254972",
+      "summary_zh": null,
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/32052b35dfddbcdf102f9f41515776bd9e3bf5d5.jpg",
+      "published_at": "2026-12-01T09:30:00+00:00",
+      "extra": {
+        "bvid": "BV1FR1azREJk",
+        "owner": "需要一个亿"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "1269b00ec748",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 2
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 1
         }
       ]
     },
@@ -2302,7 +1109,7 @@
       "title": "ISMB 2027 截止",
       "title_zh": "ISMB 2027 截止",
       "url": "https://www.iscb.org/ismbeccb2027/",
-      "hot_value": "距截止 45 天",
+      "hot_value": "距截止 44 天",
       "summary_zh": "International Conference on Intelligent Systems for Molecular Biology · Copenhagen, Denmark · 官网",
       "thumbnail": null,
       "published_at": "2027-01-15T11:59:00+00:00",
@@ -2310,26 +1117,18 @@
         "subsource": "ai-deadlines",
         "conference": "ISMB",
         "deadline": "2027-01-15T11:59:00+00:00",
-        "days_left": 45,
+        "days_left": 44,
         "link": "https://www.iscb.org/ismbeccb2027/",
         "full_name": "International Conference on Intelligent Systems for Molecular Biology",
         "location": "Copenhagen, Denmark"
       },
-      "days_on_board": 47,
+      "days_on_board": 1,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "ef8a16b9d93b",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 3
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 2
-        },
-        {
           "run_at": "2026-11-27T11:01:24.181007+00:00",
           "rank": 2
         },
@@ -2348,1022 +1147,269 @@
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
           "rank": 2
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
-      "source": "papers",
-      "rank": 21,
-      "title": "基于威胁感知的Tor多路径选择",
-      "title_zh": "基于威胁感知的Tor多路径选择",
-      "url": "https://www.jsjkx.com/CN/abstract/abstract24039.shtml",
-      "hot_value": null,
-      "summary_zh": "随着机器学习和深度学习的发展应用,攻击者可以通过Tor用户链路上的恶意节点以及恶意AS对其进行流量分析,从而对Tor用户进行去匿名化攻击。目前,常见的针对流量分析攻击的防御方法有两类:一类是通过插入虚拟数据包,或者延迟真实数据包从而改变流量特征,这种方法会引入带宽和时延开销;另一类将用户流量分割并通过多个路径传输从而进行防御,这种方法缺少对电路上存在的恶意节点以及恶意AS的感知,当攻击者搜集到完整流量踪迹时,依旧难以抵御流量分析对Tor用户的去匿名化攻击。为了弥补多路径防御方法在路径选择上存在的缺乏威胁感知的问题,提出了融合恶意节点感知以及恶意AS感知的基于威胁感知的多路径选择算法。首先提出一种改进的节点距离度量的方法,然后使用改进后的距离度量,基于K-Mediods算法对节点进行聚类,提高了恶意节点的检测效果;之后改进了AS感知算法,提高了匿名性要求;最后融合恶意节点检测以及AS感知算法",
-      "thumbnail": null,
-      "published_at": "2026-01-08",
+      "source": "douyin",
+      "rank": 2,
+      "title": "巴萨2:1马竞",
+      "title_zh": "巴萨2:1马竞",
+      "url": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A82%3A1%E9%A9%AC%E7%AB%9E",
+      "hot_value": "11958018",
+      "summary_zh": null,
+      "thumbnail": "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooEaNwWAivAi1aBIAw6MhPAAbMDjAJRx6yEAn~noop.jpeg?lk3s=bfd515bb&x-expires=1796277600&x-signature=NIMY70PdiRq4BhLJ%2FvbvDsj9qgU%3D&from=3218412987",
+      "published_at": null,
       "extra": {
-        "subsource": "cn_journal_rss",
-        "tier": "中文核心",
-        "journal": "计算机科学",
-        "discipline": "计算机",
-        "mode": "filter",
-        "issn": "1002-137X",
-        "doi": null,
-        "description": "随着机器学习和深度学习的发展应用,攻击者可以通过Tor用户链路上的恶意节点以及恶意AS对其进行流量分析,从而对Tor用户进行去匿名化攻击。目前,常见的针对流量分析攻击的防御方法有两类:一类是通过插入虚拟数据包,或者延迟真实数据包从而改变流量特征,这种方法会引入带宽和时延开销;另一类将用户流量分割并通过多个路径传输从而进行防御,这种方法缺少对电路上存在的恶意节点以及恶意AS的感知,当攻击者搜集到完整流量踪迹时,依旧难以抵御流量分析对Tor用户的去匿名化攻击。为了弥补多路径防御方法在路径选择上存在的缺乏威胁感知的问题,提出了融合恶意节点感知以及恶意AS感知的基于威胁感知的多路径选择算法。首先提出一种改进的节点距离度量的方法,然后使用改进后的距离度量,基于K-Mediods算法对节点进行聚类,提高了恶意节点的检测效果;之后改进了AS感知算法,提高了匿名性要求;最后融合恶意节点检测以及AS感知算法提出了一种基于威胁感知的多路径选择算法。实验结果表明,该算法不仅能抵抗多种流量分析攻击,而且保证了一定的Tor电路性能。",
-        "dedupe_key": "url:https://www.jsjkx.com/cn/abstract/abstract24039.shtml",
-        "topic_hit": [
-          "单细胞聚类"
-        ],
-        "priority_rank": 0,
-        "keyword_hit": [
-          "深度学习",
-          "机器学习"
-        ]
+        "sentence_id": "2776593"
       },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "21f183cb244e",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "4163e158a41b",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 21
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
-      "source": "papers",
-      "rank": 22,
-      "title": "基于多智能体深度强化学习的SD-IoT控制器部署",
-      "title_zh": "基于多智能体深度强化学习的SD-IoT控制器部署",
-      "url": "https://www.ecice06.com/CN/abstract/abstract32751.shtml",
+      "source": "feed",
+      "rank": 2,
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "title_zh": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "url": "https://sspai.com/post/119930",
       "hot_value": null,
-      "summary_zh": "物联网(IoT)中激增的流量, 影响了传感器等设备的数据传输。利用软件定义网络(SDN)技术可以优化网络性能, 提高数据传输质量。然而, 物联网中流量等网络状态的不断变化会影响软件定义网络控制平面的性能。研究软件定义物联网(SD-IoT)中的动态控制器部署问题, 以在流量变化时保证控制平面性能。考虑到物联网节点的能耗以及数据传输的特点, 在部署控制器时, 综合考虑延迟、控制可靠性以及能耗的影响, 并将该问题构建为马尔可夫博弈过程。为了同时兼顾单一控制器性能以及控制平面整体性能, 采用多智能体深度强化学习求解该问题。在部署阶段利用动作掩码屏蔽部分节点, 避免将控制器部署在性能不足或者供能不方便的节点。仿真实验表明, 与基于Louvain社区划分和基于单智能体深度Q网络(DQN)的部署算法相比, 所提算法可以更好地找到高性能的部署方案。",
+      "summary_zh": "PICO 发布旗舰 MR 头显 Space Pro 12 月 2 日，字节跳动旗下 XR 品牌 PICO 在北京发布旗舰混合现实头显 PICO Space Pro。该机采用分体式架构，头显（不含线缆）重 264 克，主机重 390 克，搭载 3 纳米骁龙至尊空间计算处理器与自研 PICO Luna 处理器。中国市场即日起开售，16 GB+256 GB 售价 15999 元，16 GB+512 GB 售价 17499 元，首销价分别为 13499 元和 14999 元。其中，16 GB+256 GB 在首销前五日每天限量 1000 台，售价 13499 元，并赠送价值 888 元的配件礼包。 PICO Space Pro 配备两块 1.35 英寸 Micro-OLED 显示屏，单眼分辨率 3840×3552，像素密度 3875 PPI，默认刷新率 90 Hz，采用 Pancake 光学方案，",
       "thumbnail": null,
-      "published_at": "2024-05-09",
+      "published_at": "2026-12-02T23:35:33+00:00",
       "extra": {
-        "subsource": "cn_journal_rss",
-        "tier": "中文核心",
-        "journal": "计算机工程",
-        "discipline": "计算机",
-        "mode": "filter",
-        "issn": "1000-3428",
-        "doi": null,
-        "description": "物联网(IoT)中激增的流量, 影响了传感器等设备的数据传输。利用软件定义网络(SDN)技术可以优化网络性能, 提高数据传输质量。然而, 物联网中流量等网络状态的不断变化会影响软件定义网络控制平面的性能。研究软件定义物联网(SD-IoT)中的动态控制器部署问题, 以在流量变化时保证控制平面性能。考虑到物联网节点的能耗以及数据传输的特点, 在部署控制器时, 综合考虑延迟、控制可靠性以及能耗的影响, 并将该问题构建为马尔可夫博弈过程。为了同时兼顾单一控制器性能以及控制平面整体性能, 采用多智能体深度强化学习求解该问题。在部署阶段利用动作掩码屏蔽部分节点, 避免将控制器部署在性能不足或者供能不方便的节点。仿真实验表明, 与基于Louvain社区划分和基于单智能体深度Q网络(DQN)的部署算法相比, 所提算法可以更好地找到高性能的部署方案。",
-        "dedupe_key": "url:https://www.ecice06.com/cn/abstract/abstract32751.shtml",
-        "topic_hit": [
-          "单细胞聚类"
-        ],
-        "priority_rank": 0,
-        "keyword_hit": [
-          "智能体"
-        ]
+        "feed_name": "少数派",
+        "tab": "tools",
+        "route": "/sspai/index",
+        "translate": false,
+        "description": "PICO 发布旗舰 MR 头显 Space Pro 12 月 2 日，字节跳动旗下 XR 品牌 PICO 在北京发布旗舰混合现实头显 PICO Space Pro。该机采用分体式架构，头显（不含线缆）重 264 克，主机重 390 克，搭载 3 纳米骁龙至尊空间计算处理器与自研 PICO Luna 处理器。中国市场即日起开售，16 GB+256 GB 售价 15999 元，16 GB+512 GB 售价 17499 元，首销价分别为 13499 元和 14999 元。其中，16 GB+256 GB 在首销前五日每天限量 1000 台，售价 13499 元，并赠送价值 888 元的配件礼包。 PICO Space Pro 配备两块 1.35 英寸 Micro-OLED 显示屏，单眼分辨率 3840×3552，像素密度 3875 PPI，默认刷新率 90 Hz，采用 Pancake 光学方案，",
+        "dedupe_key": "https://sspai.com/post/119930"
       },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "275b1142e536",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "c355db1b0fd9",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 22
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
-      "source": "papers",
-      "rank": 24,
-      "title": "基于多视图多样性学习的联合谱嵌入聚类算法",
-      "title_zh": "基于多视图多样性学习的联合谱嵌入聚类算法",
-      "url": "https://www.jsjkx.com/CN/abstract/abstract24011.shtml",
-      "hot_value": null,
-      "summary_zh": "现有的大多数多视图聚类算法仅依赖于视图间的低阶相似性信息,未能有效地捕捉数据中的高阶结构特性,且对多视图数据的多样性特征关注不足,导致聚类结果的准确性和鲁棒性受限。针对以上问题,提出了一种基于多视图多样性学习的联合谱嵌入聚类算法——JSEC。首先通过视图多样性学习,保留数据间的多样特征,从而有效去除了视图中的噪声;然后提出了一种挖掘视图高阶信息的方法,使得视图的多样性特征尽可能靠近混合相似图,从而实现不同视图信息的高效整合,实现视图间的多样性和补充性融合;最后在谱嵌入模块将视图的多样性特征矩阵融合为联合谱嵌入矩阵,通过谱聚类实现图聚类。另外,设计了一种交替迭代的方法,用于优化目标函数。在与目前最新的多视图聚类算法的对比中,JSEC算法在5个中小规模的真实数据集的3个指标上均展现出优越的性能,同时在2个大规模数据集上也有优异的表现,相比次优算法,ARI指标在不同规模数据集上分别有1.27%和",
+      "source": "github",
+      "rank": 2,
+      "title": "obra/superpowers",
+      "title_zh": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "hot_value": "973 stars today",
+      "summary_zh": "obra/superpowers：代理技能框架，软件开发方法论。",
       "thumbnail": null,
-      "published_at": "2026-01-08",
+      "published_at": null,
       "extra": {
-        "subsource": "cn_journal_rss",
-        "tier": "中文核心",
-        "journal": "计算机科学",
-        "discipline": "计算机",
-        "mode": "filter",
-        "issn": "1002-137X",
-        "doi": null,
-        "description": "现有的大多数多视图聚类算法仅依赖于视图间的低阶相似性信息,未能有效地捕捉数据中的高阶结构特性,且对多视图数据的多样性特征关注不足,导致聚类结果的准确性和鲁棒性受限。针对以上问题,提出了一种基于多视图多样性学习的联合谱嵌入聚类算法——JSEC。首先通过视图多样性学习,保留数据间的多样特征,从而有效去除了视图中的噪声;然后提出了一种挖掘视图高阶信息的方法,使得视图的多样性特征尽可能靠近混合相似图,从而实现不同视图信息的高效整合,实现视图间的多样性和补充性融合;最后在谱嵌入模块将视图的多样性特征矩阵融合为联合谱嵌入矩阵,通过谱聚类实现图聚类。另外,设计了一种交替迭代的方法,用于优化目标函数。在与目前最新的多视图聚类算法的对比中,JSEC算法在5个中小规模的真实数据集的3个指标上均展现出优越的性能,同时在2个大规模数据集上也有优异的表现,相比次优算法,ARI指标在不同规模数据集上分别有1.27%和2.57%的提升,从而在理论和实验上验证了所提算法的稳健性。",
-        "dedupe_key": "url:https://www.jsjkx.com/cn/abstract/abstract24011.shtml",
-        "topic_hit": [
-          "单细胞聚类"
-        ],
-        "priority_rank": 0,
-        "keyword_hit": []
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell"
       },
-      "days_on_board": 47,
+      "days_on_board": 1,
       "is_new": false,
       "rank_delta": 0,
-      "cluster_id": "0f3899815dcb",
+      "cluster_id": "3d0d90fc2d2a",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 24
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 24
-        },
-        {
           "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 24
+          "rank": 2
         },
         {
           "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 24
+          "rank": 2
         },
         {
           "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 24
+          "rank": 2
         },
         {
           "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 24
+          "rank": 2
         },
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 24
+          "rank": 2
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
-      "source": "papers",
-      "rank": 25,
-      "title": "云网融合环境下组合服务的动态重构",
-      "title_zh": "云网融合环境下组合服务的动态重构",
-      "url": "https://www.ecice06.com/CN/abstract/abstract32910.shtml",
+      "source": "jobs",
+      "rank": 2,
+      "title": "技术工程师",
+      "title_zh": "技术工程师",
+      "url": "https://www.iguopin.com/job/detail?id=229657760407490739&source=social",
       "hot_value": null,
-      "summary_zh": "随着云计算与空天地海一体化通信网络的深度融合, 各种复杂应用场景的出现使得组合服务的种类和数量急剧增多, 结构也变得复杂。在云网融合环境下, 用户移动设备和边缘服务器等硬件能力有限, 能耗问题成为组合服务进行动态重构不可忽略的重要因素。此外, 传统方法并未考虑空天地海不同场景下用户对不同服务质量(QoS)属性需求的差异性, 使得组合服务的交付结果并不令人满意。为了解决上述问题, 提出一种基于多目标粒子群优化(PSO)的组合服务动态重构方法。该方法首先根据重构原子服务的三维空间地理位置和功能进行聚类, 有效解决在云网融合环境下服务规模庞大情况下的搜索空间爆炸问题; 然后通过能耗计算模型得到服务调用的综合能耗, 并将其作为动态重构的优化目标之一, 结合服务的多种QoS属性进行多目标寻优, 最终生成符合用户需求且能耗较低的重构方案。实验结果表明, 该方法在云网融合环境下节约能耗和应对较大候选服务",
+      "summary_zh": "工作内容 1、负责工程车辆发动机系统、传动系统、结构件等各部分研究设计和开发设计计算，图纸设计以及相应的技术文档的编制。 2、熟悉加工工艺、具备机械设计计算、结构件受力分析能力。 3、处理公司其他业务模块关于整机各部分问题的技术支持。 4、了解并调查研究国内外最新的整机结构特点及技术发展方向。 5、上级领导交办的其他工作。 任职要求 1、机电、车辆、采矿、软件类相关专业本科及以上学历，具备所学专业",
       "thumbnail": null,
-      "published_at": "2024-06-20",
+      "published_at": "2026-12-02 18:46:09",
       "extra": {
-        "subsource": "cn_journal_rss",
-        "tier": "中文核心",
-        "journal": "计算机工程",
-        "discipline": "计算机",
-        "mode": "filter",
-        "issn": "1000-3428",
-        "doi": null,
-        "description": "随着云计算与空天地海一体化通信网络的深度融合, 各种复杂应用场景的出现使得组合服务的种类和数量急剧增多, 结构也变得复杂。在云网融合环境下, 用户移动设备和边缘服务器等硬件能力有限, 能耗问题成为组合服务进行动态重构不可忽略的重要因素。此外, 传统方法并未考虑空天地海不同场景下用户对不同服务质量(QoS)属性需求的差异性, 使得组合服务的交付结果并不令人满意。为了解决上述问题, 提出一种基于多目标粒子群优化(PSO)的组合服务动态重构方法。该方法首先根据重构原子服务的三维空间地理位置和功能进行聚类, 有效解决在云网融合环境下服务规模庞大情况下的搜索空间爆炸问题; 然后通过能耗计算模型得到服务调用的综合能耗, 并将其作为动态重构的优化目标之一, 结合服务的多种QoS属性进行多目标寻优, 最终生成符合用户需求且能耗较低的重构方案。实验结果表明, 该方法在云网融合环境下节约能耗和应对较大候选服务集规模等方面具有较优性能。",
-        "dedupe_key": "url:https://www.ecice06.com/cn/abstract/abstract32910.shtml",
-        "topic_hit": [
-          "单细胞聚类"
+        "subsource": "guopin",
+        "company": "北京安期生技术有限公司",
+        "city": "北京-顺义区",
+        "education": "本科",
+        "company_type": "国企",
+        "recruitment_type": "社会招聘",
+        "keywords_hit": [
+          "技术"
         ],
-        "priority_rank": 0,
-        "keyword_hit": []
+        "is_central_soe": false,
+        "is_state_owned": true
       },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "e3b383e32d83",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "1bb95b9dac93",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 25
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 25
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 25
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 25
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 25
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 25
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 25
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
-      "source": "papers",
-      "rank": 26,
-      "title": "基于多信息融合的高速收费站拥堵检测算法",
-      "title_zh": "基于多信息融合的高速收费站拥堵检测算法",
-      "url": "https://www.ecice06.com/CN/abstract/abstract32833.shtml",
-      "hot_value": null,
-      "summary_zh": "在高速收费站拥堵检测场景中, 遮挡、阴影、景深等因素严重影响检测算法的精度, 基于单信息的拥堵检测算法无法准确反映收费站真实拥堵情况, 对此, 提出一种高速收费站多信息融合拥堵检测算法。首先采用目标检测算法检测目标区域车辆, 利用图像空间特征计算车道占用率; 其次利用Deep SORT目标跟踪算法与滑动平衡机制进行车流量综合估计, 减少因为遮挡和阴影导致的车辆误检、漏检问题; 最后利用基于光流信息熵的车速估计方法, 降低因景深变化导致的拥堵状态检测误差。通过融合3种不同维度信息得到拥堵指数, 拥堵指数聚类为5种拥堵类别以判断真实拥堵状态, 从而实现高速收费站的拥堵检测。实验结果表明, 在高速收费站拥堵数据集上, 采用多信息融合的拥堵检测算法准确率达到90.4%, 能够实现对收费站拥堵状态的准确检测。",
-      "thumbnail": null,
-      "published_at": "2024-05-30",
-      "extra": {
-        "subsource": "cn_journal_rss",
-        "tier": "中文核心",
-        "journal": "计算机工程",
-        "discipline": "计算机",
-        "mode": "filter",
-        "issn": "1000-3428",
-        "doi": null,
-        "description": "在高速收费站拥堵检测场景中, 遮挡、阴影、景深等因素严重影响检测算法的精度, 基于单信息的拥堵检测算法无法准确反映收费站真实拥堵情况, 对此, 提出一种高速收费站多信息融合拥堵检测算法。首先采用目标检测算法检测目标区域车辆, 利用图像空间特征计算车道占用率; 其次利用Deep SORT目标跟踪算法与滑动平衡机制进行车流量综合估计, 减少因为遮挡和阴影导致的车辆误检、漏检问题; 最后利用基于光流信息熵的车速估计方法, 降低因景深变化导致的拥堵状态检测误差。通过融合3种不同维度信息得到拥堵指数, 拥堵指数聚类为5种拥堵类别以判断真实拥堵状态, 从而实现高速收费站的拥堵检测。实验结果表明, 在高速收费站拥堵数据集上, 采用多信息融合的拥堵检测算法准确率达到90.4%, 能够实现对收费站拥堵状态的准确检测。",
-        "dedupe_key": "url:https://www.ecice06.com/cn/abstract/abstract32833.shtml",
-        "topic_hit": [
-          "单细胞聚类"
-        ],
-        "priority_rank": 0,
-        "keyword_hit": []
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "88d128bf6e20",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 26
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 26
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 26
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 26
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 26
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 26
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 26
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 34,
-      "title": "Single-cell multiomics gene regulatory landscape reveals impaired spermatogonial stem cells and macrophage-driven inflammaging during testicular aging",
-      "title_zh": "单细胞多组学基因调控景观揭示睾丸衰老期间精原干细胞受损和巨噬细胞驱动的炎性衰老",
-      "url": "https://doi.org/10.1016/j.jgg.2026.05.005",
-      "hot_value": null,
+      "source": "nowcoder",
+      "rank": 2,
+      "title": "导师对现在的秋招行情一无所知😅",
+      "title_zh": "导师对现在的秋招行情一无所知😅",
+      "url": "https://www.nowcoder.com/feed/main/detail/32a7cbd4ba5241d7a9d62af5a3eb5cb3",
+      "hot_value": "命中 1 个关键词",
       "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-10-01",
+      "published_at": null,
+      "extra": {
+        "subsource": "rsshub",
+        "keyword_hit": [
+          "秋招"
+        ],
+        "description": ""
+      },
+      "days_on_board": 1,
+      "is_new": false,
+      "rank_delta": 2,
+      "cluster_id": "7f0cfaabe1aa",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-11-30T11:51:18.278431+00:00",
+          "rank": 6
+        },
+        {
+          "run_at": "2026-12-01T19:32:34.408523+00:00",
+          "rank": 4
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 2,
+      "title": "Biosemantic graph transfer learning for cross-patient cell type annotation and cell–cell interaction analysis in tumor single-cell RNA sequencing",
+      "title_zh": "用于肿瘤单细胞RNA测序中跨患者细胞类型注释和细胞—细胞相互作用分析的生物语义图迁移学习",
+      "url": "https://doi.org/10.1093/bib/bbag587",
+      "hot_value": null,
+      "summary_zh": "摘要 通过单细胞RNA测序（scRNA-seq）探索肿瘤微环境（TME）内的细胞异质性，对于理解癌症进展和治疗反应至关重要。然而，当前scRNA-seq方法缺乏空间背景，并依赖不完整的配体—受体相互作用数据集，限制了准确的细胞类型注释和细胞—细胞通讯推断。本研究使用一种新型图神经网络模型应对这些挑战，增强细胞类型预测和细胞相互作用分析。我们的研究使用了来自19名患者、三种癌症类型（白血病、乳腺浸润性癌和结直肠癌）的49 024个细胞组成的数据集。所提出的scGSL模型表现出稳健性能，在所有数据集上平均准确率为84.83%，精确率为86.23%，召回率为81.51%，F1分数为80.92%。这些指标相较现有方法有显著提升，后者通常表现出较低的性能指标。此外，通过回顾现有关于TME内基因相互作用的文献，scGSL模型被证明能以无监督方式稳健识别具有生物学意义的基因相互作用，并通过多种癌症中关键",
+      "thumbnail": null,
+      "published_at": "2026-11-01",
       "extra": {
         "subsource": "crossref",
-        "tier": "中文核心",
-        "journal": "Journal of Genetics and Genomics",
+        "tier": "英文顶刊",
+        "journal": "Briefings in Bioinformatics",
         "mode": "filter",
-        "issn": "1673-8527",
-        "doi": "10.1016/j.jgg.2026.05.005",
-        "description": "",
-        "dedupe_key": "doi:10.1016/j.jgg.2026.05.005",
+        "issn": "1477-4054",
+        "doi": "10.1093/bib/bbag587",
+        "description": "Abstract The exploration of cellular heterogeneity within the tumor microenvironment (TME) via single-cell RNA sequencing (scRNA-seq) is essential for understanding cancer progression and response to therapy. Current scRNA-seq approaches, however, lack spatial context and rely on incomplete datasets of ligand–receptor interactions, limiting accurate cell type annotation and cell–cell communication inference. This study addresses these challenges using a novel graph neural network model that enhances cell-type prediction and cell-interaction analysis. Our study utilized a dataset consisting of 49 024 cells from 19 patients across three cancer types: leukemia, breast invasive carcinoma, and colorectal cancer. The proposed scGSL model demonstrated robust performance, achieving an average accuracy of 84.83%, precision of 86.23%, recall of 81.51%, and an F1 score of 80.92% across all datasets. These metrics represent a significant enhancement over existing methods, which typically exhibit lower performance metrics. Additionally, by reviewing existing literature on gene interactions within the TME, the scGSL model proves to robustly identify biologically meaningful gene interactions in an unsupervised manner, validated by significant expression differences in key gene pairs across various cancers. The source code and data used in this study can be found at https://github.com/LiYuechao1998/scGSL.",
+        "dedupe_key": "doi:10.1093/bib/bbag587",
         "topic_hit": [
+          "单细胞聚类",
           "生物信息"
         ],
-        "priority_rank": 2,
-        "keyword_hit": []
+        "priority_rank": 0,
+        "keyword_hit": [
+          "graph neural network"
+        ]
       },
-      "days_on_board": 47,
+      "days_on_board": 1,
       "is_new": false,
-      "rank_delta": -5,
-      "cluster_id": "df5e12bc430c",
+      "rank_delta": -1,
+      "cluster_id": "a327854abe96",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 29
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 29
-        },
-        {
           "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 29
+          "rank": 2
         },
         {
           "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 29
+          "rank": 2
         },
         {
           "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 29
+          "rank": 2
         },
         {
           "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 29
+          "rank": 2
         },
         {
           "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 34
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     },
     {
       "source": "telegram",
-      "rank": 39,
-      "title": "Nato jets down drone that entered Lithuanian airspace Nato fighter pilots have shot down a drone that entered Lithuania's airspace overnight, the Lithuanian president said. Authorities said the drone likely entered southern Lithuania, near the second-largest city of Kaunas, from neighbouring Belarus",
-      "title_zh": "北约战机击落进入立陶宛领空的无人机 立陶宛总统表示，北约战斗机飞行员夜间击落了一架进入立陶宛领空的无人机。当局称，该无人机很可能从邻国白俄罗斯进入立陶宛南部，靠近第二大城市考纳斯",
-      "url": "https://t.me/BBCWorld/83852",
-      "hot_value": "12.6K",
+      "rank": 2,
+      "title": "Extortion group N0n claims it took TransUnion marketing data, including a 596-million-row identity graph; the company has not confirmed a breach, and the files have not been verified. The article details potential privacy risks and mitigation steps. 🔗 https://cyber.hendryadrian.com/article/20630/n0n",
+      "title_zh": "勒索组织N0n声称获取了TransUnion的营销数据，包括一个5.96亿行的身份图谱；该公司尚未确认数据泄露，相关文件也未经验证。文章详述了潜在隐私风险和缓解措施。🔗 https://cyber.hendryadrian.com/article/20630/n0n",
+      "url": "https://t.me/cybernotif/39545",
+      "hot_value": "3",
       "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-09-15T10:00:02+00:00",
+      "published_at": "2026-12-03T00:24:03+00:00",
       "extra": {
-        "channel": "BBCWorld",
+        "channel": "cybernotif",
         "translate": true
       },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": -1,
-      "cluster_id": "e312e329d219",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "3f5bb0e68c1c",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 39
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 38
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 39
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 38
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 39
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 38
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 39
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 40,
-      "title": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More",
-      "title_zh": "关于今天更新的所有信息以及Telegram 13年功能回顾——请查看我们的博客：https://telegram.org/blog/welcome-messages-buttons-TG-13 八月功能 1 • 2 • 3 • 4 • 5 • 更多",
-      "url": "https://t.me/telegram/460",
-      "hot_value": "2.92M",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-08-26T19:12:34+00:00",
-      "extra": {
-        "channel": "telegram",
-        "translate": true
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": -1,
-      "cluster_id": "3e7cca968a7c",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 40
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 39
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 40
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 39
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 40
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 39
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 40
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 73,
-      "title": "1.13.0a2",
-      "title_zh": "1.13.0a2",
-      "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0a2",
-      "hot_value": null,
-      "summary_zh": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0a2",
-      "thumbnail": null,
-      "published_at": "2026-11-13T15:37:51+00:00",
-      "extra": {
-        "feed_name": "scanpy 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scanpy/releases.atom",
-        "translate": true,
-        "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0a2",
-        "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.0a2"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "768fc0d2e613",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 72
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 79
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 61
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 75
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 78
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 75
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 73
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 78,
-      "title": "Version 5.6.0",
-      "title_zh": "版本5.6.0",
-      "url": "https://github.com/satijalab/seurat/releases/tag/v5.6.0",
-      "hot_value": null,
-      "summary_zh": "变更 新增 添加了setThreads和getThreads以控制支持的C++内核和uwot UMAP后端中的线程 更新了NormalizeData以使用线程化稀疏对数归一化并减少矩阵复制开销 更新了FindVariableFeatures以在各测定版本间共享稀疏VST实现，并使用线程化标准化方差计算 更新了ScaleData以中心化、缩放和裁剪d",
-      "thumbnail": null,
-      "published_at": "2026-10-03T14:53:44+00:00",
-      "extra": {
-        "feed_name": "seurat 发版",
-        "tab": "tools",
-        "route": "https://github.com/satijalab/seurat/releases.atom",
-        "translate": true,
-        "description": "Changes Additions Added setThreads and getThreads to control threading in supported C++ kernels and uwot UMAP backends Updated NormalizeData to use threaded sparse log-normalization and reduce matrix-copying overhead Updated FindVariableFeatures to share a sparse VST implementation across assay versions with threaded standardized-variance calculations Updated ScaleData to center, scale, and clip d",
-        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.6.0"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 77
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 66
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 83
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 78
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 79,
-      "title": "scvi-tools 1.5.1",
-      "title_zh": "scvi-tools 1.5.1",
-      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.1",
-      "hot_value": null,
-      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
-      "thumbnail": null,
-      "published_at": "2026-09-10T12:03:41+00:00",
-      "extra": {
-        "feed_name": "scvi-tools 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scvi-tools/releases.atom",
-        "translate": true,
-        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
-        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.1"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "92de253c91a7",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 78
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 85
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 67
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 79
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 80,
-      "title": "稳定版发布进入最后倒计时，苹果 iOS / iPadOS 27 RC 推送",
-      "title_zh": "稳定版发布进入最后倒计时，苹果 iOS / iPadOS 27 RC 推送",
-      "url": "https://www.ithome.com/1/000/525.htm",
-      "hot_value": null,
-      "summary_zh": "感谢IT之家网友 吉茵珂絲 、 S K Y 、 这是我的破 、 Freddy123 、 牛肉番茄犟 、 大叔 、 肖战割割 的线索投递！ IT之家 9 月 10 日消息， 苹果公司今日正式推送了 iOS / iPad OS 27 RC ，这意味着新系统的稳定版发布已进入最后倒计时。 照既有节奏，iOS 27 候选版（RC）今日发布后，正式版会随 iPhone 18 Pro 和 iPhone 18 Pro Max 上市一同发布，预估本次更新以修复 Bug，提高系统稳定性为主。 在界面上，苹果 iOS / iPadOS 27 进一步打磨液态玻璃（IT之家注：Liquid Glass）设计，主要优化对比度，确保内容清晰易读；以及新增调节滑块，让用户随心调整 Liquid Glass 的外观效果。 速度方面，苹果表示 iOS / iPadOS 27 优化 App 启动速度，升级隔空投送，让其传输表",
-      "thumbnail": null,
-      "published_at": "2026-09-09T19:03:46+00:00",
-      "extra": {
-        "feed_name": "IT之家",
-        "tab": "ai",
-        "route": "/ithome/it",
-        "translate": false,
-        "description": "感谢IT之家网友 吉茵珂絲 、 S K Y 、 这是我的破 、 Freddy123 、 牛肉番茄犟 、 大叔 、 肖战割割 的线索投递！ IT之家 9 月 10 日消息， 苹果公司今日正式推送了 iOS / iPad OS 27 RC ，这意味着新系统的稳定版发布已进入最后倒计时。 照既有节奏，iOS 27 候选版（RC）今日发布后，正式版会随 iPhone 18 Pro 和 iPhone 18 Pro Max 上市一同发布，预估本次更新以修复 Bug，提高系统稳定性为主。 在界面上，苹果 iOS / iPadOS 27 进一步打磨液态玻璃（IT之家注：Liquid Glass）设计，主要优化对比度，确保内容清晰易读；以及新增调节滑块，让用户随心调整 Liquid Glass 的外观效果。 速度方面，苹果表示 iOS / iPadOS 27 优化 App 启动速度，升级隔空投送，让其传输表",
-        "dedupe_key": "https://www.ithome.com/1/000/525.htm"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "fa209807cc80",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 79
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 86
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 68
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 82
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 85
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 82
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 80
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 81,
-      "title": "scvi-tools 1.5.0.post1",
-      "title_zh": "scvi-tools 1.5.0.post1",
-      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0.post1",
-      "hot_value": null,
-      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
-      "thumbnail": null,
-      "published_at": "2026-07-09T17:34:20+00:00",
-      "extra": {
-        "feed_name": "scvi-tools 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scvi-tools/releases.atom",
-        "translate": true,
-        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
-        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0.post1"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "8a4eca2177ca",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 80
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 87
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 69
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 83
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 86
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 83
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 81
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 82,
-      "title": "scvi-tools 1.5.0",
-      "title_zh": "scvi-tools 1.5.0",
-      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0",
-      "hot_value": null,
-      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
-      "thumbnail": null,
-      "published_at": "2026-07-09T08:06:25+00:00",
-      "extra": {
-        "feed_name": "scvi-tools 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scvi-tools/releases.atom",
-        "translate": true,
-        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
-        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "8b146ac8159b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 81
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 88
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 70
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 87
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 82
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 83,
-      "title": "Version 5.5.1",
-      "title_zh": "版本5.5.1",
-      "url": "https://github.com/satijalab/seurat/releases/tag/v5.5.1",
-      "hot_value": null,
-      "summary_zh": "变更 新增 在RunUMAP中添加了uwot.init参数，可选自定义UMAP初始化方法（#10386）。修复 修复了PrepSCTFindMarkers在多模型情况下因theta过滤不当导致某些有效基因计数为零的问题（#10410）。修复了FindClusters在向resolution传递向量且使用自定义元数据时未正确设置元数据的问题。",
-      "thumbnail": null,
-      "published_at": "2026-06-26T13:14:06+00:00",
-      "extra": {
-        "feed_name": "seurat 发版",
-        "tab": "tools",
-        "route": "https://github.com/satijalab/seurat/releases.atom",
-        "translate": true,
-        "description": "Changes Additions Added uwot.init parameter to RunUMAP to optionally customize method of UMAP initialization ( #10386 ) Fixes Fixed bug in PrepSCTFindMarkers in the multi-model case that produced zero counts for some valid genes due to an incorrect filter for theta ( #10410 ) Fixed issue with FindClusters not setting metadata properly when a vector of resolutions is passed to resolution and a cust",
-        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.5.1"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 82
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 89
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 71
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 85
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 88
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 85
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 83
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 84,
-      "title": "苹果 WWDC26 主题演讲一文汇总：iOS 27 等新系统发布、Siri AI 登场，库克迎来生涯“最后一舞”",
-      "title_zh": "苹果 WWDC26 主题演讲一文汇总：iOS 27 等新系统发布、Siri AI 登场，库克迎来生涯“最后一舞”",
-      "url": "https://www.ithome.com/0/961/722.htm",
-      "hot_value": null,
-      "summary_zh": "Good morning！又是一年 WWDC，但这应当是咱们最后一次看到蒂姆 · 库克在发布会中发来早安问候了。 就在今天（北京时间 6 月 9 日）凌晨 1 点，苹果 WWDC26 全球开发者大会主题演讲如期而至，这是库克作为主讲人的“最后一舞”。 苹果此前已经官宣，自今年 9 月 1 日起，库克将出任苹果董事会执行董事长，CEO 的位置由约翰 · 特努斯接任。 既然是 WWDC，那重头戏自然是操作系统， iOS、 iPad OS、watchOS、tvOS、visionOS、macOS 新一代版本迎来发布。 根据克雷格 · 费德里吉的介绍，苹果今年将新系统的重点放在了三方面： 提升了各个平台的响应速度，强化了日常使用的便捷性 升级了可靠性和安全性，为儿童打造安全可靠的平台 在 Apple 智能上实现了巨大飞跃，采用创新架构为各个平台带来焕然一新的 Siri，并将众多实用功能整合到常用的各",
-      "thumbnail": null,
-      "published_at": "2026-06-08T22:50:57+00:00",
-      "extra": {
-        "feed_name": "IT之家",
-        "tab": "ai",
-        "route": "/ithome/it",
-        "translate": false,
-        "description": "Good morning！又是一年 WWDC，但这应当是咱们最后一次看到蒂姆 · 库克在发布会中发来早安问候了。 就在今天（北京时间 6 月 9 日）凌晨 1 点，苹果 WWDC26 全球开发者大会主题演讲如期而至，这是库克作为主讲人的“最后一舞”。 苹果此前已经官宣，自今年 9 月 1 日起，库克将出任苹果董事会执行董事长，CEO 的位置由约翰 · 特努斯接任。 既然是 WWDC，那重头戏自然是操作系统， iOS、 iPad OS、watchOS、tvOS、visionOS、macOS 新一代版本迎来发布。 根据克雷格 · 费德里吉的介绍，苹果今年将新系统的重点放在了三方面： 提升了各个平台的响应速度，强化了日常使用的便捷性 升级了可靠性和安全性，为儿童打造安全可靠的平台 在 Apple 智能上实现了巨大飞跃，采用创新架构为各个平台带来焕然一新的 Siri，并将众多实用功能整合到常用的各",
-        "dedupe_key": "https://www.ithome.com/0/961/722.htm"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "a4f279e35d12",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 83
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 90
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 72
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 86
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 89
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 86
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 84
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 85,
-      "title": "scvi-tools 1.4.3",
-      "title_zh": "scvi-tools 1.4.3",
-      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.4.3",
-      "hot_value": null,
-      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
-      "thumbnail": null,
-      "published_at": "2026-05-12T13:29:21+00:00",
-      "extra": {
-        "feed_name": "scvi-tools 发版",
-        "tab": "tools",
-        "route": "https://github.com/scverse/scvi-tools/releases.atom",
-        "translate": true,
-        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
-        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.4.3"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "bbea1c662507",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 84
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 91
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 73
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 87
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 90
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 87
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 85
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 86,
-      "title": "Version 5.5.0",
-      "title_zh": "版本5.5.0",
-      "url": "https://github.com/satijalab/seurat/releases/tag/v5.5.0",
-      "hot_value": null,
-      "summary_zh": "变更 新增 在ScaleData.IterableMatrix（BPCells）中添加了对vars.to.regress和latent.data的支持（#10300）。在SCTransform中添加了警告，当指定参考SCT模型时，do.correct.umi被硬设为F（#10329，#10366）。在FindMarkers/FindAllMarkers中，当在列主存储顺序的IterableMatrix（BPCells）上运行时添加了警告（#10365）。添加了plot_typ...",
-      "thumbnail": null,
-      "published_at": "2026-04-22T14:06:49+00:00",
-      "extra": {
-        "feed_name": "seurat 发版",
-        "tab": "tools",
-        "route": "https://github.com/satijalab/seurat/releases.atom",
-        "translate": true,
-        "description": "Changes Additions Added support for vars.to.regress and latent.data in ScaleData.IterableMatrix (BPCells) ( #10300 ) Added warning to SCTransform to notify that do.correct.umi is hard set to F when a reference SCT model is specified ( #10329 , #10366 ) Added warning to FindMarkers / FindAllMarkers when running on an IterableMatrix (BPCells) with column-major storage order ( #10365 ) Added plot_typ",
-        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.5.0"
-      },
-      "days_on_board": 47,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "94b6c67d2562",
-      "cluster_size": 4,
-      "rank_history": [
-        {
-          "run_at": "2026-11-25T11:28:51.570961+00:00",
-          "rank": 85
-        },
-        {
-          "run_at": "2026-11-26T11:03:25.435709+00:00",
-          "rank": 92
-        },
-        {
-          "run_at": "2026-11-27T11:01:24.181007+00:00",
-          "rank": 74
-        },
-        {
-          "run_at": "2026-11-28T10:37:54.812538+00:00",
-          "rank": 88
-        },
-        {
-          "run_at": "2026-11-29T10:38:23.975555+00:00",
-          "rank": 91
-        },
-        {
-          "run_at": "2026-11-30T11:51:18.278431+00:00",
-          "rank": 88
-        },
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 86
+          "run_at": "2026-12-03T00:41:28.602922+00:00",
+          "rank": 2
         }
       ]
     }
