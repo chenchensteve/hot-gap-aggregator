@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T11:45:52.809768+00:00",
+  "generated_at": "2026-12-08T13:26:13.807707+00:00",
   "source": "papers",
   "status": {
     "source": "papers",
     "status": "ok",
-    "item_count": 83,
-    "duration_ms": 118708,
+    "item_count": 68,
+    "duration_ms": 44790,
     "error": null,
-    "run_at": "2026-12-07T11:45:52.809768+00:00"
+    "run_at": "2026-12-08T13:26:13.807707+00:00"
   },
   "items": [
     {
@@ -37,7 +37,7 @@
           "benchmark"
         ]
       },
-      "days_on_board": 4,
+      "days_on_board": 5,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "6eb9b875f4bf",
@@ -57,6 +57,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 1
         }
       ]
@@ -87,16 +91,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "55fdd5748137",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 2
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 3
@@ -115,6 +115,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 2
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 2
         }
       ]
@@ -145,16 +149,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "a3a48d93ae76",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 3
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 4
@@ -173,6 +173,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 3
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 3
         }
       ]
@@ -203,16 +207,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "451f5a01c6d0",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 4
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 5
@@ -232,50 +232,49 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 4
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 4
         }
       ]
     },
     {
       "source": "papers",
       "rank": 5,
-      "title": "CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data.",
-      "title_zh": "CAMPP：用于从鸟枪法宏基因组数据连续评估人类表型预测的基准。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137477/",
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models.",
+      "title_zh": "GFMBench-API：用于基准测试基因组基础模型的标准化接口。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150555/",
       "hot_value": null,
-      "summary_zh": "从鸟枪法宏基因组数据预测人类表型对于将微生物组研究转化为临床实践至关重要。尽管已开发众多计算工具，研究人员常默认使用随机森林等传统机器学习方法。这种对新方法的犹豫源于其复杂性及缺乏标准化评估，因为大多数工具在不同数据集上评估并与有限方法比较。在此，我们推出CAMPP，一个用于评估从肠道宏基因组数据预测人类表型方法的标准化基准。CAMPP具有多样预测任务，可实现跨预测工具的一致比较评估。我们对现有工具在分类学谱和代谢通路上的系统评估显示，虽然TabPFN——一种新型表格数据深度学习基础模型——达到最高总体ROC AUC，但应用经典机器学习的方法（Random Forest、XGBoost、SIAMCAT）表现具有竞争力，同时保持简单易用。同时，它表明基于微生物组的表型预测仍是挑战性问题。通过提供连续评估的一致平台和原始测序数据访问，CAMPP推动从原始测序数据到表型预测的新预测流程开发，包括",
+      "summary_zh": "基因组基础模型（GFM）的快速扩展产生了对标准化评估框架的迫切需求。当前的基准测试实践往往碎片化，依赖模型特定的预处理和不一致的指标实现，阻碍了可复现的比较。我们提出GFMBench-API，一个高层Python接口，旨在统一GFM的评估生命周期。GFMBench-API提供模块化“中间件”架构，将模型特定的分词和嵌入逻辑与任务特定的数据流和性能指标解耦。通过标准化常见基因组任务的输入/输出模式，如调控元件预测、变异效应评分和长程相互作用映射，GFMBench-API使研究人员能够以最少的“胶水代码”集成新模型或任务。我们的接口确保评估间的数学一致性，为GFM透明和系统化的基准测试提供坚实基础。GFMBench-API用Python实现，可在GitHub上找到：https://github.com/NVIDIA/GFMBench-api，存档于Zenodo：https://doi.org/",
       "thumbnail": null,
-      "published_at": "2026-12-04",
+      "published_at": "2026-12-07",
       "extra": {
         "subsource": "pubmed",
         "journal": "Bioinformatics (Oxford, England)",
-        "doi": "10.1093/bioinformatics/btag914",
+        "doi": "10.1093/bioinformatics/btag919",
         "tier": "英文顶刊",
         "mode": "filter",
-        "description": "Predicting human phenotypes from shotgun metagenomic data is essential for translating microbiome research into clinical practice. Despite the development of numerous computational tools for this task, researchers often default to traditional machine learning methods such as Random Forest. This hesitancy to adopt newer methods stems from their complexity as well as the lack of standardized evaluations, as most tools are assessed on different datasets and compared against a limited set of methods. Here, we introduce CAMPP, a standardized benchmark for evaluating methods for predicting human phenotypes from gut metagenomic data. CAMPP features a diverse range of prediction tasks and enables consistent, comparative assessments across prediction tools. Our systematic evaluation of existing tools on taxonomic profiles and metabolic pathways shows that while TabPFN, a novel deep learning foundation model for tabular data, reaches top overall ROC AUC, methods applying classic machine learning (Random Forest, XGBoost, SIAMCAT) perform competitively while maintaining simplicity and ease of use. At the same time, it demonstrates that microbiome-based phenotype prediction remains a challenging problem. By providing a consistent platform for continuous evaluation and access to raw sequencing data, CAMPP motivates the development of novel prediction pipelines from raw sequencing data to phenotype prediction, including novel sample representation and data augmentation strategies. CAMPP is publicly available for continuous benchmarking at https://campp.yassourlab.com/. The code used for training and inference with all baseline tools is available at https://github.com/yassourlab/CAMPP-benchmark and archived at https://doi.org/10.5281/zenodo.24504356. Supplementary data are available at Bioinformatics online.",
-        "identifier": "43137477",
-        "dedupe_key": "doi:10.1093/bioinformatics/btag914",
+        "description": "The rapid scaling of Genomic Foundation Models (GFMs) has created a critical need for standardized evaluation frameworks. Current benchmarking practices are often fragmented, relying on model-specific preprocessing and inconsistent metric implementations that hinder reproducible comparisons. We present GFMBench-API, a high-level Python interface designed to unify the evaluation lifecycle of GFMs. GFMBench-API provides a modular 'middleware' architecture that decouples model-specific tokenization and embedding logic from task-specific data streams and performance metrics. By standardizing the input/output schemas for common genomic tasks, such as regulatory element prediction, variant effect scoring, and long-range interaction mapping, GFMBench-API enables researchers to integrate new models or tasks with minimal 'glue code'. Our interface ensures mathematical consistency across evaluations, providing a robust foundation for the transparent and systematic benchmarking of GFMs. GFMBench-API is implemented in Python and can be found on GitHub at https://github.com/NVIDIA/GFMBench-api, archived on Zenodo at https://doi.org/10.5281/zenodo.23299168, and released under the Apache License 2.0 for open-source use. The repository is actively maintained and accepts community contributions. Supplementary data are available at Bioinformatics online.",
+        "identifier": "43150555",
+        "dedupe_key": "doi:10.1093/bioinformatics/btag919",
         "topic_hit": [
           "生物信息"
         ],
         "priority_rank": 2,
         "keyword_hit": [
           "foundation model",
-          "deep learning",
           "benchmark"
         ]
       },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "404e04794339",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "9ab856543d76",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 5
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 5
         }
       ]
@@ -283,50 +282,6 @@
     {
       "source": "papers",
       "rank": 6,
-      "title": "TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion.",
-      "title_zh": "TRKG：用于生物医学知识图谱补全的两阶段LLM检索与强化重排序。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133589/",
-      "hot_value": null,
-      "summary_zh": "生物医学知识图谱（KG）以三元组记录药物、疾病、基因或蛋白质及表型等实体间关系，支持药物重定位和药物-药物相互作用预测等任务。现有生物医学KG仍缺失许多潜在链接，限制了这些应用。知识图谱补全（KGC）从已知三元组推断此类链接。在生物医学中面临三大挑战：候选空间大、语义接近的候选仅靠向量相似度难以区分、目标实体类型随关系变化。我们提出TRKG，一个两阶段KGC框架，使用大语言模型（LLM）进行候选检索和重排序。第一阶段，查询和实体共享的LLM编码器通过带硬负样本的对比学习训练，并通过内积搜索从全实体集检索候选。第二阶段，排名靠前的候选以多项选择题形式呈现给指令微调LLM，模型通过TRKG-GRPO强化学习训练，这是一种带KL正则化的组归一化策略梯度目标。在两个医学数据集PrimeKG和TCMKG及通用领域基准WN18RR上，TRKG在评估方法中取得最佳MRR、Hits@1和Hits@3。第二",
-      "thumbnail": null,
-      "published_at": "2026-12-03",
-      "extra": {
-        "subsource": "pubmed",
-        "journal": "Bioinformatics (Oxford, England)",
-        "doi": "10.1093/bioinformatics/btag908",
-        "tier": "英文顶刊",
-        "mode": "filter",
-        "description": "Biomedical knowledge graphs (KGs) record relationships among entities such as drugs, diseases, genes or proteins and phenotypes as triples, and support tasks such as drug repositioning and drug-drug interaction prediction. Many potential links are still missing from existing biomedical KGs, which limits these applications. Knowledge graph completion (KGC) infers such links from known triples. In biomedicine, it faces three challenges: the candidate space is large, semantically close candidates are hard to separate by vector similarity alone, and the type of the target entity changes with the relation. We propose TRKG, a two-stage KGC framework that uses large language models (LLMs) for both candidate retrieval and reranking. In Stage 1, an LLM encoder shared by queries and entities is trained by contrastive learning with hard negatives and retrieves candidates from the full entity set by inner-product search. In Stage 2, the top-ranked candidates are presented to an instruction-tuned LLM as a multiple-choice question, and the model is trained by reinforcement learning with TRKG-GRPO, a group-normalized policy-gradient objective with KL regularization. On two medical datasets, PrimeKG and TCMKG, and the general-domain benchmark WN18RR, TRKG achieves the best MRR, Hits@1 and Hits@3 among the evaluated methods. Stage 2 raises Hits@1 from 26.4% to 51.0% for drug-disease prediction on PrimeKG and from 45.4% to 58.9% on TCMKG. TRKG is implemented in PyTorch. The source code, datasets and model checkpoints are available at https://github.com/2391134843/TRKG. Supplementary data are available at Bioinformatics online.",
-        "identifier": "43133589",
-        "dedupe_key": "doi:10.1093/bioinformatics/btag908",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "contrastive learning",
-          "benchmark"
-        ]
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "ff3717b79353",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 6
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 6
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 7,
       "title": "PGFST: a progressive multimodal graph fusion framework for spatial domain identification in spatial transcriptomics",
       "title_zh": "PGFST：一种用于空间转录组学空间域识别的渐进式多模态图融合框架",
       "url": "https://doi.org/10.1186/s12864-026-13604-y",
@@ -351,16 +306,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "a5eec2841dd6",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 6
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 8
@@ -380,12 +331,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 7
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 6
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 8,
+      "rank": 7,
       "title": "mirCCC: Repression-aware graph learning for miRNA-mediated cell-cell communication inference",
       "title_zh": "mirCCC：用于miRNA介导的细胞间通讯推断的抑制感知图学习",
       "url": "https://doi.org/10.1371/journal.pcbi.1014494",
@@ -410,16 +365,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "f783b940af7b",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 7
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 9
@@ -439,12 +390,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 8
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 7
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 9,
+      "rank": 8,
       "title": "Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder",
       "title_zh": "使用高斯混合变分自编码器从bulk RNA-seq生成scRNA-seq数据",
       "url": "https://doi.org/10.1371/journal.pcbi.1014979",
@@ -471,16 +426,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "29311f6f01f4",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 8
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 10
@@ -500,12 +451,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 9
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 8
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 10,
+      "rank": 9,
       "title": "ZipAEr: A compressive convolutional autoencoder for high-dimensional spatial omics data at subcellular resolution",
       "title_zh": "ZipAEr：一种用于亚细胞分辨率高维空间组学数据的压缩卷积自编码器",
       "url": "https://doi.org/10.1186/s12859-026-06682-y",
@@ -531,16 +486,12 @@
           "deep learning"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "88e2afc407fe",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 9
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 11
@@ -560,12 +511,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 10
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 9
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 11,
+      "rank": 10,
       "title": "AnnST: robust cross-section tissue domain label transfer in spatial transcriptomics via contrastive learning and optimal transport",
       "title_zh": "AnnST：通过对比学习和最优传输在空间转录组学中实现稳健的跨切片组织域标签转移",
       "url": "https://doi.org/10.1186/s12859-026-06754-z",
@@ -590,16 +545,12 @@
           "contrastive learning"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "670bdf865334",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 10
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 12
@@ -619,12 +570,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 11
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 10
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 12,
+      "rank": 11,
       "title": "Bioinformatic tools performance for clinically relevant variant detection in Oxford Nanopore targeted multigene panels",
       "title_zh": "生物信息学工具在Oxford Nanopore靶向多基因面板中检测临床相关变异的性能",
       "url": "https://doi.org/10.1093/bib/bbag668",
@@ -649,9 +604,9 @@
           "benchmark"
         ]
       },
-      "days_on_board": 3,
+      "days_on_board": 4,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "6ce21d2ccccb",
       "cluster_size": 1,
       "rank_history": [
@@ -666,12 +621,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 12
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 11
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 13,
+      "rank": 12,
       "title": "ASAOT: an accentuated structure-differentiated asymmetric optimal transport model for cell type and single-cell spatial mapping",
       "title_zh": "ASAOT：一种用于细胞类型和单细胞空间映射的增强结构差异化非对称最优传输模型",
       "url": "https://doi.org/10.1093/bib/bbag615",
@@ -696,16 +655,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "4d274d9769c7",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 11
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 13
@@ -725,12 +680,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 13
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 12
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 14,
+      "rank": 13,
       "title": "Inferring large networks with matrix factorization to capture nonlinear dependencies among genes using sparse single-cell profiles",
       "title_zh": "利用矩阵分解从稀疏单细胞图谱推断大型网络以捕捉基因间非线性依赖关系",
       "url": "https://doi.org/10.1093/bib/bbag673",
@@ -755,9 +714,9 @@
           "benchmark"
         ]
       },
-      "days_on_board": 3,
+      "days_on_board": 4,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "16f584d0b54a",
       "cluster_size": 1,
       "rank_history": [
@@ -772,12 +731,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 14
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 13
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 15,
+      "rank": 14,
       "title": "spOT-NMF: gene expression deconvolution via optimal transport with proximity-aware niche mapping for spatial transcriptomics",
       "title_zh": "spOT-NMF：通过最优传输与邻近感知生态位映射进行基因表达反卷积用于空间转录组学",
       "url": "https://doi.org/10.1093/bib/bbag606",
@@ -802,16 +765,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "10ad055e4b6e",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 12
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 14
@@ -831,12 +790,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 15
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 14
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 16,
+      "rank": 15,
       "title": "MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis",
       "title_zh": "MitoLODE：一个具有知识图谱先验的虚拟线粒体框架，用于轨迹建模和机制扰动分析",
       "url": "https://doi.org/10.1093/bib/bbag536",
@@ -861,16 +824,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "8184b4cadc28",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 13
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 15
@@ -890,12 +849,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 16
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 15
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 17,
+      "rank": 16,
       "title": "Ribosomal gene signatures of prostate cancer quiescence revealed by artificial intelligence-guided single-cell analysis",
       "title_zh": "人工智能引导的单细胞分析揭示前列腺癌静息状态的核糖体基因特征",
       "url": "https://doi.org/10.1093/bib/bbag655",
@@ -920,9 +883,9 @@
           "autoencoder"
         ]
       },
-      "days_on_board": 3,
+      "days_on_board": 4,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "44995724bbc1",
       "cluster_size": 1,
       "rank_history": [
@@ -937,12 +900,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 17
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 16
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 18,
+      "rank": 17,
       "title": "PeTEM: a bioinformatics pipeline for analysing associations between promoter-embedded transposable element methylation and gene expression",
       "title_zh": "PeTEM：用于分析启动子嵌入转座元件甲基化与基因表达关联的生物信息学流程",
       "url": "https://doi.org/10.1186/s12859-026-06809-1",
@@ -965,9 +932,9 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "a93e9e2020ce",
       "cluster_size": 1,
       "rank_history": [
@@ -978,12 +945,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 18
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 17
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 19,
+      "rank": 18,
       "title": "ELNMF: an ensemble learning-driven nonnegative matrix factorization framework for domain identification in spatial transcriptomics",
       "title_zh": "ELNMF：用于空间转录组学域识别的集成学习驱动非负矩阵分解框架",
       "url": "https://doi.org/10.1186/s12864-026-13547-4",
@@ -1006,9 +977,9 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "cluster_id": "b51f2a4a6687",
       "cluster_size": 1,
       "rank_history": [
@@ -1019,46 +990,99 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 19
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 18
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 20,
-      "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing.",
-      "title_zh": "动力学模型比较识别与出口后加工一致的RNA轨迹。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133591/",
+      "rank": 19,
+      "title": "OpenProt 3.0: a comprehensive multi-omics resource for non-canonical ORF discovery",
+      "title_zh": "OpenProt 3.0：一个用于非经典ORF发现的综合多组学资源",
+      "url": "https://doi.org/10.1093/nar/gkag1212",
       "hot_value": null,
-      "summary_zh": "RNA加工通常被建模为发生在核出口之前，但分室解析的转录组测量可呈现仅靠核加工无法完全解释的时间模式。时间分辨RNA测序结合亚细胞分级为检验此类模式提供机会，但统计推断具有挑战性，因为动力学参数受限、测量有噪声且稀疏时间过程可能导致实际不可识别。我们提出一个分室解析动力学框架，联合建模核加工、出口、出口后转化和RNA衰减。参数σc表示细胞质未加工RNA到加工RNA的现象学转化，因此σc>0的证据表明动力学模式与额外出口后组分一致，而非特定分子机制。推断结合非负最小二乘与重复级生成自助法，考虑测量不确定性和边界约束σc≥0。大量模拟表征了校准、功效、实际可识别性和对实验误设的稳健性。在四个公开分室解析RNA-seq时间过程中，16个保留内含子事件达到名义q<0.05，并报告为药物转录关闭下额外出口后转化组分的优先候选。重现结果的完整分析代码和工作流永久存档于Zenodo https://do",
+      "summary_zh": "摘要 OpenProt（https://www.openprot.org/）是一个蛋白质基因组学资源，提供多个物种经典和非经典开放阅读框的保守性、表达和功能注释的综合概览。本次更新侧重于提高表达证据的深度和置信度，同时升级到最先进的方法。质谱流程现在包括基于组的诱捕式FDR校准，同时保持肽段分配规则，确保仅从独特肽段检测非经典蛋白质。实施了新的详细质量偏移流程，能够对经典和非经典蛋白质的翻译后修饰进行稳健注释。此外，我们将基于RiboCrypt的翻译谱与实验和预测的翻译效率以及与该领域最新进展一致的评分方法整合。更新后的OpenProt网站为用户提供深入且交互式的数据可视化。结合ORBL——最近发表的一对用于测量ORF水平保守性和约束的工具——OpenProt 3.0累积了非经典ORF表达及其产生的非经典蛋白质的证据。",
       "thumbnail": null,
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-01",
       "extra": {
-        "subsource": "pubmed",
-        "journal": "Bioinformatics (Oxford, England)",
-        "doi": "10.1093/bioinformatics/btag833",
+        "subsource": "crossref",
         "tier": "英文顶刊",
+        "journal": "Nucleic Acids Research",
         "mode": "filter",
-        "description": "RNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical non-identifiability. We present a compartment-resolved kinetic framework that jointly models nuclear processing, export, post-export conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional post-export component rather than a specific molecular mechanism. Inference combines non-negative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional post-export conversion component under pharmacological transcriptional shutoff. The complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics.",
-        "identifier": "43133591",
-        "dedupe_key": "doi:10.1093/bioinformatics/btag833",
+        "issn": "1362-4962",
+        "doi": "10.1093/nar/gkag1212",
+        "description": "Abstract OpenProt (https://www.openprot.org/) is a proteogenomic resource that provides a comprehensive overview of the conservation, expression, and functional annotations of canonical and non-canonical open reading frames for multiple species. This update focuses on improving the depth and confidence in expression evidence, while upgrading to state-of-the-art methods. The mass spectrometry pipeline now includes a group-based entrapment-based FDR calibration while maintaining peptide assignation rules that ensure detection of non-canonical proteins solely from unique peptides. A new detailed mass offset pipeline was implemented, enabling robust annotation of post-translational modification on canonical and non-canonical proteins. Additionally, we integrate RiboCrypt-based translation profiles with experimental and predicted translation efficiencies as well as scoring methods aligned with the latest advancements in the field. The updated OpenProt website offers users an in-depth and interactive visualization of the data. Coupled with ORBL, a recently published pair of tools for measuring ORF-level conservation and constraint, OpenProt 3.0 cumulates evidence of non-canonical ORF expression, and their resulting non-canonical proteins.",
+        "dedupe_key": "doi:10.1093/nar/gkag1212",
         "topic_hit": [
           "生物信息"
         ],
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "6d3c1d0194ce",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "b30f48f8c3c5",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 20
+          "run_at": "2026-12-04T03:19:13.667593+00:00",
+          "rank": 16
         },
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-05T10:54:06.933183+00:00",
+          "rank": 16
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 20,
+      "title": "Exploring the ubiquitination modification regulatory network in osteoarthritis using AI models",
+      "title_zh": "利用AI模型探索骨关节炎中的泛素化修饰调控网络",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014967",
+      "hot_value": null,
+      "summary_zh": "本研究旨在表征骨关节炎（OA）中泛素化相关的转录组模式，优先筛选候选诊断基因，并通过整合批量微阵列和单细胞RNA测序（scRNA-seq）分析与先验生物学知识和基于人工智能（AI）的模型，识别用于进一步评估的化合物。从GEO获取了三个包含59个样本的OA滑膜微阵列数据集和一个单细胞RNA测序数据集（GSE216651）。使用差异表达分析和WGCNA识别泛素化相关候选基因，随后进行LASSO和SVM特征选择。BINN建模支持药物-基因优先级排序，分子对接提供探索性结构评估。使用ssGSEA、CellChat和pySCENIC检查免疫相关富集、预测的细胞-细胞通讯和候选调控程序。批量分析识别出2,241个差异表达基因和一个包含228个基因的泛素化相关共表达模块。LASSO和SVM特征选择产生19个候选基因。基于ZNF423、ARHGEF9和NDC80的三基因诊断模型在开发队列中显示出0.938",
+      "thumbnail": null,
+      "published_at": "2026-12-01",
+      "extra": {
+        "subsource": "crossref",
+        "tier": "英文顶刊",
+        "journal": "PLOS Computational Biology",
+        "mode": "all",
+        "issn": "1553-7358",
+        "doi": "10.1371/journal.pcbi.1014967",
+        "description": "This study aimed to characterize ubiquitination-related transcriptomic patterns in osteoarthritis (OA), prioritize candidate diagnostic genes, and identify compounds for further evaluation by integrating bulk microarray and single-cell RNA-sequencing (scRNA-seq) analyses with prior biological knowledge and artificial intelligence (AI)-based models. Three OA synovial microarray datasets comprising 59 samples and one single-cell RNA-sequencing dataset (GSE216651) were obtained from GEO. Differential expression analysis and WGCNA were used to identify ubiquitination-related candidates, followed by LASSO and SVM feature selection. BINN modeling supported drug–gene prioritization, and molecular docking provided exploratory structural assessment. ssGSEA, CellChat, and pySCENIC were used to examine immune-related enrichment, predicted cell–cell communication, and candidate regulatory programs. The bulk analysis identified 2,241 differentially expressed genes and a ubiquitination-associated co-expression module containing 228 genes. LASSO and SVM feature selection yielded 19 candidate genes. A three-gene diagnostic model based on ZNF423, ARHGEF9, and NDC80 showed an apparent AUC of 0.938 in the development cohort. Computational screening prioritized entinostat for further investigation. Downstream analyses identified associations with pathway enrichment scores and highlighted mesenchymal progenitor cells and altered predicted MIF-related communication. This transcriptomic and computational analysis prioritized ZNF423, ARHGEF9, and NDC80 as candidate OA-associated genes and entinostat as a computational candidate for further study. The diagnostic performance estimate, network associations, and docking results require independent cohort validation and experimental confirmation before diagnostic, mechanistic, or therapeutic conclusions can be drawn.",
+        "dedupe_key": "doi:10.1371/journal.pcbi.1014967",
+        "topic_hit": [
+          "生物信息"
+        ],
+        "priority_rank": 2,
+        "keyword_hit": []
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "73f6a0f499fb",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-04T03:19:13.667593+00:00",
+          "rank": 17
+        },
+        {
+          "run_at": "2026-12-05T10:54:06.933183+00:00",
+          "rank": 17
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 20
         }
       ]
@@ -1092,16 +1116,12 @@
           "机器学习"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "21f183cb244e",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 21
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 21
@@ -1120,6 +1140,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 21
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 21
         }
       ]
@@ -1152,16 +1176,12 @@
           "智能体"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "275b1142e536",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 22
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 22
@@ -1180,6 +1200,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 22
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 22
         }
       ]
@@ -1209,16 +1233,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "e115c0776fce",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 23
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 23
@@ -1237,6 +1257,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 23
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 23
         }
       ]
@@ -1267,16 +1291,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "0f3899815dcb",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 24
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 24
@@ -1295,6 +1315,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 24
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 24
         }
       ]
@@ -1325,16 +1349,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "e3b383e32d83",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 25
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 25
@@ -1353,6 +1373,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 25
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 25
         }
       ]
@@ -1383,16 +1407,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "88d128bf6e20",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 26
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 26
@@ -1411,6 +1431,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 26
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 26
         }
       ]
@@ -1442,16 +1466,12 @@
           "deep learning"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "a4f4bfe19170",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 27
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 27
@@ -1470,6 +1490,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 27
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 27
         }
       ]
@@ -1499,16 +1523,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "324c9bd85a8a",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 28
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 28
@@ -1527,6 +1547,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 28
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 28
         }
       ]
@@ -1556,16 +1580,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "ee861349262e",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 29
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 29
@@ -1584,6 +1604,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 29
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 29
         }
       ]
@@ -1613,16 +1637,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "310a944b177c",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 30
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 30
@@ -1641,6 +1661,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 30
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 30
         }
       ]
@@ -1670,16 +1694,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "bc134d4c6565",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 31
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 31
@@ -1698,6 +1718,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 31
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 31
         }
       ]
@@ -1727,16 +1751,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "078fda71ed78",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 32
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 32
@@ -1755,6 +1775,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 32
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 32
         }
       ]
@@ -1784,16 +1808,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "7865cd95892f",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 33
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 33
@@ -1812,6 +1832,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 33
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 33
         }
       ]
@@ -1841,16 +1865,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "df5e12bc430c",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 34
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 34
@@ -1869,6 +1889,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 34
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 34
         }
       ]
@@ -1898,16 +1922,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "4bb373d2609e",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 35
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 35
@@ -1927,6 +1947,10 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 35
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 35
         }
       ]
     },
@@ -1939,7 +1963,7 @@
       "hot_value": null,
       "summary_zh": "<br/><p>&lt;p&lt;针对单颗FPGA资源受限难以加速大规模神经网络，且FPGA集群面临架构设计复杂、任务划分低效及自动化工具链缺失等挑战，提出面向FPGA集群的端到端自动化部署框架TH-FCAD（automated deployment framework for large-scale neural networks on FPGA clusters）。首先，构建基于TH-Express的2级互连集群架构，融合全局互连与局部互连，实现高带宽、低延迟的跨节点通信；其次，提出延迟平衡优化与模型切分方法，将大规模模型均匀切分为多加速核并保持核间延时均衡；最后，设计集群感知映射算法，联合FPGA资源约束与通信拓扑自动生成最优映射，以最小化通信开销。构建了完整的工具链，实现了从PyTorch/TensorFlow模型到集群的端到端自动化编译部署。基于16节点FPGA集群的评估表明，部",
       "thumbnail": null,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "extra": {
         "subsource": "cn_journal_rss",
         "tier": "中文核心",
@@ -1956,16 +1980,12 @@
           "神经网络"
         ]
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "b3d553a819fd",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 36
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 36
@@ -1981,6 +2001,10 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 36
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 36
         }
       ]
     },
@@ -1993,7 +2017,7 @@
       "hot_value": null,
       "summary_zh": "<br/><p>&lt;p&lt;近年来，稀疏矩阵-密集矩阵乘（SpMM）已成为科学计算、图处理和深度学习等多个领域的核心算子和制约系统性能的瓶颈。然而，现有通用GPU上的SpMM实现普遍存在能效比、资源利用率低的问题，而一些专用的加速器虽然在规则计算上展现出了优异的能效比，但缺乏对不规则的稀疏矩阵运算的高效支持。针对此问题，基于高通量数据流众核处理器（DFU），提出了一种面向数据流架构的稀疏矩阵高效处理内核DFU-SpMM。首先提出数据流指令复用的分层稀疏矩阵处理方法，对稀疏数据进行重组织以减少SpMM内核的数据流图重传次数，同时，对于不同稀疏块使用不同的策略对其进行处理。然后提出面向流图优化的自适应汇编代码生成方法，引入观察者-执行者的思想，以突破现有DFU在SpMM内核生成方面的能力限制，并从任务分配和寄存器重用2个角度对代码生成过程中的数据流图构造进行优化。代表性数据集上的实验结果",
       "thumbnail": null,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "extra": {
         "subsource": "cn_journal_rss",
         "tier": "中文核心",
@@ -2010,16 +2034,12 @@
           "深度学习"
         ]
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "e21d014111c8",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 37
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 37
@@ -2035,6 +2055,10 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 37
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 37
         }
       ]
     },
@@ -2047,7 +2071,7 @@
       "hot_value": null,
       "summary_zh": "<br/><p>&lt;p&lt;随着云计算、大数据和人工智能的快速发展，数据安全与隐私保护已成为亟待解决的核心问题。2021年Arm提出机密计算架构（confidential compute architecture，CCA），通过硬件级隔离机制为敏感计算任务提供可信执行环境，保障数据与代码在使用过程中的安全性。尽管在用户态机密执行、设备隔离与系统安全增强等基于CCA的研究中已有初步成果，但整体来看，该领域仍处于起步阶段，现有研究较为分散，缺乏对架构发展与技术体系的系统性梳理。同时，部分研究重复构建底层关键机制，却未能总结技术共性。另一些工作则更关注功能实现，而对潜在攻击面及未来风险的分析不足。针对上述问题，对CCA在机密计算中的关键技术机制与研究进展进行系统分析，并对近年来具有代表性的成果进行分类归纳，涵盖执行环境扩展、设备隔离、应用适配与安全增强等方面的设计思路与实现路径。在此基础上",
       "thumbnail": null,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "extra": {
         "subsource": "cn_journal_rss",
         "tier": "中文核心",
@@ -2064,16 +2088,12 @@
           "人工智能"
         ]
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "c692f0b35f3a",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 38
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 38
@@ -2089,6 +2109,10 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 38
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 38
         }
       ]
     },
@@ -2101,7 +2125,7 @@
       "hot_value": null,
       "summary_zh": "<br/><p>&lt;p&lt;在Text-to-SQL任务中，模型通常需要大规模的标注数据进行训练，而标注这些数据往往耗费大量的时间和人力成本。因此，数据稀缺性成为制约该领域发展、尤其是在特定领域应用中的关键瓶颈。在此背景下，基于大语言模型（large language model，LLM）的数据增强虽已成为一种有效的解决方案，然而当前Text-to-SQL领域的大多数现有方法严重依赖于原始数据集的分布，且其合成的数据往往缺乏可靠性与可解释性。针对上述问题，提出了一种思维链引导的数据合成方法SCoT-SQL。通过整合自然语言指令与包括数据库模式及表内容在内的符号知识，有效指引大模型减少数据合成过程中的语义错误。为确保合成数据的高质量，SCoT-SQL结合了模型自一致性投票与执行验证机制来进行严格的数据过滤。此外，还引入了基于思维链推理的模型自反馈机制对合成数据进行校准，在修正SQL查询",
       "thumbnail": null,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "extra": {
         "subsource": "cn_journal_rss",
         "tier": "中文核心",
@@ -2120,16 +2144,12 @@
           "大模型"
         ]
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "a51b4744c999",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 39
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 39
@@ -2145,6 +2165,10 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 39
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 39
         }
       ]
     },
@@ -2157,7 +2181,7 @@
       "hot_value": null,
       "summary_zh": "<br/><p>&lt;p&lt;针对现有图像描述方法难以同时兼顾全局语义与细粒度细节、生成结果易偏泛化或关键信息遗漏的问题，提出一种基于共性-特性协同建模与多专家融合的多特征图像描述生成模型EAFCC（expert-aware fusion with common-specific collaboration）。该模型并行接收网格特征、区域特征与分割特征，在编码阶段首先通过预融合模块对多源异构特征进行隐式对齐。在共享语义空间中提取跨特征一致的共性信息，同时为各特征流保留差异化表达基础。随后利用共享Transformer编码器建模共性表征，并通过对比学习约束进一步增强其一致性与判别性。同时，采用3条独立编码分支对不同特征流进行特性建模，以保留与特征类型相关的细粒度补充信息，并借助多专家门控路由机制实现特性信息的动态加权融合。最后，将增强后的共性特征与融合后的特性特征进行协同整合，经跳跃连接",
       "thumbnail": null,
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "extra": {
         "subsource": "cn_journal_rss",
         "tier": "中文核心",
@@ -2174,16 +2198,12 @@
           "对比学习"
         ]
       },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "4e11e16fa711",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 40
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 40
@@ -2199,44 +2219,48 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 40
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 40
         }
       ]
     },
     {
       "source": "papers",
       "rank": 41,
-      "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
-      "title_zh": "有限次测量下的分布鲁棒量子核学习",
-      "url": "http://arxiv.org/abs/2612.07891v1",
+      "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+      "title_zh": "KQE-FM：一个无需训练的量子基础模型，用于可复现的单细胞发现",
+      "url": "http://arxiv.org/abs/2612.08567v1",
       "hot_value": null,
-      "summary_zh": "分布偏移下的鲁棒视觉识别仍然具有挑战性，特别是当学习依赖于量子核时，其获取计算成本高昂且受有限次测量不确定性影响。我们引入分布鲁棒量子核学习（DRQKL），一个整合量子保真核、半正定（PSD）稳定Nyström近似和Pearson $χ^2$-分布鲁棒支持向量机（SVM）的框架。所得分类器具有精确的凸锥形式，而低秩构造将不同训练保真查询的数量从$Θ(n^2)$减少到$O(nm)$，其中$m\\ll n$个地标。我们在中心核谱范数中建立了依赖模糊半径的稳定性界，并通过量子态的Hilbert--Schmidt几何刻画地标近似。基于这些结果，我们推导了高概率有限次测量和端到端保证，明确分离了地标近似、岭正则化偏差、量子测量不确定性和数值优化误差。我们在四个二元视觉识别基准上研究了鲁棒性—测量权衡，包括乳腺超声和胸部X光分类，在受控亚群混合偏移下。我们的分析提供了分布鲁棒性、量子核几何和测量效率之间",
+      "summary_zh": "单细胞基础模型在数百万细胞上预训练，但其可复现性在很大程度上未经检验。在此我们表明，细胞基础模型不必大规模训练，也不应仅以准确性评判。我们介绍KQE-FM，一个无需训练的量子基础模型，由跨13个图谱的2,990,000个细胞的单一精确分解构建，并配以无纠缠的量子编码。在三个新图谱上运行两次时，训练过的模型给出不一致的结果：使用Universal Cell Embeddings（UCE），87.5%的脑核失去了全部15个最近邻。相比之下，KQE-FM产生相同的邻居、聚类和标记，同时在所有三个图谱上实现最高的零样本准确率（调整互信息0.81至0.95）。它在细胞标签转移中也优于训练过的分类器，仅用5%的测序reads就在脑图谱上保持准确率，并且尽管有离群点仍保持细胞类型良好分离。",
       "thumbnail": null,
-      "published_at": "2026-12-04T17:58:54Z",
+      "published_at": "2026-12-05T04:43:08Z",
       "extra": {
         "subsource": "arxiv",
-        "field": "cs.LG",
+        "field": "cs.AI",
         "doi": null,
         "tier": "预印本",
         "mode": "filter",
-        "description": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity kernels, positive-semidefinite (PSD)-stabilized Nyström approximation, and Pearson $χ^2$-distributionally robust support vector machines (SVMs). The resulting classifier admits an exact convex conic formulation, while the low-rank construction reduces the number of distinct training fidelity queries from $Θ(n^2)$ to $O(nm)$ for $m\\ll n$ landmarks. We establish an ambiguity-radius-dependent stability bound in the centered kernel spectral norm and characterize landmark approximation through the Hilbert--Schmidt geometry of quantum states. Building on these results, we derive high-probability finite-shot and end-to-end guarantees that explicitly separate landmark approximation, ridge regularization bias, quantum measurement uncertainty, and numerical optimization error. We investigate the robustness--measurement trade-off across four binary visual recognition benchmarks, including breast-ultrasound and chest-radiograph classification, under controlled subpopulation mixture shifts. Our analysis provides a principled connection between distributional robustness, quantum-kernel geometry, and measurement efficiency, with guarantees on the robust training objective rather than arbitrary out-of-distribution generalization.",
-        "identifier": "2612.07891",
-        "dedupe_key": "arxiv:2612.07891",
+        "description": "Single-cell foundation models are pretrained on millions of cells, yet their reproducibility remains largely untested. Here we show that a foundation model for cells need not be trained at scale and should not be judged by accuracy alone. We introduce KQE-FM, a training-free quantum foundation model built from a single exact decomposition of 2,990,000 cells across 13 atlases and paired with an entanglement-free quantum encoding. When run twice on three new atlases, trained models gave inconsistent results: with Universal Cell Embeddings (UCE), 87.5% of brain nuclei lost all 15 of their nearest neighbors. In contrast, KQE-FM produced identical neighbors, clusters and markers, while achieving the highest zero-shot accuracy across all three atlases (adjusted mutual information 0.81 to 0.95). It also outperformed a trained classifier in cell-label transfer, retained its accuracy on a brain atlas using just 5% of sequencing reads, and kept cell types well separated despite outliers.",
+        "identifier": "2612.08567",
+        "dedupe_key": "arxiv:2612.08567",
         "topic_hit": [
           "单细胞聚类"
         ],
         "priority_rank": 0,
         "keyword_hit": [
-          "benchmark"
+          "foundation model"
         ]
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "fae06a543726",
+      "cluster_id": "a61509a1cbe3",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 41
         }
       ]
@@ -2268,9 +2292,9 @@
           "deep learning"
         ]
       },
-      "days_on_board": 4,
+      "days_on_board": 5,
       "is_new": false,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "cluster_id": "70b3f9663e79",
       "cluster_size": 1,
       "rank_history": [
@@ -2288,6 +2312,10 @@
         },
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "rank": 42
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 42
         }
       ]
@@ -2320,16 +2348,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": -1,
+      "rank_delta": 0,
       "cluster_id": "ccd3930297c2",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 41
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 42
@@ -2349,12 +2373,89 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 43
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 43
         }
       ]
     },
     {
       "source": "papers",
       "rank": 44,
+      "title": "Density speciation events in Diffusion Models: Hessian critical directions and modal leverage",
+      "title_zh": "扩散模型中密度物种形成事件：Hessian临界方向和模态杠杆",
+      "url": "http://arxiv.org/abs/2612.11618v1",
+      "hot_value": null,
+      "summary_zh": "我们研究生成扩散模型中物种形成事件的局部机制。我们考虑由类组件混合构成的数据分布，并聚焦于一次涉及两个类（活跃对）的原子物种形成事件。这种情况可能对应两组分混合之间的物种形成，也可能对应更复杂的场景，如多组分或分层结构中同一类内的两个亚群。我们表明，其余组件可视为远程质量，其效应可通过微扰分析。对于两组分高斯混合，我们表明演化密度的每个临界点都位于脊线上。受此结果启发，我们将Hessian分析扩展到一般两组分分布。我们表明，在退化处，核方向（软方向）与脊线相切。我们还推导了分数扰动下折叠物种形成时间偏移的一阶公式，表明主导效应取决于扰动在软方向上的投影，而该投影无需与Fisher方向对齐。",
+      "thumbnail": null,
+      "published_at": "2026-12-07T18:21:48Z",
+      "extra": {
+        "subsource": "arxiv",
+        "field": "math.ST",
+        "doi": null,
+        "tier": "预印本",
+        "mode": "filter",
+        "description": "We investigate the local mechanisms underlying speciation events in generative diffusion models. We consider data distributions composed by a mixture of class components and focus on the atomistic speciation event which involves two classes at a time (active pair). This situation may correspond either to speciation between a two component mixtures but also to more complex scenarios with multi-components or two subpopulations within the same class in a hierarchical structure. We show that the remaining components can be treated as remote masses whose effect can be analyzed perturbatively. For a two-component Gaussian mixture, we show that every critical point of the evolving density lies on a ridgeline. Taking inspiration from this result, we extend the Hessian analysis to general two-component distributions. We show that at a degeneracy, the kernel direction (soft direction) is tangent to the ridgeline. We also derive a first-order formula for the shift in a fold speciation time under score perturbations, showing that the leading effect depends on the perturbation projection onto the soft direction, which does not need to align with the Fisher direction.",
+        "identifier": "2612.11618",
+        "dedupe_key": "arxiv:2612.11618",
+        "topic_hit": [
+          "单细胞聚类"
+        ],
+        "priority_rank": 0,
+        "keyword_hit": []
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "2797165a9a87",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 45,
+      "title": "Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells",
+      "title_zh": "细胞形态可预测胰腺癌细胞在RAS抑制后对凋亡的敏感性",
+      "url": "https://doi.org/10.64898/2026.12.02.770736",
+      "hot_value": null,
+      "summary_zh": "RAS抑制剂有望通过直接靶向突变KRAS（该疾病的关键致癌驱动因子）彻底改变胰腺导管腺癌（PDAC）的治疗。然而，内在和获得性耐药限制了其临床疗效。在本研究中，我们利用延时显微成像追踪RAS抑制后的PDAC细胞，并在单细胞水平解析控制细胞命运决策的机制。自动化形态表型分析识别出具有不同形态的细胞亚群，这些亚群更可能对突变特异性KRAS抑制剂或泛RAS靶向药物daraxonrasib产生凋亡反应。凋亡敏感细胞形状更圆、黏附低、肌动球蛋白收缩性高，并在RAS抑制后表现出更低的凋亡机制激活阈值。关键的是，我们发现操纵细胞形状会改变细胞命运，改变RAS抑制后细胞死亡与存活反应之间的平衡。抑制收缩性并促进细胞铺展可减少RAS抑制后的凋亡，而通过低黏附条件或3D培养迫使细胞采取圆形形态则使细胞致敏。我们的发现揭示了细胞形状与RAS抑制反应之间的直接联系，并凸显了细胞形态和收缩性标志物作为胰腺癌中RAS",
+      "thumbnail": null,
+      "published_at": "2026-12-04",
+      "extra": {
+        "subsource": "biorxiv",
+        "field": "cell biology",
+        "doi": "10.64898/2026.12.02.770736",
+        "tier": "预印本",
+        "mode": "all",
+        "description": "RAS inhibitors promise to revolutionise treatment for pancreatic ductal adenocarcinoma (PDAC) by directly targeting mutated KRAS, the disease's key oncogenic driver. However, intrinsic and acquired resistance limit their clinical efficacy. In this study, we use time-lapse microscopy to track PDAC cells following RAS inhibition and unpick the mechanisms controlling cell-fate decision-making at the single-cell level. Automated morphological phenotyping identified subpopulations of cells with distinct morphologies that were more likely to undergo apoptosis in response to either mutation-specific KRAS inhibitors or the pan-RAS-targeting agent, daraxonrasib. Apoptosis-sensitive cells were rounder in shape with low adhesion and high acto-myosin contractility and displayed a lower threshold for apoptotic machinery activation following RAS inhibition. Crucially, we find that manipulating cell shape alters cell fates, shifting the balance between cell death and survival response to RAS inhibition. Inhibiting contractility and promoting cell spreading decreases apoptosis following RAS inhibition, while forcing cells to adopt a rounded morphology by plating in low-adhesion conditions or in 3D sensitises cells. Our findings reveal a direct link between cell shape and response to RAS inhibition and highlight the potential of cell morphology and contractility markers as predictors of intrinsic resistance to RAS inhibition in pancreatic cancer.",
+        "dedupe_key": "doi:10.64898/2026.12.02.770736",
+        "topic_hit": [
+          "单细胞聚类"
+        ],
+        "priority_rank": 0,
+        "keyword_hit": []
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "03a23aedaa8a",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 46,
       "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
       "title_zh": "不确定性感知异构图学习用于从组织学预测空间转录组学",
       "url": "http://arxiv.org/abs/2612.07070v1",
@@ -2380,59 +2481,25 @@
           "benchmark"
         ]
       },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": -2,
       "cluster_id": "e1dcb9cc97c5",
       "cluster_size": 1,
       "rank_history": [
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 44
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 45,
-      "title": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning",
-      "title_zh": "STITCH：通过内部学习流匹配进行空间转录组学插补",
-      "url": "https://doi.org/10.64898/2026.06.03.729557",
-      "hot_value": null,
-      "summary_zh": "空间转录组学数据集经常因切片伪影、组织损伤和限制组织覆盖的测序高成本而遭受空间间隙和缺失区域。我们提出STITCH，一个可扩展且鲁棒的生成框架，用于多维虚拟空间转录组学重建。STITCH直接从单个组织样本建模内在空间-转录组模式，无需外部参考图谱或匹配的组织学图像先验即可重建。该框架采用解耦架构，将空间形态恢复与转录组生成分离。STITCH首先通过空间感知图自编码器将高维转录组谱压缩为低维潜在表示。对于3D跨切片间隙，STITCH采用最优传输条件流匹配进行空间重建，而2D切片内损伤通过内部学习策略修复。为生成相应的转录组谱，STITCH在潜在空间中建立逐点条件流匹配模型。该模块实现线性计算复杂度，可在单块商用GPU上5小时内连续重建超过1100万个细胞的3D图谱。跨多种空间转录组学平台（涵盖单细胞和斑点级技术）的广泛评估表明，STITCH一致地保留转录组身份、空间拓扑和解剖连续性。STIT",
-      "thumbnail": null,
-      "published_at": "2026-12-03",
-      "extra": {
-        "subsource": "biorxiv",
-        "field": "bioinformatics",
-        "doi": "10.64898/2026.06.03.729557",
-        "tier": "预印本",
-        "mode": "all",
-        "description": "Spatial transcriptomics datasets frequently suffer from spatial gaps and missing regions due to sectioning artifacts, tissue damage, and the high cost of sequencing that limits tissue coverage. We present STITCH, a scalable and robust generative framework for multidimensional virtual spatial transcriptomics reconstruction. STITCH models intrinsic spatial-transcriptomic patterns directly from individual tissue samples, enabling reconstruction without requiring external reference atlases or matched histological image priors. The framework adopts a decoupled architecture that separates spatial morphology restoration from transcriptomic generation. STITCH first compresses high-dimensional transcriptomic profiles into a low-dimensional latent representation through a spatial-aware graph autoencoder. For 3D cross-slice gaps, STITCH employs optimal transport-conditioned flow matching for spatial reconstruction, whereas 2D in-slice damage is repaired through an internal learning strategy. To generate the corresponding transcriptomic profiles, STITCH establishes a point-wise conditional flow matching model in the latent space. This module achieves linear computational complexity, enabling continuous 3D atlas reconstruction of over 11 million cells within 5 hours on a single commodity GPU. Extensive evaluations across diverse spatial transcriptomics platforms, spanning both single-cell and spot-level technologies, demonstrate that STITCH consistently preserves transcriptomic identities, spatial topologies, and anatomical continuity. STITCH provides a scalable and platform-compatible computational framework for reconstructing high-resolution continuous spatial transcriptomic atlases.",
-        "dedupe_key": "doi:10.64898/2026.06.03.729557",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "autoencoder"
-        ]
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "9b88b0328be2",
-      "cluster_size": 1,
-      "rank_history": [
+        },
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 45
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 46
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 46,
+      "rank": 47,
       "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
       "title_zh": "Sudoku：通过学习生成理解组织的空间组织。",
       "url": "http://arxiv.org/abs/2611.37044v1",
@@ -2457,16 +2524,12 @@
           "foundation model"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": -1,
       "cluster_id": "5518a5067dbd",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 43
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 45
@@ -2486,12 +2549,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 46
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 47
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 47,
+      "rank": 48,
       "title": "Cancer multi-omics joint dimension reduction leads to reliable and interpretable survival predictions",
       "title_zh": "癌症多组学联合降维带来可靠且可解释的生存预测",
       "url": "http://arxiv.org/abs/2611.32382v1",
@@ -2516,16 +2583,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": -1,
       "cluster_id": "f9417276c6a5",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 47
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 49
@@ -2545,12 +2608,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 47
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 48
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 48,
+      "rank": 49,
       "title": "GaLF-ST: Gaussian Latent Fields for Spatial Transcriptomics Reconstruction",
       "title_zh": "GaLF-ST：用于空间转录组重建的高斯潜在场",
       "url": "http://arxiv.org/abs/2611.27143v1",
@@ -2575,16 +2642,12 @@
           "benchmark"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": -1,
       "cluster_id": "b15c0760c929",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 48
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 50
@@ -2604,12 +2667,16 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 48
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 49
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 49,
+      "rank": 50,
       "title": "An Explainable and Scalable Hierarchical Tensor Framework for Integrating Multi-Omics and Digital Pathomics",
       "title_zh": "一个用于整合多组学和数字病理学的可解释且可扩展的分层张量框架",
       "url": "http://arxiv.org/abs/2611.25584v1",
@@ -2634,16 +2701,12 @@
           "autoencoder"
         ]
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
       "rank_delta": -1,
       "cluster_id": "c41cc0a72a2f",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 49
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 51
@@ -2663,41 +2726,9 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 49
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 50,
-      "title": "Tabula Sapiens reveals the non-coding RNA landscape across 22 human organs and tissues",
-      "title_zh": "Tabula Sapiens揭示22个人类器官和组织的非编码RNA景观",
-      "url": "https://doi.org/10.64898/2026.03.23.713770",
-      "hot_value": null,
-      "summary_zh": "随着非编码RNA在各种细胞过程中作用的揭示，其生物学意义日益受到重视。然而，人类样本的单细胞转录组分析主要针对多腺苷酸化RNA转录本，聚焦于蛋白质编码基因，使非编码RNA的表达模式未得到充分探索。在此，我们将Tabula Sapiens扩展到非编码转录组，对22个人类器官和组织进行单细胞和单核总RNA测序。通过同时分析多腺苷酸化和非多腺苷酸化转录本，所得数据集能够在单细胞和亚细胞分辨率下联合分析蛋白质编码和非编码转录组。利用这些数据，我们评估了非编码基因的细胞类型特异性，发现与蛋白质编码基因相比，更大比例的非编码基因在单一细胞类型中差异表达。然后我们比较了同一样本的单细胞和单核数据以推断亚细胞定位模式，揭示了特定非编码RNA的细胞类型依赖性核和细胞质富集。接下来，我们展示了tRNA库具有细胞类型特异性，且这种特异性不能简单由细胞类型间密码子使用差异解释。最后，我们表征了非编码RNA在细胞周",
-      "thumbnail": null,
-      "published_at": "2026-12-03",
-      "extra": {
-        "subsource": "biorxiv",
-        "field": "cell biology",
-        "doi": "10.64898/2026.03.23.713770",
-        "tier": "预印本",
-        "mode": "all",
-        "description": "The biological significance of non-coding RNAs has been increasingly appreciated as their roles in various cellular processes are uncovered. However, single-cell transcriptomic profiling of human samples has focused primarily on protein-coding genes by targeting polyadenylated RNA transcripts, leaving the expression patterns of non-coding RNA underexplored. Here, we expand Tabula Sapiens to the non-coding transcriptome with single-cell and single-nucleus total RNA sequencing across 22 human organs and tissues. By simultaneously profiling both polyadenylated and non-polyadenylated transcripts, the resulting dataset enables joint analysis of the protein-coding and non-coding transcriptomes at single-cell and subcellular resolution. Using these data, we assessed the cell type specificity of non-coding genes and found that a greater proportion of non-coding genes are differentially expressed by single cell types compared to protein-coding genes. We then compared single-cell and single-nucleus data from the same samples to infer subcellular localization patterns, revealing cell type-dependent nuclear and cytoplasmic enrichment of specific non-coding RNAs. Next, we showed that tRNA repertoires are cell type-specific and that this specificity is not simply explained by differences in codon usage across cell types. Finally, we characterized dynamic expression patterns of non-coding RNAs across the cell cycle and senescence-associated cell states, identifying non-coding genes with putative roles in cell division and growth arrest. Our work establishes a resource for investigating the landscape of non-coding RNAs across a diverse set of human tissues and cell types.",
-        "dedupe_key": "doi:10.64898/2026.03.23.713770",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": []
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "6a84ce08dbba",
-      "cluster_size": 1,
-      "rank_history": [
+        },
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 50
         }
       ]
@@ -2705,21 +2736,22 @@
     {
       "source": "papers",
       "rank": 51,
-      "title": "A barrier to biventricular repair: An NRG1+ fibroblast and non-canonical collagen program in endocardial fibroelastosis",
-      "title_zh": "双心室修复的障碍：心内膜弹力纤维增生症中的NRG1+成纤维细胞和非经典胶原程序",
-      "url": "https://doi.org/10.64898/2026.12.01.770682",
+      "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
+      "title_zh": "解耦空间组学中细胞状态与丰度的因果作用",
+      "url": "http://arxiv.org/abs/2612.11625v1",
       "hot_value": null,
-      "summary_zh": "背景。心内膜弹力纤维增生症（EFE）是一种罕见儿童心脏病，见于左心发育不良综合征和其他左侧梗阻性病变，特征是心室心内膜的纤维弹性增厚和僵硬。相关的舒张功能障碍是持久双心室修复的主要障碍，但其细胞和分子基础仍知之甚少。方法。使用单核RNA测序，我们分析了8名EFE儿童和6名非衰竭对照左心室的37028个细胞核，解析出33种细胞状态。我们将疾病状态与健康心脏的胎儿至成人图谱以及两个成人对照（主动脉瓣狭窄[AS]和射血分数保留的心力衰竭[HFpEF]）进行比较。结果。EFE是一个协调的多 compartment 重塑过程，而非局部心内膜纤维化。EFE包括NRG1+活化成纤维细胞、肌成纤维细胞样平滑肌状态和过渡性心内膜-内皮状态，均在EFE中富集。氧化性心肌细胞耗竭。间充质状态汇聚于非经典胶原程序（COL14A1、COL21A1、ABI3BP），在调整年龄和性别后仍显著。心肌细胞显示去分化特征（H",
+      "summary_zh": "空间组学将邻近细胞与分子反应联系起来，但主流分析将邻域组成与细胞活动混为一谈。我们推出SpatialCausal，这是一个面向空间转录组学、蛋白质成像和RNA-蛋白质联合检测的开源框架，可在固定组成下区分邻近细胞状态的变化与一种细胞类型被另一种替代。它结合了空间缓冲交叉拟合、区块感知不确定性、重叠诊断、污染控制和留出空间CRISPR验证。在真实组织几何结构上的2,000次模拟中，空间区块标准误将聚类诱导的假阳性从70.8%降至10.4%，对15-75微米外环邻居评分将渗漏诱导的判定从100%降至7.6%。在人类肾、乳腺和结直肠肿瘤中，邻近T细胞活动比T细胞丰度更一致地追踪上皮抗原呈递和检查点标志物，包括23名可评估结直肠患者中21名的IDO-1。SpatialCausal提供了一个可重复的工作流程，用于将可解释的邻域关联与空间伪影分离，同时明确支持、渗漏和单切片可识别性的局限。",
       "thumbnail": null,
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-07T18:24:18Z",
       "extra": {
-        "subsource": "biorxiv",
-        "field": "developmental biology",
-        "doi": "10.64898/2026.12.01.770682",
+        "subsource": "arxiv",
+        "field": "cs.LG",
+        "doi": null,
         "tier": "预印本",
-        "mode": "all",
-        "description": "Background. Endocardial fibroelastosis (EFE) is a rare heart condition in children with hypoplastic left heart syndrome and other left-sided obstructive lesions, characterized by fibroelastic thickening and stiffening of the ventricular endocardium. Associated diastolic dysfunction is a major barrier to durable biventricular repair, yet its cellular and molecular basis remains poorly understood. Methods. Using single-nucleus RNA sequencing, we profiled 37 028 nuclei from the left ventricle of 8 children with EFE and 6 non-failing controls, resolving 33 cell states. We compared disease states against a fetal-to-adult atlas of healthy hearts and two adult comparators (aortic stenosis [AS] and heart failure with preserved ejection fraction [HFpEF]). Results. EFE was a coordinated, multi-compartment remodeling process rather than a localized endocardial fibrosis. EFE comprised an NRG1+ activated fibroblast, a myofibroblast-like smooth-muscle state, and a transitional endocardial-endothelial state, all enriched in EFE. Oxidative cardiomyocytes were depleted. The mesenchymal states converged on a non-canonical collagen program (COL14A1, COL21A1, ABI3BP) that remained significant after adjustment for age and sex. Cardiomyocytes showed a de-differentiation signature (loss of HOPX; gain of DCLK1, NTRK3, and MAP2), also robust to this adjustment. In healthy hearts, NRG1+ fibroblasts fell from roughly a quarter of fetal fibroblasts to near-absent levels in adults, and NRG1 was silent in adult AS despite ventricular loading. In adult HFpEF, the NRG1+ fibroblast signature was higher, and fibroblasts re-expressed the fetal genes NRG1 and ERBB4. Reverse-signature screening predicted that inhibitors of histone deacetylases (HDAC), the tyrosine kinase SRC, and mitogen-activated protein kinase kinase (MEK) reverse the mesenchymal program while sparing cardiomyocytes. Conclusions. These findings identify an NRG1+ fibroblast population and a non-canonical collagen program in EFE that contribute to diastolic dysfunction and limit biventricular repair. Their presence in adult HFpEF further implicates these mechanisms in impaired ventricular filling and highlights the potential of antifibrotic, NRG1-sparing therapeutic strategies.",
-        "dedupe_key": "doi:10.64898/2026.12.01.770682",
+        "mode": "filter",
+        "description": "Spatial omics links neighboring cells to molecular responses, but prevailing analyses conflate neighborhood composition with cellular activity. We introduce SpatialCausal, an open-source framework for spatial transcriptomics, protein imaging, and RNA-protein co-assays that distinguishes changes in neighboring-cell state at fixed composition from replacement of one cell type by another. It combines spatially buffered cross-fitting, block-aware uncertainty, overlap diagnostics, contamination controls, and held-out spatial CRISPR validation. Across 2,000 simulations on real tissue geometries, spatial-block standard errors reduced clustering-induced false positives from 70.8% to 10.4%, and scoring 15-75 um outer-ring neighbors reduced bleed-induced calls from 100% to 7.6%. In human renal, breast, and colorectal tumors, neighboring T-cell activity tracked epithelial antigen-presentation and checkpoint markers more consistently than T-cell abundance, including IDO-1 in 21 of 23 evaluable colorectal patients. SpatialCausal provides a reproducible workflow for separating interpretable neighborhood associations from spatial artifacts while making support, bleed, and single-slide identifiability limits explicit.",
+        "identifier": "2612.11625",
+        "dedupe_key": "arxiv:2612.11625",
         "topic_hit": [
           "生物信息"
         ],
@@ -2729,11 +2761,11 @@
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "5ede2af84d87",
+      "cluster_id": "73776c04e899",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 51
         }
       ]
@@ -2741,6 +2773,79 @@
     {
       "source": "papers",
       "rank": 52,
+      "title": "Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding",
+      "title_zh": "通过最优传输对齐和特征图嵌入实现可解释的多模态数据融合",
+      "url": "http://arxiv.org/abs/2612.11624v1",
+      "hot_value": null,
+      "summary_zh": "整合异质模态可通过结合互补信息改善预测，但特征维度不等和复杂依赖关系使构建信息丰富且可解释的表征变得复杂。我们提出最优传输特征图网络（OT-FGNet），这是一个可解释的多模态数据融合框架，用于从匹配受试者上测量的异质模态进行预测。该框架使用归一化特征级最优传输将非参考模态对齐到共同参考，使用XGBoost构建联合有向加权特征图，学习图嵌入特征表征，随后使用残差深度前馈网络进行预测。我们建立了对齐的凸组合和范围保持性质，并在均匀特征质量下建立了逐样本均值保持和凸函数下的收缩性，包括跨特征的方差收缩。基于传输的归因程序将对齐特征重要性映射回原始变量，同时保持每个模态内的总重要性。在三个多组学癌症分类数据集上的实验表明，OT-FGNet相对于代表性现有方法具有整体预测优势。消融研究支持框架各组件的贡献，完整模型在所有三个数据集上在所评估的消融变体中实现了最高平均准确率。敏感性分析进一步支持使用",
+      "thumbnail": null,
+      "published_at": "2026-12-07T18:24:06Z",
+      "extra": {
+        "subsource": "arxiv",
+        "field": "cs.LG",
+        "doi": null,
+        "tier": "预印本",
+        "mode": "filter",
+        "description": "Integrating heterogeneous modalities can improve prediction by combining complementary information, but unequal feature dimensions and complex dependencies complicate the construction of informative and interpretable representations. We propose the Optimal Transport Feature Graph Network (OT-FGNet), an interpretable multimodal data fusion framework for prediction from heterogeneous modalities measured on matched subjects. The framework uses normalized feature-level optimal transport to align non-reference modalities to a common reference, constructs a joint directed weighted feature graph using XGBoost, and learns a graph-embedded feature representation, followed by a residual deep feedforward network for prediction. We establish convex combination and range preservation properties of the alignment and, under uniform feature masses, sample-wise mean preservation and contraction under convex functions, including variance contraction across features. A transport-based attribution procedure maps aligned-feature importance back to the original variables while conserving total importance within each modality. Experiments on three multi-omics cancer classification datasets demonstrate the overall predictive advantages of OT-FGNet over representative existing methods. Ablation studies support the contributions of the framework components, with the complete model achieving the highest mean accuracy among the evaluated ablation variants across all three datasets. Sensitivity analyses further support the use of absolute cosine cost and moderate entropy regularization. OT-FGNet connects mathematically characterized feature alignment, supervised graph learning, deep neural prediction, and interpretation in the original feature spaces.",
+        "identifier": "2612.11624",
+        "dedupe_key": "arxiv:2612.11624",
+        "topic_hit": [
+          "生物信息"
+        ],
+        "priority_rank": 2,
+        "keyword_hit": []
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "4487aeeb3f25",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 53,
+      "title": "AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation",
+      "title_zh": "AlphaGenome 2可预测神经退行性疾病风险位点等位基因调控效应的方向，但很少预测其存在：一项预先设定的评估",
+      "url": "https://doi.org/10.64898/2026.12.03.771044",
+      "hot_value": null,
+      "summary_zh": "序列到功能模型被用于在全基因组关联研究（GWAS）位点提名因果变异，但其在神经退行性疾病风险位点的性能尚未对照预先设定的标准进行测试。从帕金森病、阿尔茨海默病及相关痴呆症和路易体痴呆的精细定位可信集出发，我们分五个阶段评估AlphaGenome 2，每个阶段在查询模型前冻结计划。在皮层细胞类型中，可信集变异未被预测为比全基因组匹配的无效变异更具破坏性（最小q = 0.38），尽管阳性对照BIN1 rs6733839在小胶质细胞中被回收。以黑质单核图谱为条件，模型在多巴胺能神经元中提名了路易体痴呆SNCA 5'信号（z = 5.39），但该信号未通过连锁不平衡区块无效、测序深度匹配或已发表等位基因数据的检验。针对阿尔茨海默病和进行性核上性麻痹位点的大规模并行报告基因检测（MPRA），预测的可及性效应在位点内将等位基因偏斜变异与无效变异区分开（AUROC 0.59），但95%的比较来自MAPT",
+      "thumbnail": null,
+      "published_at": "2026-12-04",
+      "extra": {
+        "subsource": "biorxiv",
+        "field": "genomics",
+        "doi": "10.64898/2026.12.03.771044",
+        "tier": "预印本",
+        "mode": "all",
+        "description": "Sequence-to-function models are used to nominate causal variants at genome-wide association study (GWAS) loci, but their performance at neurodegenerative risk loci has not been tested against pre-specified criteria. From fine-mapped credible sets for Parkinson's disease, Alzheimer's disease and related dementias, and dementia with Lewy bodies, we evaluated AlphaGenome 2 in five stages, each with a plan frozen before querying the model. Credible-set variants were not predicted to be more disruptive than genome-wide matched null variants in cortical cell types (minimum q = 0.38), although the positive control, BIN1 rs6733839, was recovered in microglia. Conditioning the model on substantia nigra single-nucleus profiles nominated a dementia with Lewy bodies SNCA 5' signal in dopaminergic neurons (z = 5.39), but it did not survive a linkage-disequilibrium block null, read-depth matching or published allelic data. Against massively parallel reporter assays (MPRA) of Alzheimer's disease and progressive supranuclear palsy loci, predicted accessibility effects separated allele-skewed from null variants within loci (AUROC 0.59), but 95% of comparisons came from the MAPT locus; excluding that locus and the MHC, it was 0.54 (P = 0.13). The direction of strong predictions was more reliable. Top-quartile predictions matched the measured direction for 76% of skewed variants in HEK293T cells, and for 68% in a pre-specified replication in an independent MAPT MPRA in iPSC-derived neurons (P = 0.006). Two further HEK293 assays showed no signal. AlphaGenome 2 is more useful for predicting which allele raises regulatory activity at high-scoring variants than for ranking all variants in a risk locus.",
+        "dedupe_key": "doi:10.64898/2026.12.03.771044",
+        "topic_hit": [
+          "生物信息"
+        ],
+        "priority_rank": 2,
+        "keyword_hit": []
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "78d975e0a92b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "source": "papers",
+      "rank": 54,
       "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
       "title_zh": "在Agent驱动的生物信息学中让科学决策显式化",
       "url": "http://arxiv.org/abs/2612.03627v1",
@@ -2763,9 +2868,9 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 4,
+      "days_on_board": 5,
       "is_new": false,
-      "rank_delta": -3,
+      "rank_delta": -2,
       "cluster_id": "debcdf20ffca",
       "cluster_size": 1,
       "rank_history": [
@@ -2784,70 +2889,21 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 52
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 54
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 53,
-      "title": "Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry",
-      "title_zh": "跨面板预训练在标记异质性下能否迁移？临床流式细胞术中的大规模实证研究",
-      "url": "http://arxiv.org/abs/2612.01058v1",
-      "hot_value": null,
-      "summary_zh": "流式细胞术是单细胞免疫分析的主要测定方法，然而跨研究建模仍未充分探索。挑战是双重的：研究测量不同的标记面板，导致特征空间不一致，而批次效应即使在共享标记上也会移动信号，使得迁移比输入空间稳定的视觉或语言领域更困难。我们进行大规模实证研究，在来自112项公共研究的89,324个样本上预训练编码器，涵盖525个不同标记面板。我们以冻结方式评估它——将表示质量与任务特定适应隔离，在面板重叠条件分类下的五个临床任务上，包括三个面板零样本任务（其标记面板在预训练期间未见）和一个无预期判别信号的阴性对照。我们进一步表征跨缩放轴的迁移，并探测测试时标记移除的鲁棒性。尽管异质性破坏直接迁移，冻结编码器在5个任务中的4个上匹配或超过分布内专家编码器，包括所有三个新面板任务，并在阴性对照上表现如预期。缩放分析揭示编码器容量和随机语料子采样均饱和，表示在标记减少下优雅退化。这些结果表明预训练编码器可以作为临床细",
-      "thumbnail": null,
-      "published_at": "2026-12-01T06:08:51Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "cs.LG",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "filter",
-        "description": "Flow cytometry is the primary assay for single-cell immune profiling, yet cross-study modelling remains under-explored. The challenge is two-fold: Studies measure different marker panels, inducing feature-space inconsistency, while batch effects shift signals even on shared markers, making transfer harder than in vision or language where input spaces are stable. We conduct a large-scale empirical study, pretraining an encoder on 89,324 samples from 112 public studies spanning 525 distinct marker panels. We evaluate it frozen --- isolating representation quality from task-specific adaptation, on five clinical tasks under a taxonomy of panel-overlap conditions, including three panel-zero-shot tasks whose marker panels were unseen during pretraining, and one negative control with no expected discriminative signal. We further characterise transfer across scaling axes and probe robustness to marker removal at test time. Despite heterogeneity that disrupts direct transfer, the frozen encoder matches or exceeds in-distribution specialist encoders on 4 of 5 tasks, including all three novel-panel tasks, and behaves as expected on the negative control. Scaling analyses reveal saturation in both encoder capacity and random corpus subsampling, and representations degrade gracefully under marker reduction. These results suggest a pretrained encoder can serve as a general-purpose feature extractor for clinical cytometry data, without task-specific retraining. Code, corpus information and model weights are available at https://doi.org/10.5281/zenodo.23787478 .",
-        "identifier": "2612.01058",
-        "dedupe_key": "arxiv:2612.01058",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": []
-      },
-      "days_on_board": 5,
-      "is_new": false,
-      "rank_delta": -2,
-      "cluster_id": "ff6c9ff9bb41",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-03T00:41:28.602922+00:00",
-          "rank": 53
-        },
-        {
-          "run_at": "2026-12-04T03:19:13.667593+00:00",
-          "rank": 52
-        },
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 49
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 51
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 53
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 54,
+      "rank": 55,
       "title": "Adaptive BML",
       "title_zh": "自适应BML",
-      "url": "http://arxiv.org/abs/2611.41096v1",
+      "url": "http://arxiv.org/abs/2611.41096v2",
       "hot_value": null,
-      "summary_zh": "模式与文本之间的最大精确匹配（MEM）在生物信息学中广泛使用，对于读段分类等任务，知道每个读段的少数最长MEM就足够了。Boyer--Moore--Li（BML）在忽略大部分模式的情况下找到所有长度至少为给定阈值$L$的MEM，基于$k$-mer的断点（KeBaB）让BML忽略更多，但两者都需要预先选择$L$。我们描述自适应BML（ABML），它改为给定参数$τ$，在运行时提高$L$并返回$τ$个最长MEM。ABML与KeBaB及其提出的早停规则自然结合，后者此前未实现。ABML很简单：我们的实现是对Li的{\\tt ropebwt3}的小补丁。在大约580,000条Oxford Nanopore读段和约5,900个细菌基因组的索引上，使用KeBaB和ABML找到每个读段的5个最长MEM，在旧台式机单线程上耗时11分钟，而使用BML找到所有长度至少为40的MEM耗时1.9小时，使用前向-后向",
+      "summary_zh": "模式与文本之间的最大精确匹配（MEM）在生物信息学中被广泛使用，对于读段分类等任务，知道每个读段最长的几个MEM可能就足够了。Boyer-Moore-Li（BML）在忽略大部分模式的情况下找到所有长度至少为给定阈值L的MEM，基于k-mer的断裂（KeBaB）让BML忽略更多，但两者都需要预先选择L。我们描述自适应BML（ABML），它改为给定参数tau，在运行时提高L并返回tau个最长MEM。ABML与KeBaB及其提出的提前停止规则自然结合。ABML很简单：我们的实现是对Li的ropebwt3的一个小补丁。我们还展示了如何从读段的小随机样本中选择KeBaB的阈值，并在搜索整个读段之前使用第二个更低的阈值。在约580,000条Oxford Nanopore读段和约5,900个细菌基因组的索引上，以这种方式找到每个读段的最长MEM在一台旧台式机单线程上耗时3.3分钟，找到5个最长MEM耗时",
       "thumbnail": null,
       "published_at": "2026-11-30T12:53:06Z",
       "extra": {
@@ -2856,7 +2912,7 @@
         "doi": null,
         "tier": "预印本",
         "mode": "all",
-        "description": "Maximal exact matches (MEMs) between a pattern and a text are widely used in bioinformatics, and for tasks such as classifying reads it can be enough to know the few longest MEMs of each read. Boyer--Moore--Li (BML) finds all the MEMs of length at least a given threshold $L$ while ignoring much of the pattern, and $k$-mer based breaking (KeBaB) lets BML ignore even more, but both need $L$ to be chosen in advance. We describe adaptive BML (ABML), which is given a parameter $τ$ instead, raises $L$ as it runs and returns $τ$ longest MEMs. ABML combines naturally with KeBaB and the early-stopping rule proposed with it, which had not been implemented. ABML is simple: our implementation is a small patch to Li's {\\tt ropebwt3}. On about 580,000 Oxford Nanopore reads and an index of about 5,900 bacterial genomes, finding 5 longest MEMs of each read with KeBaB and ABML took 11 minutes on one thread of an old desktop, against 1.9 hours for finding all the MEMs of length at least 40 with BML and 8.0 hours with forward--backward.",
+        "description": "Maximal exact matches (MEMs) between a pattern and a text are widely used in bioinformatics, and for tasks such as classifying reads it can be enough to know the few longest MEMs of each read. Boyer-Moore-Li (BML) finds all the MEMs of length at least a given threshold L while ignoring much of the pattern, and k-mer based breaking (KeBaB) lets BML ignore even more, but both need L to be chosen in advance. We describe adaptive BML (ABML), which is given a parameter tau instead, raises L as it runs and returns tau longest MEMs. ABML combines naturally with KeBaB and the early-stopping rule proposed with it. ABML is simple: our implementation is a small patch to Li's ropebwt3. We also show how to choose KeBaB's threshold from a small random sample of the reads, with a second, lower threshold before we search a whole read. On about 580,000 Oxford Nanopore reads and an index of about 5,900 bacterial genomes, finding the longest MEM of each read this way took 3.3 minutes on one thread of an old desktop, and finding 5 longest MEMs took 6.8 minutes, against 1.9 hours for finding all the MEMs of length at least 40 with BML and 8.0 hours with forward-backward.",
         "identifier": "2611.41096",
         "dedupe_key": "arxiv:2611.41096",
         "topic_hit": [
@@ -2865,41 +2921,21 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
-      "is_new": false,
-      "rank_delta": -2,
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
       "cluster_id": "838724f03249",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 51
-        },
-        {
-          "run_at": "2026-12-03T00:41:28.602922+00:00",
-          "rank": 54
-        },
-        {
-          "run_at": "2026-12-04T03:19:13.667593+00:00",
-          "rank": 53
-        },
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 50
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 52
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 54
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 55
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 55,
+      "rank": 56,
       "title": "Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics",
       "title_zh": "空间转录组学中空间异质因果结构的贝叶斯学习",
       "url": "http://arxiv.org/abs/2611.33094v1",
@@ -2922,16 +2958,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 5,
+      "days_on_board": 6,
       "is_new": false,
-      "rank_delta": -2,
+      "rank_delta": -1,
       "cluster_id": "5ac5b3de7294",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 53
-        },
         {
           "run_at": "2026-12-03T00:41:28.602922+00:00",
           "rank": 57
@@ -2951,99 +2983,47 @@
         {
           "run_at": "2026-12-07T11:45:52.809768+00:00",
           "rank": 55
+        },
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 56
         }
       ]
     },
     {
       "source": "papers",
-      "rank": 56,
-      "title": "SCOPE: Single-Cell Omics Prediction from Histology via RNA-Protein Prior Enhancement",
-      "title_zh": "SCOPE：通过RNA-蛋白质先验增强从组织学预测单细胞组学。",
-      "url": "http://arxiv.org/abs/2611.24104v1",
+      "rank": 57,
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "title_zh": "EVATalk：基于经验变分自编码器的高精度、多样化语音驱动3D面部动画合成",
+      "url": "http://arxiv.org/abs/2612.11716v1",
       "hot_value": null,
-      "summary_zh": "从常规H&E图像预测细胞的RNA和蛋白质含量可将空间分子谱分析扩展到现有切片档案。然而，H&E-空间蛋白质组学和H&E-空间转录组学配对数据集均受可用标记物数量和高质量、细胞分辨数据不足的限制。我们提出SCOPE（通过RNA-蛋白质先验增强的单细胞组学预测），一个统一框架，利用RNA和蛋白质之间的生物学互补信息来解决单组学监督可用性有限的问题。我们的关键见解是，尽管RNA和蛋白质代表不同的分子模态，但它们的生物学关系提供了有价值的共享知识，可有益于单组学预测任务。为此，SCOPE引入生物学信息生物标志物先验以增强共享基因水平表示，通过基因-蛋白质对应和分子关联实现跨RNA和蛋白质模态的知识转移。通过利用这些互补关系，SCOPE使两个预测任务都能受益于富含跨组学生物学知识的共享骨干。此外，其生物标志物相关性设计便于预测未见标记物，将空间分辨分子谱分析扩展到直接监督目标之外。在涵盖16个器官的",
+      "summary_zh": "语音驱动的3D面部动画是一个一对多问题。语音在很大程度上决定唇部运动，而上部面部表情和头部姿态自由变化。确定性方法无法建模这种一对多映射。生成方法可以，但它们在唇部准确性与样本多样性之间、延迟与动画质量之间进行权衡。我们提出EVATalk，它基于经验变分自编码器（EVA），从学习到的、以音频为条件的先验中自回归采样连续运动潜变量。我们发现部分潜变量在很大程度上特定于头部、上部面部或唇部运动。以各自温度采样这些组（我们称之为潜变量知情采样）可在不损害唇部准确性的情况下增加多样性。实验表明，EVATalk在相似多样性下将唇部顶点误差较DiffPoseTalk降低20%，较ARTalk降低4%，同时生成1.8倍的表情多样性和2.7倍的头部姿态多样性。我们的流式变体EVATalk-RT将延迟较ARTalk降低12倍，代价是唇部顶点误差高5%。",
       "thumbnail": null,
-      "published_at": "2026-11-18T09:24:45Z",
+      "published_at": "2026-12-07T18:59:56Z",
       "extra": {
         "subsource": "arxiv",
         "field": "cs.CV",
         "doi": null,
         "tier": "预印本",
         "mode": "filter",
-        "description": "Predicting the RNA and protein content of cells from routine H&E images could extend spatial molecular profiling to existing slide archives. However, both H&E-spatial proteomics and H&E-spatial transcriptomics paired datasets are limited by the number of available markers and the insufficient availability of high-quality, cell-resolved data. We present SCOPE (Single-Cell Omics Prediction via RNA-protein prior Enhancement), a unified framework that leverages biologically complementary information between RNA and proteins to address the limited availability of single-omics supervision. Our key insight is that, although RNA and proteins represent distinct molecular modalities, their biological relationships provide valuable shared knowledge that can benefit single-omics prediction tasks. To this end, SCOPE introduces biologically informed biomarker priors to enhance shared gene-level representations, enabling knowledge transfer across RNA and protein modalities through gene-protein correspondence and molecular associations. By exploiting these complementary relationships, SCOPE enables both prediction tasks to benefit from a shared backbone enriched with cross-omics biological knowledge. Furthermore, its biomarker correlation design facilitates the prediction of unseen markers, extending spatially resolved molecular profiling beyond directly supervised targets. Across test datasets spanning 16 organs, SCOPE improves the average RNA Pearson correlation over the strongest baseline by 8.8%. On two external protein cohorts, it improves the average Pearson correlation over the strongest baseline by 9.7% for seen markers and 11.9% for unseen markers.",
-        "identifier": "2611.24104",
-        "dedupe_key": "arxiv:2611.24104",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": []
-      },
-      "days_on_board": 5,
-      "is_new": false,
-      "rank_delta": -2,
-      "cluster_id": "cb2a278c3058",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-01T19:32:34.408523+00:00",
-          "rank": 54
-        },
-        {
-          "run_at": "2026-12-03T00:41:28.602922+00:00",
-          "rank": 58
-        },
-        {
-          "run_at": "2026-12-04T03:19:13.667593+00:00",
-          "rank": 56
-        },
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 52
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 54
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 56
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 57,
-      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
-      "title_zh": "Shoal：单GPU上每秒数百个对接配体",
-      "url": "http://arxiv.org/abs/2612.07960v1",
-      "hot_value": null,
-      "summary_zh": "分子对接预测小分子如何与蛋白质结合，帮助优先选择化合物进行实验测试。在超大型虚拟筛选中，该计算在数十亿化合物中重复，使计算时间和成本成为主要限制。图形处理单元（GPU）加速提高了对接吞吐量，但维持许多同时搜索所需的内存可能限制硬件的有效利用。在此我们介绍Shoal，一个具有OpenCL和CUDA后端的Python对接引擎，结合快速姿态探索和低GPU内存使用。协作GPU线程使用自适应基于梯度的优化器精炼每个候选姿态，默认使用Vina评分函数。有前景的、几何上不同的姿态为后续搜索轮次提供种子，而可重用受体相互作用图和小型活性配体批次限制GPU内存使用。在102个DUD-E靶标上，Shoal显示出与Uni-Dock detailed相似的早期富集均值，在CASF-2016和Astex上具有可比的最佳姿态恢复。在单独的筛选基准中，针对吞吐量优化的配置在三种GPU模型上处理的配体每秒比Uni-Doc",
-      "thumbnail": null,
-      "published_at": "2026-12-04T18:51:28Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "q-bio.BM",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "all",
-        "description": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput, but the memory required to sustain many simultaneous searches can limit efficient use of the hardware. Here we introduce Shoal, a Python docking engine with OpenCL and CUDA backends that combines rapid pose exploration with low GPU memory use. Cooperating GPU threads refine each candidate pose with an adaptive gradient-based optimizer, using the Vina scoring function by default. Promising, geometrically distinct poses seed subsequent search rounds, while reusable receptor interaction maps and small active ligand batches limit GPU memory use. Across 102 DUD-E targets, Shoal showed mean early enrichment similar to Uni-Dock detailed, with comparable top-ranked pose recovery on CASF-2016 and Astex. In separate screening benchmarks, configurations optimized for throughput processed 5.3 to 10.1 times as many ligands per second as Uni-Dock fast, the fastest baseline at the tested settings, across three GPU models. On a single NVIDIA RTX 4090, the CUDA backend reached 463 ligands per second. Shoal also supports flexible docking by jointly optimizing ligand poses and selected receptor side chains, improving Vina-score optimization relative to QuickVina in the tested Abl1 and CDK2 systems at high receptor flexibility. Together, these results show how coordinated search and GPU execution can reduce the computational resources required for docking, creating opportunities to screen larger compound libraries and explore additional receptor conformations within a fixed computational budget.",
-        "identifier": "2612.07960",
-        "dedupe_key": "arxiv:2612.07960",
+        "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
+        "identifier": "2612.11716",
+        "dedupe_key": "arxiv:2612.11716",
         "topic_hit": [],
         "priority_rank": 999,
         "keyword_hit": [
-          "benchmark"
+          "autoencoder",
+          "variational"
         ]
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "2f49fe5cbe11",
+      "cluster_id": "9956d7034397",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 57
         }
       ]
@@ -3051,22 +3031,21 @@
     {
       "source": "papers",
       "rank": 58,
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-      "title_zh": "UnderPar：用于精益证明优化的预算上限LLM代理框架",
-      "url": "http://arxiv.org/abs/2612.07926v1",
+      "title": "WITHDRAWN: Svirlpool: Multi-sample structural variant calling for Oxford Nanopore sequencing data using local read consensus assembly",
+      "title_zh": "已撤回：Svirlpool：利用局部读段共识组装对Oxford Nanopore测序数据进行多样本结构变异检测",
+      "url": "https://doi.org/10.1101/2025.11.03.686231",
       "hot_value": null,
-      "summary_zh": "我们介绍UnderPar，我们参加Lean Refactor Arena闭源赛道的作品。它在每个问题3美元模型预算（OpenRouter标价）下，缩短Lean 4证明并降低其精化成本，同时保留其陈述。三个使用Claude Opus 5.5的代理提出补丁。补丁必须在每个列出的工具链上编译并提高本地分数。该框架基于三个想法。第一，增量对话：在缓存对话中，后续轮次仅附加新信息。在相同47个问题的两次连续运行中，使用增量对话的运行每次调用使用多24%的输入令牌，但平均输入成本低约10%。按标准费率计费的未缓存输入从每次调用5,793令牌降至175令牌。第二，基于规则的搜索不调用模型：八类文本编辑，每类仅在Lean接受且分数上升时保留，在首次模型调用前将47个问题的平均分数从33.2提升至39.8。第三，我们使用跨六个语料库（Strata、PhysLib、CSLib、ArkLib、LeanPool和",
+      "summary_zh": "作者已撤回本手稿以修订基准测试方法，因为所评估的结构变异检测工具之一被应用于不支持的测序平台。因此，作者不希望本工作被引用为该项目的参考。如有任何问题，请联系通讯作者。",
       "thumbnail": null,
-      "published_at": "2026-12-04T18:31:24Z",
+      "published_at": "2026-12-04",
       "extra": {
-        "subsource": "arxiv",
-        "field": "cs.AI",
-        "doi": null,
+        "subsource": "biorxiv",
+        "field": "bioinformatics",
+        "doi": "10.1101/2025.11.03.686231",
         "tier": "预印本",
-        "mode": "filter",
-        "description": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
-        "identifier": "2612.07926",
-        "dedupe_key": "arxiv:2612.07926",
+        "mode": "all",
+        "description": "The authors have withdrawn this manuscript to revise the benchmarking methodology, as one of the evaluated structural variant callers was applied to an unsupported sequencing platform. Therefore, the authors do not wish this work to be cited as reference for the project. If you have any questions, please contact the corresponding author.",
+        "dedupe_key": "doi:10.1101/2025.11.03.686231",
         "topic_hit": [],
         "priority_rank": 999,
         "keyword_hit": [
@@ -3076,11 +3055,11 @@
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "cfed7379abfa",
+      "cluster_id": "4676e016e97b",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 58
         }
       ]
@@ -3088,36 +3067,33 @@
     {
       "source": "papers",
       "rank": 59,
-      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-      "title_zh": "稀疏自编码器特征因果影响活性位点token预测",
-      "url": "http://arxiv.org/abs/2612.07896v1",
+      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
+      "title_zh": "跨研究单细胞扰动预测中的测量分配与迁移极限",
+      "url": "https://doi.org/10.64898/2026.12.03.771076",
       "hot_value": null,
-      "summary_zh": "蛋白质语言模型（PLMs）编码丰富的功能信息，但这些信息在内部如何组织、特定特征是否因果驱动预测仍不清楚。我们使用逐层探测、稀疏自编码器（SAEs）和因果干预研究ESM-2中的酶功能表征。功能信息在中间层而非最终层达到峰值，表明层选择对下游功能预测很重要。在该层训练的TopK SAE恢复了强烈定位于注释活性位点的EC特异性特征，在97.1%的情况下活性位点残基排名在特征激活的前5%。消融这些特征选择性降低活性位点预测，而匹配的随机对照显示无 comparable 效应。这些结果确定了功能信息在ESM-2中最易访问的位置以及哪些稀疏特征因果参与其预测。",
+      "summary_zh": "在新细胞环境中或对未测量靶标预测对遗传扰动的转录反应是虚拟细胞建模的核心。在此，我们分析了来自独立研究的协调单细胞Perturb-seq筛选，采用研究家族留出（Context-OOD）、全局靶标留出（Target-OOD）及其组合（Double-OOD），以确定从现有测量中迁移什么以及额外测量在何处改善预测。在留出的研究家族中，已测量同靶标反应的源缩放均值提供了强基线，学习模型未能一致超越。在X-Atlas中，有限细胞采样估计占测量反应能量的64%，我们测试的未扰动细胞特征无法可靠预测每个查询环境中所需的反应尺度。在每个靶标32个参考细胞时，将测量分布在四个供体环境中比集中在一个环境中改善了反应准确性和靶标区分。在X-Atlas中，在每个查询环境中以32个细胞分析八个局部锚定扰动，恢复了通过对留出反应拟合单一尺度可获得的供体均值以上增益的78%。在Double-OOD中，将4,096个细胞",
       "thumbnail": null,
-      "published_at": "2026-12-04T18:02:32Z",
+      "published_at": "2026-12-04",
       "extra": {
-        "subsource": "arxiv",
-        "field": "cs.LG",
-        "doi": null,
+        "subsource": "biorxiv",
+        "field": "bioinformatics",
+        "doi": "10.64898/2026.12.03.771076",
         "tier": "预印本",
-        "mode": "filter",
-        "description": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparable effect. These results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions.",
-        "identifier": "2612.07896",
-        "dedupe_key": "arxiv:2612.07896",
+        "mode": "all",
+        "description": "Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target holdout (Target-OOD) and their combination (Double-OOD) to determine what transfers from existing measurements and where additional measurements improve prediction. Across held-out study families, a source-scaled mean of measured same-target responses provided a strong baseline that learned models did not consistently outperform. In X-Atlas, finite-cell sampling accounted for an estimated 64% of measured response energy, and the unperturbed-cell features we tested did not reliably predict the response scale required in each query context. At 32 reference cells per target, distributing measurements across four donor contexts improved both response accuracy and target discrimination relative to concentrating them in one. In X-Atlas, profiling eight local anchor perturbations at 32 cells each in every query context recovered 78% of the gain over the donor mean attainable by fitting a single scale to the held-out responses. In Double-OOD, allocating 4,096 cells to local anchors yielded higher response accuracy but slightly lower target discrimination than profiling the evaluation targets in reference contexts. In Target-OOD, gains from prior-informed models were concentrated among targets with reproducible responses, and the model that performed best on the development panel did not outperform a zero-response baseline on 7,323 out-of-panel targets from the same K562 genome-wide screen. The value of additional measurements therefore depends on existing perturbation evidence and on whether the goal is response accuracy or target discrimination.",
+        "dedupe_key": "doi:10.64898/2026.12.03.771076",
         "topic_hit": [],
         "priority_rank": 999,
-        "keyword_hit": [
-          "autoencoder"
-        ]
+        "keyword_hit": []
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "5e5e94bf8495",
+      "cluster_id": "e23f143aa891",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 59
         }
       ]
@@ -3125,876 +3101,274 @@
     {
       "source": "papers",
       "rank": 60,
-      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-      "title_zh": "上下文感知生成插补用于缺失模态场景下的鲁棒多模态学习",
-      "url": "http://arxiv.org/abs/2612.07894v1",
+      "title": "Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome",
+      "title_zh": "腺嘌呤不足以充当核糖体中tRNA反密码子第一位",
+      "url": "https://doi.org/10.64898/2026.12.01.770650",
       "hot_value": null,
-      "summary_zh": "多模态模型常因采集成本、隐私约束或传感器故障而缺失数据模态，导致严重性能下降。基于共享表征或专家路由的现有方法在模态特定信息缺失时表现不佳。当某模态未被观测时，目标表征不可唯一识别，使朴素潜在预测易产生退化或崩溃解。我们提出跨模态嵌入预测与对齐（CEPA），一个通过任务驱动潜在表征插补而非原始输入合成来解决缺失模态的框架。CEPA采用数据驱动掩码模式的掩码表征学习和上下文条件分布对齐目标，稳定潜在预测并缓解表征崩溃。我们在MIMIC多模态基准上评估CEPA，涵盖EHR时间序列、胸部X光和放射学报告，在受控缺失模态模式下跨三个临床预测任务，并在CMU-MOSEI情感基准上评估。CEPA达到与先前缺失模态方法相当或更好的性能，消融确认自适应掩码和上下文条件对齐的贡献。代码见https://github.com/jungwon-choi/CEPA。",
+      "summary_zh": "密码子解码是翻译中严格定义的过程，在核糖体中用适配器tRNA解码mRNA信息。然而，在这一严格过程中，摆动碱基配对带来了一定程度的模糊性。为阐明tRNA第34位（反密码子第一位）肌苷的摆动使用，我们研究了酿酒酵母核糖体中功能性tRNA各tRNA的肌苷比例程度。几乎所有tRNA第34位腺嘌呤都被编辑为肌苷，没有腺嘌呤被用于tRNA第34位。该位置的腺嘌呤均为肌苷-tRNA前体。在逆转录分析过程中，还感知到几种甲基化修饰。基于结果和大量汇编研究的本质，我们讨论了解码的分子机制以更新我们的理解。一种肌苷-腺嘌呤配对的不规则使用可能是出于调控原因的残留。",
       "thumbnail": null,
-      "published_at": "2026-12-04T18:01:50Z",
+      "published_at": "2026-12-04",
       "extra": {
-        "subsource": "arxiv",
-        "field": "cs.LG",
-        "doi": null,
+        "subsource": "biorxiv",
+        "field": "molecular biology",
+        "doi": "10.64898/2026.12.01.770650",
         "tier": "预印本",
-        "mode": "filter",
-        "description": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis. CEPA employs masked representation learning with data-driven masking patterns and a context-conditional distribution alignment objective that stabilizes latent prediction and mitigates representation collapse. We evaluate CEPA on the MIMIC multimodal benchmark spanning EHR time-series, chest X-rays, and radiology reports, across three clinical prediction tasks under controlled missing-modality patterns, and on the CMU-MOSEI sentiment benchmark. CEPA achieves comparable or better performance than prior missing-modality methods, with ablations confirming the contribution of adaptive masking and context-conditional alignment. Code is available at https://github.com/jungwon-choi/CEPA.",
-        "identifier": "2612.07894",
-        "dedupe_key": "arxiv:2612.07894",
+        "mode": "all",
+        "description": "Codon decoding is a strictly defined process in translation to decode mRNA information with adaptor tRNAs in the ribosome. However, in the strict process, wobble base pairs entail a degree of ambiguity. To clarify the wobble usage regarding to inosine at position 34 of tRNAs, first base of anticodons, extent of inosine ratio of each tRNAs are studied for functional tRNAs from the ribosome in S. cerevisiae. Almost all position 34 adenines of tRNAs were edited to inosines, and no adenine was utilized at position 34 of tRNAs. Adenines in the position are all inosine-tRNA precursors. In the analysis process of reverse transcription, several methylation modifications were also sensed. Based on the results and the essences of a lot of compiled studies, molecular mechanism of decoding is discussed to renew our understanding. Rather irregular use of one inosine-adenine pairing might be a remnant for regulatory reason.",
+        "dedupe_key": "doi:10.64898/2026.12.01.770650",
         "topic_hit": [],
         "priority_rank": 999,
-        "keyword_hit": [
-          "representation learning",
-          "benchmark"
-        ]
+        "keyword_hit": []
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "797e8678e2b3",
+      "cluster_id": "1054a0fff544",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 60
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 31,
-      "title": "Versatile antibody defangs two types of snake-venom toxins",
-      "title_zh": "多功能抗体解除两种蛇毒毒素武装",
-      "url": "https://www.nature.com/articles/d41586-026-03901-7",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月7日；doi:10.1038/d41586-026-03901-7 免疫分子保护小鼠免受某些眼镜蛇和曼巴蛇产生的致命化合物。",
-      "thumbnail": null,
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03901-7"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "e59e62fe506a",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 31
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 32,
-      "title": "Will vibe-coded software help your research?",
-      "title_zh": "氛围编码软件能帮助你的研究吗？",
-      "url": "https://www.nature.com/articles/d41586-026-03814-5",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月7日；doi:10.1038/d41586-026-03814-5 科学家正在使用大型语言模型创建开源软件程序，包括现有商业工具的免费版本。",
-      "thumbnail": null,
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03814-5"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "eb8c8c361535",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 32
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 33,
-      "title": "How secret work by female programmers laid the foundations for computing",
-      "title_zh": "女性程序员的秘密工作如何奠定计算基础",
-      "url": "https://www.nature.com/articles/d41586-026-03963-7",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月7日；doi:10.1038/d41586-026-03963-7 美国国家安全局女性的故事引发了对当今谁控制技术的质疑。",
-      "thumbnail": null,
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7 Stories of women at the US National Security Agency raise questions about who controls technology today.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03963-7"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "ad7e8e417998",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 33
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 34,
-      "title": "Cancer vaccines: how to achieve access for all",
-      "title_zh": "癌症疫苗：如何实现人人可及",
-      "url": "https://www.nature.com/articles/d41586-026-03966-4",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月7日；doi:10.1038/d41586-026-03966-4 个性化黑色素瘤疫苗的惊人结果可能标志着癌症医学的新时代。但癌症疫苗必须以不同方式开发、制造和测试，才能惠及所有可能受益的人。",
-      "thumbnail": null,
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03966-4"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "45e59b4aa6f8",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 34
         }
       ]
     },
     {
       "source": "feed",
       "rank": 47,
-      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "title_zh": "OpenAI称另一数学突破，庞加莱猜想被AI攻克",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "title": "AI agents for biology",
+      "title_zh": "生物学AI智能体",
+      "url": "https://www.nature.com/articles/s41592-026-03418-x",
       "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月5日；doi:10.1038/d41586-026-03994-0 OpenAI称AI模型推翻拓扑学中长期存在的猜想，若结果验证将终结百年传奇。",
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03418-x AI智能体利用大语言模型和科学工具帮助生物学家进行计算分析、文献综述和发现新的生物学见解。",
       "thumbnail": null,
-      "published_at": "2026-12-05T00:00:00+00:00",
+      "published_at": "2026-12-07T00:00:00+00:00",
       "extra": {
-        "feed_name": "Nature",
+        "feed_name": "Nature Methods",
         "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
+        "route": "https://www.nature.com/nmeth.rss",
         "translate": true,
-        "description": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03994-0"
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03418-x AI agents use large language models and scientific tools to help biologists conduct computational analysis, perform literature reviews and discover new biological insights.",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03418-x"
       },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": -13,
-      "cluster_id": "48c1ca262944",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "253167718b9f",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 34
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 47
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 48,
+      "title": "How to cope with teasing for being too nerdy",
+      "title_zh": "如何应对因过于书呆子气而被取笑",
+      "url": "https://www.nature.com/articles/s41592-026-03324-2",
+      "hot_value": null,
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03324-2 来自高中和大学Brain Bee获胜者的建议和技巧。",
+      "thumbnail": null,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "feed_name": "Nature Methods",
+        "tab": "papers",
+        "route": "https://www.nature.com/nmeth.rss",
+        "translate": true,
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03324-2 Suggestions and tips from Brain Bee winners in high school and college.",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03324-2"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "ecc32bdcacff",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 49,
+      "title": "Deep learning charts the excitation–inhibition balance of the brain throughout the lifespan",
+      "title_zh": "深度学习绘制大脑一生中的兴奋-抑制平衡",
+      "url": "https://www.nature.com/articles/s41592-026-03294-5",
+      "hot_value": null,
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03294-5 深度神经网络将大脑回路生物物理模型的参数估计加速50-100倍，使个体水平拟合在群体规模上变得实用。应用于年龄从4.5岁到98.4岁的12,005人，该方法揭示了皮层兴奋-抑制平衡如何",
+      "thumbnail": null,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "feed_name": "Nature Methods",
+        "tab": "papers",
+        "route": "https://www.nature.com/nmeth.rss",
+        "translate": true,
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03294-5 A deep neural network accelerates the parameter estimation of biophysical models of brain circuits by 50–100-fold, which makes individual-level fitting practical at population scale. Applied to 12,005 people who ranged in age from 4.5 to 98.4 years, the approach reveals how the cortical excitation–inhibition balance",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03294-5"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "500fe8d9ad39",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 50,
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "title_zh": "ToolUniverse：一个 democratizing AI科学家的开放平台",
+      "url": "https://www.nature.com/articles/s41592-026-03412-3",
+      "hot_value": null,
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03412-3 ToolUniverse：一个 democratizing AI科学家的开放平台",
+      "thumbnail": null,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "feed_name": "Nature Methods",
+        "tab": "papers",
+        "route": "https://www.nature.com/nmeth.rss",
+        "translate": true,
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03412-3 ToolUniverse: an open platform for democratizing AI scientists",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03412-3"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "160edf909986",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 51,
+      "title": "De novo design of RNA and nucleoprotein complexes",
+      "title_zh": "RNA和核蛋白复合物的从头设计",
+      "url": "https://www.nature.com/articles/s41592-026-03340-2",
+      "hot_value": null,
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03340-2 RFDpoly将从头设计从蛋白质扩展到核酸，能够在统一生成框架内设计新的RNA折叠和核蛋白复合物。",
+      "thumbnail": null,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "feed_name": "Nature Methods",
+        "tab": "papers",
+        "route": "https://www.nature.com/nmeth.rss",
+        "translate": true,
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03340-2 RFDpoly extends de novo design from proteins to nucleic acids, enabling the design of new RNA folds and nucleoprotein complexes within a unified generative framework.",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03340-2"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "3ebb146c3de1",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 52,
+      "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq",
+      "title_zh": "单细胞TAI-seq揭示独特染色质检查点调控外周T细胞克隆选择",
+      "url": "https://www.nature.com/articles/s41592-026-03386-2",
+      "hot_value": null,
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03386-2 TAI-seq同时分析转录组、可及染色质和全长免疫库，为外周T细胞克隆富集如何被调控提供了见解。",
+      "thumbnail": null,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "feed_name": "Nature Methods",
+        "tab": "papers",
+        "route": "https://www.nature.com/nmeth.rss",
+        "translate": true,
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03386-2 TAI-seq simultaneously profiles the transcriptome, accessible chromatin and full-length immune repertoire, providing insights into how peripheral T cell clonal enrichment is regulated.",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03386-2"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "a3973b19c3b8",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 52
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 53,
+      "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+      "title_zh": "利用NA-MPNN进行核酸序列设计和蛋白质-DNA特异性预测",
+      "url": "https://www.nature.com/articles/s41592-026-03313-5",
+      "hot_value": null,
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03313-5 NA-MPNN是一个深度学习模型，可设计与目标三维结构兼容的核酸序列并预测蛋白质-DNA结合特异性。",
+      "thumbnail": null,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "extra": {
+        "feed_name": "Nature Methods",
+        "tab": "papers",
+        "route": "https://www.nature.com/nmeth.rss",
+        "translate": true,
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03313-5 NA-MPNN is a deep learning model that designs nucleic acid sequences compatible with target three-dimensional structures and predicts protein–DNA binding specificity.",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03313-5"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "ae728f86bc6c",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
+          "rank": 53
         }
       ]
     },
     {
       "source": "feed",
       "rank": 54,
-      "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-      "title_zh": "作者更正：伪直接半导体中延迟的电子-空穴复合",
-      "url": "https://www.nature.com/articles/s41586-026-11503-6",
+      "title": "Directed evolution of an m 6 A eraser for site-selective epitranscriptome editing",
+      "title_zh": "m6A擦除器的定向进化用于位点选择性表观转录组编辑",
+      "url": "https://www.nature.com/articles/s41592-026-03365-7",
       "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/s41586-026-11503-6 作者更正：伪直接半导体中延迟的电子-空穴复合",
+      "summary_zh": "Nature Methods，在线发表：2026年12月7日；doi:10.1038/s41592-026-03365-7 本文介绍了一个基于荧光的定向进化平台，能够快速筛选具有增强活性的m6A去甲基化酶。使用该平台进化的m6A擦除器（FTO-818）与野生型FTO相比，催化效率提高13倍。",
       "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
+      "published_at": "2026-12-07T00:00:00+00:00",
       "extra": {
-        "feed_name": "Nature",
+        "feed_name": "Nature Methods",
         "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
+        "route": "https://www.nature.com/nmeth.rss",
         "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "dedupe_key": "https://www.nature.com/articles/s41586-026-11503-6"
+        "description": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03365-7 This article presents a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. An m6A eraser (FTO-818) evolved using this platform shows a 13-fold enhancement in catalytic efficiency compared with the wild-type FTO.",
+        "dedupe_key": "https://www.nature.com/articles/s41592-026-03365-7"
       },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "b27f112b25ba",
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "dc7ab38df2a9",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 42
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 43
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
+          "run_at": "2026-12-08T13:26:13.807707+00:00",
           "rank": 54
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 55,
-      "title": "What’s going on with AI and Internet encryption?",
-      "title_zh": "AI和互联网加密怎么了？",
-      "url": "https://www.nature.com/articles/d41586-026-03989-x",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03989-x 我们汇总了一周内出现的传言、一种量子密码破解算法，以及敦促向后量子密码学迁移的呼吁。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03989-x"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "9551d4924a9f",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 43
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 44
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 55
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 56,
-      "title": "A rare runaway pulsar hurtles away from home",
-      "title_zh": "一颗罕见的失控脉冲星飞速逃离家园",
-      "url": "https://www.nature.com/articles/d41586-026-03915-1",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03915-1 一颗超新星以如此高的速度推动该物体，以至于它逃离了其恒星栖息地——并获得了“Speedy”的绰号。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03915-1"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "141043dc3808",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 44
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 45
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 56
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 57,
-      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-      "title_zh": "“激动人心的时刻”：干细胞治疗心力衰竭显示出前景",
-      "url": "https://www.nature.com/articles/d41586-026-03930-2",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03930-2 为受损心脏开发工程组织的竞赛升温。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03930-2"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "7cf086a6888b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 45
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 46
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 57
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 58,
-      "title": "Why AI alone can’t end language inequality in science",
-      "title_zh": "为什么仅靠AI无法终结科学中的语言不平等",
-      "url": "https://www.nature.com/articles/d41586-026-03959-3",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03959-3 语言支持应被视为共享的科学基础设施，而不是只有负担得起的人才能享有的特权。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03959-3"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "22ca228ceef9",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 46
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 58
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 59,
-      "title": "What the world’s biggest AI research conference reveals about the future of the field",
-      "title_zh": "世界上最大的AI研究会议揭示了该领域的未来",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-02726-8 随着NeurIPS的发展，OpenAI和Anthropic等巨头正在改变前沿工作的分享方式。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-02726-8"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "cf4678926418",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 48
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 59
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 60,
-      "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
-      "title_zh": "“学术蝗虫”正涌向会议午餐桌。但他们在听讲座吗？",
-      "url": "https://www.nature.com/articles/d41586-026-03759-9",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03759-9 根据中国社交媒体趋势，甜味和咸味小吃可以帮助研究生在可能令人生畏的环境中感到自在。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03759-9"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "e2ba782c618b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 48
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 49
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 60
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 61,
-      "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
-      "title_zh": "超级厄尔尼诺正在达到顶峰——2027年的预测不祥",
-      "url": "https://www.nature.com/articles/d41586-026-03976-2",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03976-2 太平洋释放的热量正推动全球平均气温创下历史新高。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2 The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03976-2"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "b6f381dbc5da",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 49
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 50
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 61
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 62,
-      "title": "The suns of Jupiter",
-      "title_zh": "木星的太阳",
-      "url": "https://www.nature.com/articles/d41586-026-03526-w",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月4日；doi:10.1038/d41586-026-03526-w 气体压力。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure.",
-        "dedupe_key": "https://www.nature.com/articles/d41586-026-03526-w"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "7e910436aebb",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 50
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 51
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 62
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 63,
-      "title": "Closeup on somatic variation",
-      "title_zh": "体细胞变异的近距离观察",
-      "url": "https://www.nature.com/articles/s41592-026-03403-4",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03403-4 测序技术和计算方法的进步有望更完整地刻画人类基因组中的体细胞变异。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03403-4 Advances in sequencing technologies and computational methods hold promise for more complete profiling of somatic variants in human genomes.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03403-4"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "1daa1c081002",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 51
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 52
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 63
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 64,
-      "title": "Machine learning for ecology",
-      "title_zh": "生态学中的机器学习",
-      "url": "https://www.nature.com/articles/s41592-026-03399-x",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03399-x 机器学习方法可以帮助发现人类可能遗漏的生态模式，填补数据收集中的空白，并预测物种对栖息地变化的响应。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03399-x Machine learning methods can help find ecological patterns that humans might miss, fill in gaps in data collection, and predict species response to habitat change.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03399-x"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "8a43b42b20b4",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 52
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 53
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 64
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 65,
-      "title": "Linking omics with mechanics",
-      "title_zh": "将组学与力学联系起来",
-      "url": "https://www.nature.com/articles/s41592-026-03401-6",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03401-6 一波新方法将空间转录组学与细胞力学测量相结合。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03401-6 A wave of new methods combines spatial transcriptomics with cellular mechanics measurements.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03401-6"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "bfed30c61c1e",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 53
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 54
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 65
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 66,
-      "title": "Next-generation enzymes for genome engineering",
-      "title_zh": "用于基因组工程的新一代酶",
-      "url": "https://www.nature.com/articles/s41592-026-03397-z",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03397-z 新一代基因组工程酶正在扩大精准工程的规模，为 locus 尺度研究打开大门。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03397-z Next-generation genome engineering enzymes are increasing the scale of precision engineering, opening the door to locus-scale investigation.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03397-z"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "10fa59b274e6",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 54
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 55
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 66
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 67,
-      "title": "Metabolomics at the single-cell level",
-      "title_zh": "单细胞水平的代谢组学",
-      "url": "https://www.nature.com/articles/s41592-026-03404-3",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03404-3 单细胞代谢组学进展稳步推进，新方法不断扩展覆盖范围和通量。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03404-3 Progress in single-cell metabolomics is steady, with new methods extending coverage and throughput.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03404-3"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "4a2adafe7ed4",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 55
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 56
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 67
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 68,
-      "title": "Behavioral analysis with foundation models",
-      "title_zh": "使用基础模型进行行为分析",
-      "url": "https://www.nature.com/articles/s41592-026-03402-5",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03402-5 基础模型有望改变啮齿动物和其他生物的行为研究。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03402-5 Foundation models are poised to transform behavioral studies of rodents and other organisms.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03402-5"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "0aba437066d2",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 56
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 57
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 68
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 69,
-      "title": "New detectors for biological microscopy",
-      "title_zh": "用于生物显微成像的新型探测器",
-      "url": "https://www.nature.com/articles/s41592-026-03398-y",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03398-y 随着新的探测模式接受测试，显微生物信息的格局可能会发生变化。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03398-y The landscape of microscopic biological information may change as new detection modes are tested.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03398-y"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "f20e97ab293a",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 57
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 58
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 69
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 70,
-      "title": "AI-designed whole genomes",
-      "title_zh": "AI设计的全基因组",
-      "url": "https://www.nature.com/articles/s41592-026-03400-7",
-      "hot_value": null,
-      "summary_zh": "Nature Methods，在线发表：2026年12月4日；doi:10.1038/s41592-026-03400-7 基因组语言模型正被用于生成功能性基因组，开启AI引导的合成基因组学新时代。",
-      "thumbnail": null,
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature Methods",
-        "tab": "papers",
-        "route": "https://www.nature.com/nmeth.rss",
-        "translate": true,
-        "description": "Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03400-7 Genome language models are being used to generate functional genomes, beginning a new era of AI-guided synthetic genomics.",
-        "dedupe_key": "https://www.nature.com/articles/s41592-026-03400-7"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -11,
-      "cluster_id": "668bae4f50ca",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 58
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 59
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 70
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 72,
-      "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-      "title_zh": "编辑关注声明：脯氨酰异构酶Pin1揭示了一种在基因毒性损伤后控制p53功能的机制",
-      "url": "https://www.nature.com/articles/s41586-026-11476-6",
-      "hot_value": null,
-      "summary_zh": "Nature，在线发表：2026年12月3日；doi:10.1038/s41586-026-11476-6 编辑关注声明：脯氨酰异构酶Pin1揭示了一种在基因毒性损伤后控制p53功能的机制",
-      "thumbnail": null,
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "extra": {
-        "feed_name": "Nature",
-        "tab": "papers",
-        "route": "https://www.nature.com/nature.rss",
-        "translate": true,
-        "description": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-        "dedupe_key": "https://www.nature.com/articles/s41586-026-11476-6"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": -4,
-      "cluster_id": "5d900e167973",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-05T10:54:06.933183+00:00",
-          "rank": 67
-        },
-        {
-          "run_at": "2026-12-06T10:33:20.678810+00:00",
-          "rank": 68
-        },
-        {
-          "run_at": "2026-12-07T11:45:52.809768+00:00",
-          "rank": 72
         }
       ]
     }
