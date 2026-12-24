@@ -1109,11 +1109,18 @@ def _batches(rows: list[Any], size: int = BATCH_SIZE) -> Iterable[list[Any]]:
         yield rows[start : start + size]
 
 
+def consume_snapshot(rows: list[Mapping[str, Any]]) -> Iterable[Mapping[str, Any]]:
+    """Transfer ownership of a private CLI snapshot, releasing rows as mapped."""
+    rows.reverse()
+    while rows:
+        yield rows.pop()
+
+
 def sync_table(
     client: FeishuClient,
     app_token: str,
     table_id: str,
-    source_rows: list[Mapping[str, Any]],
+    source_rows: Iterable[Mapping[str, Any]],
     mapper: Any,
     field_mapping: Mapping[str, str],
     *,
@@ -1163,7 +1170,7 @@ def sync_table(
         if index < len(write_batches) - 1:
             time.sleep(BATCH_SLEEP_SECONDS)
     return {
-        "source": len(source_rows), "created": len(creates), "updated": len(updates),
+        "source": len(mapped) + skipped, "created": len(creates), "updated": len(updates),
         "deleted": len(deletes), "skipped": skipped,
     }
 
@@ -1545,7 +1552,7 @@ def run() -> int:
                         map_qiuzhao(row, mapping, now=now), qiuzhao_schema,
                     )
                 result = sync_table(
-                    client, app_token, table_id, rows, active_mapper, section["field_mapping"],
+                    client, app_token, table_id, consume_snapshot(rows), active_mapper, section["field_mapping"],
                     existing_records=existing_records if name == "qiuzhao" else None,
                     delete_before_create=name == "qiuzhao",
                 )

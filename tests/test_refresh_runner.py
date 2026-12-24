@@ -37,13 +37,13 @@ def test_queue_retries_contention_without_claiming_success_or_raising_limits(mon
     assert sleeps==[15,15]
 
 
-def test_queue_timeout_alerts_and_never_runs_the_next_stage(monkeypatch):
+def test_stats_timeout_still_attempts_guarded_digest(monkeypatch):
     calls=[];alerts=[]
     monkeypatch.setattr(runner,'QUEUE_TIMEOUT',0)
     monkeypatch.setattr(guard,'execute',lambda p,*a,**kw:calls.append(p) or 75)
     monkeypatch.setattr(guard,'notify',lambda *a:alerts.append(a))
     assert runner.run_sequence(['daily_volume','digest'])==75
-    assert calls==['daily_volume'] and len(alerts)==1
+    assert calls==['daily_volume','digest','digest'] and len(alerts)==2
 
 
 def test_cancelled_stage_is_not_retried(monkeypatch):
@@ -68,7 +68,26 @@ def test_statistics_failure_occurs_after_both_syncs(monkeypatch):
     monkeypatch.setattr(guard,'execute',lambda p,*a,**kw:calls.append(p) or (1 if p=='daily_volume' else 0))
     monkeypatch.setattr(guard,'notify',lambda *a:None)
     assert runner.run_sequence(['sync_internal','sync_public','daily_volume','digest'])==1
-    assert calls==['sync_internal','sync_public','daily_volume']
+    assert calls==['sync_internal','sync_public','daily_volume','digest']
+
+
+def test_digest_does_not_wait_for_stats_headroom(monkeypatch):
+    calls = []
+    results = iter([75, 0, 0])
+    monkeypatch.setattr(guard, 'execute', lambda p,*a,**kw: calls.append(p) or next(results))
+    monkeypatch.setattr(runner.time, 'sleep', lambda seconds: None)
+    assert runner.run_sequence(['daily_volume','digest']) == 0
+    assert calls == ['daily_volume','digest','daily_volume']
+
+
+def test_smaller_workers_preserve_host_reserve():
+    for profile in runner.refresh_profiles() + ['talent']:
+        limits = guard.stage_limits(profile, guard.Limits())
+        assert limits.start_available_mb - limits.memory_mb >= 1280
+        assert limits.memory_mb <= 256
+        assert limits.stop_available_mb == 1024
+    assert guard.stage_limits('digest', guard.Limits()).memory_mb == 96
+    assert guard.stage_limits('sync_public', guard.Limits()) == guard.Limits()
 
 
 def test_prepare_only_handles_incoming_and_all_worker_commands_are_explicit():

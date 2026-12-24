@@ -22,7 +22,8 @@ from dotenv import load_dotenv
 
 from app.pipeline.gongkao_classify import detail_category
 from app.pipeline.gongkao_enrich import calculate_signup_status
-from app.sync_feishu import CHINA_TZ, _coalesce, _load_items
+from app.snapshot_reader import iter_snapshot_items
+from app.sync_feishu import CHINA_TZ, _coalesce
 
 
 LOGGER = logging.getLogger(__name__)
@@ -49,8 +50,9 @@ def send_digest(payload: Mapping[str, Any], webhooks: Iterable[str]) -> int:
         response = httpx.post(webhook, json=dict(payload), timeout=15, follow_redirects=True)
         response.raise_for_status()
         body = response.json()
-        if int(body.get("code", body.get("StatusCode", 0)) or 0) != 0:
-            raise RuntimeError(f"Feishu webhook rejected card: {body}")
+        codes = [body[k] for k in ("code", "StatusCode") if k in body]
+        if not codes or any(str(code) != "0" for code in codes):
+            raise RuntimeError("Feishu did not confirm card delivery")
         sent += 1
     return sent
 
@@ -79,11 +81,10 @@ def _candidate(row: Mapping[str, Any], today: date) -> dict[str, Any] | None:
     status, days = calculate_signup_status(
         _coalesce(row, "extra.startSignUpTime|startSignUpTime|报名开始"), end, today=today
     )
-    status = str(extra.get("signup_status") or status or "")
-    days = extra.get("days_left") if extra.get("days_left") is not None else days
-    if status not in {"报名中", "剩1天", "剩2天", "剩3天", "剩4天", "剩5天"}:
-        return None
+    # Recalculate against today's date even when enrichment ran yesterday.
     if days is None:
+        return None
+    if status not in {"报名中", "剩1天", "剩2天", "剩3天", "剩4天", "剩5天"}:
         return None
     key = item_key(row)
     if not key:
@@ -216,6 +217,12 @@ class PushLog:
                 pushed_at TEXT NOT NULL,
                 item_count INTEGER NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS digest_receipts (
+                run_date TEXT NOT NULL,
+                destination TEXT NOT NULL,
+                confirmed_at TEXT NOT NULL,
+                PRIMARY KEY(run_date, destination)
+            );
         """)
 
     def already_sent_today(self, current: date) -> bool:
@@ -240,6 +247,30 @@ class PushLog:
                 "INSERT OR REPLACE INTO digest_runs(run_date,pushed_at,item_count) VALUES(?,?,?)",
                 (current.isoformat(), now, len(rows)),
             )
+
+    def deliver(self, payload, webhooks, current: date, *, force=False) -> int:
+        failures = 0
+        for index, webhook in enumerate(webhooks, 1):
+            key = (current.isoformat(), hashlib.sha256(webhook.encode()).hexdigest())
+            if not force and self.connection.execute(
+                "SELECT 1 FROM digest_receipts WHERE run_date=? AND destination=?", key
+            ).fetchone():
+                continue
+            try:
+                send_digest(payload, [webhook])
+            except Exception as exc:
+                failures += 1
+                LOGGER.error("digest group %d failed: %s", index, type(exc).__name__)
+                continue
+            with self.connection:
+                self.connection.execute(
+                    "INSERT OR REPLACE INTO digest_receipts VALUES (?,?,?)",
+                    (*key, datetime.now(CHINA_TZ).isoformat()),
+                )
+            LOGGER.info("digest group %d confirmed", index)
+        if failures:
+            raise RuntimeError(f"{failures} group deliveries not confirmed")
+        return len(webhooks)
 
     def close(self) -> None:
         self.connection.close()
@@ -272,7 +303,12 @@ def main(argv: list[str] | None = None) -> int:
         if push_log.already_sent_today(current) and not args.force:
             LOGGER.info("gongkao digest skipped: already sent for %s", current)
             return 0
-        rows = _load_items(Path(args.data_dir) / args.input)
+        path = Path(args.data_dir) / args.input
+        age = current_time.timestamp() - path.stat().st_mtime
+        if not 0 <= age <= 12 * 3600:
+            LOGGER.error("refusing stale or future Gongkao snapshot (age %.1f h)", age / 3600)
+            return 1
+        rows = iter_snapshot_items(path)
         selected, current_count = select_top10(rows, pushed=push_log.pushed(), today=current)
         config = yaml.safe_load(Path(args.config).read_text(encoding="utf-8")) or {}
         table_url = str(
@@ -296,7 +332,7 @@ def main(argv: list[str] | None = None) -> int:
         secret = os.getenv("FEISHU_DIGEST_SIGN_SECRET", "").strip()
         if secret:
             _sign_payload(payload, secret)
-        recipient_count = send_digest(payload, webhooks)
+        recipient_count = push_log.deliver(payload, webhooks, current, force=args.force)
         push_log.mark(selected, current)
         LOGGER.info(
             "gongkao digest sent: selected=%d current=%d groups=%d",

@@ -10,7 +10,7 @@ import subprocess
 import sys
 import time
 import uuid
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 
 ROOT = Path('/opt/hot-gap-aggregator')
@@ -35,6 +35,16 @@ class Limits:
     start_disk_gb: int = 10
     stop_disk_gb: int = 8
     runtime_seconds: int = 1800
+
+
+def stage_limits(profile: str, limits: Limits) -> Limits:
+    # Preserve at least the same host headroom even at the cgroup hard cap.
+    cap = {'digest': 96, 'portals': 96, 'talent': 96,
+           'talent_refresh': 96, 'capture_codefather': 96, 'daily_volume': 208}.get(profile)
+    if cap is None or cap >= limits.memory_mb:
+        return limits
+    return replace(limits, memory_mb=cap,
+                   start_available_mb=max(1280 + cap, limits.start_available_mb - limits.memory_mb + cap))
 
 
 def available_mb(text: str) -> int:
@@ -131,6 +141,7 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
     if profile in {'refresh', 'daily', 'publish'} and not check_only:
         from app.refresh_runner import run_workflow
         return run_workflow(profile)
+    limits = stage_limits(profile, limits)
     import fcntl
     if os.geteuid() != 0:
         raise PermissionError('batch isolation requires root; no unguarded fallback')

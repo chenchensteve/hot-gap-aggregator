@@ -34,6 +34,7 @@ from app.sync_feishu import (
     _comparable,
     _link,
     _load_items,
+    consume_snapshot,
     _recruit_count,
     date_to_millis,
     actionable_apply_url,
@@ -566,7 +567,7 @@ def sync_public_table(
     client: FeishuClient,
     app_token: str,
     table_id: str,
-    rows: list[Mapping[str, Any]],
+    rows: Iterable[Mapping[str, Any]],
     mapper: Callable[[Mapping[str, Any]], dict[str, Any]],
     key_fn: Callable[[Mapping[str, Any]], str],
     preserve_missing: Callable[[Mapping[str, Any]], bool] | None = None,
@@ -632,7 +633,7 @@ def sync_public_table(
         if index < len(operations) - 1:
             time.sleep(BATCH_SLEEP_SECONDS)
     return {
-        "source": len(rows),
+        "source": len(mapped) + skipped,
         "created": len(creates),
         "updated": len(updates),
         "deleted": len(deletes),
@@ -860,7 +861,6 @@ def run(argv: list[str] | None = None) -> int:
                         )),
                         today=datetime.now(CHINA_TZ).date(),
                     )
-                    existing_records = client.list_records(app_token, table_id)
                     LOGGER.info(
                         "public qiuzhao retention/capacity: expired=%d capacity=%s",
                         expired_count, capacity.to_dict(),
@@ -871,14 +871,13 @@ def run(argv: list[str] | None = None) -> int:
                         map_public_qiuzhao(row), qiuzhao_schema,
                     )
                 result = sync_public_table(
-                    client, app_token, table_id, rows, active_mapper, key_fn,
+                    client, app_token, table_id, consume_snapshot(rows), active_mapper, key_fn,
                     preserve_missing=preserve_missing,
                     force_delete_keys=force_delete_keys,
                     source_field=source_field,
                     known_auto_keys=known_auto_keys,
                     managed_record_ids=registry.record_ids if registry else None,
                     save_managed_record_ids=registry.save if registry else None,
-                    existing_records=existing_records if name == "qiuzhao_public" else None,
                     delete_before_create=name == "qiuzhao_public",
                 )
                 result["schema_initialized"] = int(initialized)

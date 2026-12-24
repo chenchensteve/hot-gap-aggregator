@@ -10,7 +10,7 @@ ROOT = Path('/opt/hot-gap-aggregator')
 QUEUE_TIMEOUT = 1800
 
 
-def run_stage(profile: str) -> int:
+def run_stage(profile: str, *, on_wait=None) -> int:
     from app.resource_guard import Limits, execute, notify
     started = time.monotonic()
     print(json.dumps({'event': 'workflow_stage_start', 'profile': profile}), flush=True)
@@ -26,6 +26,10 @@ def run_stage(profile: str) -> int:
             return 1
         if status != 75:
             break
+        if on_wait is not None:
+            if on_wait() == 130:
+                return 130
+            on_wait = None
         if time.monotonic() - started >= QUEUE_TIMEOUT:
             break
         time.sleep(15)
@@ -37,10 +41,33 @@ def run_stage(profile: str) -> int:
 
 
 def run_sequence(profiles: list[str]) -> int:
-    for profile in profiles:
+    # Only statistics are optional for the group card. Never bypass a
+    # failed import/export/sync, or resume a cancelled workflow.
+    with_digest = profiles[-2:] == ['daily_volume', 'digest']
+    for profile in (profiles[:-2] if with_digest else profiles):
         status = run_stage(profile)
         if status:
             return status
+    if with_digest:
+        sent = False
+
+        def try_digest():
+            nonlocal sent
+            # A single guarded attempt. If the resource lock is busy, the
+            # usual queued attempt after statistics remains available.
+            from app.resource_guard import Limits, execute
+            try:
+                result = execute('digest', Limits(), alerts=False)
+                sent = result == 0
+                return result
+            except Exception as exc:
+                print(json.dumps({'event': 'digest_deferred', 'error_type': type(exc).__name__}), flush=True)
+
+        volume = run_stage('daily_volume', on_wait=try_digest)
+        if volume == 130 or sent:
+            return volume
+        digest = run_stage('digest')
+        return volume or digest
     return 0
 
 

@@ -3,9 +3,10 @@ from __future__ import annotations
 from datetime import date, datetime
 
 from unittest.mock import Mock, call
+import pytest
 
 from app.notify_gongkao_digest import (
-    CHINA_TZ, build_card, digest_send_allowed, digest_webhooks,
+    CHINA_TZ, PushLog, build_card, digest_send_allowed, digest_webhooks,
     previous_public_volume, select_top10, send_digest,
 )
 
@@ -44,6 +45,31 @@ def test_urgent_item_can_be_reminded_once() -> None:
         rows, pushed={("urgent", "first"), ("urgent", "urgent")}, today=date(2026, 9, 7)
     )
     assert selected_again == []
+
+
+def test_expired_cached_status_never_sent():
+    row = _row("old", "old", 1)
+    row["extra"].update(signup_status="报名中", days_left=1)
+    assert select_top10([row], today=date(2026, 9, 9)) == ([], 0)
+
+
+def test_partial_delivery_retries_only_missing_group(tmp_path, monkeypatch):
+    hooks = ["https://a.test", "https://b.test"]
+    ok, rejected = Mock(), Mock()
+    ok.json.return_value = {"StatusCode": 0}
+    rejected.json.return_value = {"code": 19001}
+    post = Mock(side_effect=[ok, rejected, ok])
+    monkeypatch.setattr("app.notify_gongkao_digest.httpx.post", post)
+    log = PushLog(tmp_path / "digest.db")
+    day = date(2026, 12, 24)
+    try:
+        with pytest.raises(RuntimeError):
+            log.deliver({}, hooks, day)
+        assert not log.already_sent_today(day)
+        assert log.deliver({}, hooks, day) == 2
+        assert [c.args[0] for c in post.call_args_list] == [*hooks, hooks[1]]
+    finally:
+        log.close()
 
 
 def test_card_contains_title_rows_and_public_link() -> None:
