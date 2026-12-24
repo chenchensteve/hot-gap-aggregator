@@ -76,8 +76,9 @@ if [[ -f "$alert_incoming" ]]; then
     alert-file --path "$alert_incoming"
   then
     /usr/bin/rm -f -- "$alert_incoming"
-    echo "Capture alert relayed through S1 Feishu webhook"
-    exit 0
+    # An earlier failed refresh can leave both an alert and fresh snapshots.
+    # The parent proceeds to export after success, so finish the intake first.
+    echo "Capture alert relayed through S1 Feishu webhook; continuing intake"
   else
     rejected="${alert_incoming}.rejected.$(/usr/bin/date +%Y%m%d%H%M%S)"
     /usr/bin/mv -- "$alert_incoming" "$rejected"

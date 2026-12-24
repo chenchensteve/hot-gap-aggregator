@@ -37,14 +37,22 @@ class Limits:
     runtime_seconds: int = 1800
 
 
-def stage_limits(profile: str, limits: Limits) -> Limits:
+def stage_limits(profile: str, limits: Limits, available: int | None = None) -> Limits:
     # Preserve at least the same host headroom even at the cgroup hard cap.
     cap = {'digest': 96, 'portals': 96, 'talent': 96,
-           'talent_refresh': 96, 'capture_codefather': 96, 'daily_volume': 208}.get(profile)
+           'talent_refresh': 96, 'capture_codefather': 96, 'daily_volume': 208,
+           'prepare': 192, 'collect_xiaozhaoya': 176,
+           'export_gongkao': 176, 'enrich_gongkao': 176}.get(profile)
+    reserve = max(1280, limits.start_available_mb - limits.memory_mb)
+    if available is not None and available < limits.start_available_mb:
+        minimum = {'collect_gongkao': 216, 'export_qiuzhao': 216,
+                   'sync_internal': 224, 'sync_public': 224}.get(profile)
+        if minimum is not None:
+            # Never borrow host headroom. Shrink the actual cgroup or wait.
+            cap = max(minimum, (available - reserve) // 8 * 8)
     if cap is None or cap >= limits.memory_mb:
         return limits
-    return replace(limits, memory_mb=cap,
-                   start_available_mb=max(1280 + cap, limits.start_available_mb - limits.memory_mb + cap))
+    return replace(limits, memory_mb=cap, start_available_mb=reserve + cap)
 
 
 def available_mb(text: str) -> int:
@@ -141,7 +149,6 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
     if profile in {'refresh', 'daily', 'publish'} and not check_only:
         from app.refresh_runner import run_workflow
         return run_workflow(profile)
-    limits = stage_limits(profile, limits)
     import fcntl
     if os.geteuid() != 0:
         raise PermissionError('batch isolation requires root; no unguarded fallback')
@@ -157,6 +164,7 @@ def execute(profile: str, limits: Limits, *, check_only: bool = False, alerts: b
                 notify(profile, 'another protected batch is running; daily report was not sent')
             return 75
         memory = available_mb(Path('/proc/meminfo').read_text())
+        limits = stage_limits(profile, limits, memory)
         disk = shutil.disk_usage('/var/www/hot-gap').free
         reason = gate(memory, disk, limits)
         if reason or check_only:

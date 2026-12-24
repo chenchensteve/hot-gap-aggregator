@@ -94,6 +94,7 @@ def test_prepare_only_handles_incoming_and_all_worker_commands_are_explicit():
     script=(Path(__file__).parents[1]/'deploy/server/hot-gap-feishu-refresh').read_text(encoding='utf-8')
     assert '-m app.export_qiuzhao' not in script
     assert '-m app.sync_feishu' not in script
+    assert 'exit 0' not in script.split('if [[ -f "$alert_incoming" ]]')[1].split('if [[ -f "$shasha_incoming" ]]')[0]
     for profile in runner.refresh_profiles()+['digest']:
         command=guard.unit_command(profile,'hot-gap-batch-test-123.service',guard.Limits())
         assert '--property=MemoryMax=256M' in command

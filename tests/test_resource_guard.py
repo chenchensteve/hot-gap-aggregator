@@ -5,6 +5,22 @@ import pytest
 from app.resource_guard import GIB, Limits, available_mb, gate, unit_command
 
 
+def test_low_headroom_can_only_shrink_real_cgroup_not_host_reserve():
+    from app.resource_guard import stage_limits
+    for profile in ('sync_internal', 'sync_public', 'export_qiuzhao', 'collect_gongkao',
+                    'prepare', 'daily_volume', 'digest'):
+        for available in range(1000, 1650):
+            budget = stage_limits(profile, Limits(), available)
+            if not gate(available, 12 * GIB, budget):
+                assert available - budget.memory_mb >= 1280
+            assert budget.memory_mb <= 256
+            assert budget.stop_available_mb == 1024
+    small = stage_limits('sync_public', Limits(), 1504)
+    assert gate(1503, 12 * GIB, small)
+    assert '--property=MemoryMax=224M' in unit_command('sync_public', 'hot-gap-batch-test-123.service', small)
+    assert stage_limits('sync_public', Limits(), 1536) == Limits()
+
+
 def test_missing_or_insufficient_resource_evidence_stops_batch():
     with pytest.raises(ValueError):
         available_mb('MemFree: 2048000 kB')
