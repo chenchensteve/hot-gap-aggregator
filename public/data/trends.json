@@ -1,326 +1,9 @@
 {
-  "generated_at": "2026-12-25T09:12:06.987378+00:00",
+  "generated_at": "2026-12-26T08:48:47.959247+00:00",
   "rising": [
     {
-      "source": "papers",
-      "rank": 17,
-      "title": "Annotation comparison explorer (ACE): connecting brain cell types across studies of health and Alzheimer’s disease",
-      "title_zh": "注释比较浏览器（ACE）：连接健康与阿尔茨海默病研究中的脑细胞类型",
-      "url": "https://doi.org/10.1186/s12859-026-06836-y",
-      "hot_value": null,
-      "summary_zh": "摘要 背景 单细胞多组学技术使前所未有地获取跨物种和器官系统（包括大脑）单个细胞的基因图谱成为可能。Allen Institute 已创建基础图谱，表征成年小鼠大脑以及有无阿尔茨海默病（AD）的人类新皮层的哺乳动物细胞类型。然而，我们和其他人公开细胞类型分类（或“分类体系”）的激增给知识整合带来挑战。结果 在此，我们介绍注释比较浏览器（ACE），一个用于比较细胞类型分配和其他基于细胞的注释（如供体人口学、解剖位置、质控指标）的网页应用。ACE 可过滤细胞，并包含一组交互式可视化工具、图表和数据下载，以及用于比较两个或多个分类体系注释与已收集知识（如细胞类型别名、标记基因、疾病中的丰度变化）的统计。在本研究中，我们描述 ACE 功能并展示以下三个 ACE 用例。第一，我们演示用户如何将 Seattle Alzheimer's Disease Brain Cell Atlas（SEA-AD）分",
-      "thumbnail": null,
-      "published_at": "2026-12-16",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "BMC Bioinformatics",
-        "mode": "all",
-        "issn": "1471-2105",
-        "doi": "10.1186/s12859-026-06836-y",
-        "description": "Abstract Background Single-cell multiomic technologies have allowed unprecedented access to gene profiles of individual cells across species and organ systems, including the brain. The Allen Institute has created foundational atlases characterizing mammalian cell types in the adult mouse brain and the neocortex of humans with and without Alzheimer’s disease (AD). However, proliferation of public cell type classifications (or ‘taxonomies’) by us and others creates a challenge for knowledge integration. Results Here, we introduce Annotation Comparison Explorer (ACE), a web application for comparing cell type assignments and other cell-based annotations (e.g., donor demographics, anatomic locations, quality control metrics). ACE can filter cells and includes an interactive set of visualization tools, plot and data downloads, and statistics for comparing two or more taxonomy annotations alongside collected knowledge (e.g., cell type aliases, marker genes, abundance changes in disease). In this study we describe ACE functionality and present the following three ACE use cases. First, we demonstrate how a user can assign labels from the Seattle Alzheimer''''''''s Disease Brain Cell Atlas (SEA-AD) taxonomy to their own cells and compare these ‘mappings’ to user-defined cell type assignments and other cell metadata, using a previous cell type classification from the Allen Institute and two independent studies of different brain diseases as inputs. Second, we extend this approach for comparison of ten published human AD studies previously reprocessed through a common data analysis pipeline, and identify congruent cell type abundance changes in AD, including a decrease in certain somatostatin interneurons. Finally, ACE includes translation tables between different mouse and human brain cell type taxonomies on Allen Brain Map, from initial studies in neocortex to more recent studies spanning the whole brain, along with a human immune cell atlas focused on peripheral blood mononuclear cells. These use cases represent three of many possible applications for ACE. Conclusions ACE combines standard and custom visualizations into a user-friendly, open-source web tool for exploring categorical and numeric relationships and translating cell type classifications and knowledge across studies. ACE can be freely and publicly accessed at https://sea-ad.shinyapps.io/ACEapp/ .",
-        "dedupe_key": "doi:10.1186/s12859-026-06836-y",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": []
-      },
-      "days_on_board": 10,
-      "is_new": false,
-      "rank_delta": 42,
-      "cluster_id": "91510795ce59",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 13
-        },
-        {
-          "run_at": "2026-12-20T08:22:39.433084+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-12-21T09:08:55.499052+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-12-22T09:09:24.687092+00:00",
-          "rank": 18
-        },
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 18
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 59
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 17
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 18,
-      "title": "tensorOmics: Data integration for longitudinal omics data using tensor factorisation",
-      "title_zh": "tensorOmics：用张量分解整合纵向组学数据",
-      "url": "https://doi.org/10.1371/journal.pcbi.1015014",
-      "hot_value": null,
-      "summary_zh": "纵向多组学研究追踪跨生物层和随时间变化的分子变化，但同一受试者的重复测量引入依赖，必须处理。传统矩阵方法常把数据展平，掩盖时间结构。张量方法保留多路组织；但现有方法要么无监督，要么限于单一组学，跨多个纵向组学数据集做表型引导分析的选择很少。我们提出 tensorOmics，一个包含五种张量方法的框架，涵盖探索分析、回归、分类和多组学整合。通过把每个受试者的轨迹表示在正交时间基中，tensorOmics 保留受试者为分析单位，并让拟合模型能给新受试者打分。我们用已知时间信号的模拟和三个大型公共纵向队列评估框架，考察轨迹形状编码的组间差异恢复、留出受试者预测和多组学整合。三个生物学案例研究中，分析识别了相关时间模式和分子特征。这些能力使 tensorOmics 成为分析纵向单组学和多组学数据并保留时间结构的统一框架。",
-      "thumbnail": null,
-      "published_at": "2026-12-16",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "PLOS Computational Biology",
-        "mode": "all",
-        "issn": "1553-7358",
-        "doi": "10.1371/journal.pcbi.1015014",
-        "description": "Longitudinal multi-omics studies track molecular changes across biological layers and over time, but repeated measurements from the same subject introduce dependencies that must be accounted for. Conventional matrix-based approaches often flatten the data, obscuring this temporal structure. Tensor methods preserve the multi-way organisation; however, existing approaches are either unsupervised or limited to a single omic, leaving few options for phenotype-guided analysis across multiple longitudinal omics datasets. We present tensorOmics, a framework comprising five tensor methods spanning exploratory analysis, regression, classification and multi-omics integration. By representing each subject’s trajectory in an orthogonal temporal basis, tensorOmics retains subjects as the unit of analysis and enables fitted models to score new subjects. We evaluated the framework using simulations with known temporal signals and in three large public longitudinal cohorts. These evaluations assessed the recovery of group differences encoded in trajectory shape, prediction in held-out subjects and multi-omics integration. Across three biological case studies, our analyses identified relevant temporal patterns and molecular features. Together, these capabilities make tensorOmics a unified framework for analysing longitudinal single- and multi-omic data while preserving their temporal structure.",
-        "dedupe_key": "doi:10.1371/journal.pcbi.1015014",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": []
-      },
-      "days_on_board": 9,
-      "is_new": false,
-      "rank_delta": 42,
-      "cluster_id": "f49c71d6ae05",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-12-20T08:22:39.433084+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-12-21T09:08:55.499052+00:00",
-          "rank": 16
-        },
-        {
-          "run_at": "2026-12-22T09:09:24.687092+00:00",
-          "rank": 19
-        },
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 19
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 60
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 18
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 13,
-      "title": "浙大孙俊涵发布JEPA最新成果",
-      "title_zh": "浙大孙俊涵发布JEPA最新成果",
-      "url": "https://www.douyin.com/search/%E6%B5%99%E5%A4%A7%E5%AD%99%E4%BF%8A%E6%B6%B5%E5%8F%91%E5%B8%83JEPA%E6%9C%80%E6%96%B0%E6%88%90%E6%9E%9C",
-      "hot_value": "7837183",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYQvgATA2eirAaGsiLCuepRKcoyD3IAA42fjJf~noop.jpeg?lk3s=bfd515bb&x-expires=1798210800&x-signature=GoP3HWG2APBleUH2DLSNawU5j7o%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2831245"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 19,
-      "cluster_id": "0005485c8977",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 32
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 13
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 4,
-      "title": "NVIDIA/NOCA",
-      "title_zh": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "hot_value": "1,669 stars today",
-      "summary_zh": "英伟达开源桌面代理工具，可操控浏览器与终端，值得关注。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "language": "Python"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": 14,
-      "cluster_id": "bc4e80306fb7",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 1
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 18
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 5,
-      "title": "earendil-works/pi",
-      "title_zh": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "hot_value": "422 stars today",
-      "summary_zh": "pi是AI代理工具包，统一LLM接口与编码代理CLI。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "language": "TypeScript"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": 14,
-      "cluster_id": "418af53a0ed4",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 16
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 19
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 5
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 1,
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "title_zh": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "hot_value": "1,251 stars today",
-      "summary_zh": "AI设计技能，助你跨平台打造专业UI/UX，值得一看。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": 13,
-      "cluster_id": "6e8b809ed619",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 14
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 10,
-      "title": "alibaba/open-code-review",
-      "title_zh": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "hot_value": "444 stars today",
-      "summary_zh": "阿里开源代码审查工具，混合架构精准行级评论，内置多语言安全规则。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "language": "Go"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": 11,
-      "cluster_id": "ee41dc481c41",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 9
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 21
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 10
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 7,
-      "title": "kalil0321/reverse-api-engineer",
-      "title_zh": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "hot_value": "986 stars today",
-      "summary_zh": "reverse-api-engineer：把任意网站逆向成带类型的API客户端，",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 10,
-      "cluster_id": "9527d539f9dc",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 17
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 7
-        }
-      ]
-    },
-    {
       "source": "feed",
-      "rank": 68,
+      "rank": 51,
       "title": "iOS / iPadOS 27.3 推送：中国用户迎来 Apple 智能首秀，阿里千问成苹果 AI 入华关键伙伴",
       "title_zh": "iOS / iPadOS 27.3 推送：中国用户迎来 Apple 智能首秀，阿里千问成苹果 AI 入华关键伙伴",
       "url": "https://www.ithome.com/1/041/823.htm",
@@ -336,9 +19,9 @@
         "description": "感谢IT之家网友 动感超人233 的线索投递！ IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、 iPad OS 27.3 和 macOS Golden Gate 27.3 软件更新， 苹果面向中国 iPhone 、iPad 和 Mac 用户带来首批 Apple 智能体验。 Apple 智能的首批核心功能现已面向中国用户推出，旨在提升 iPhone、iPad 和 Mac 的使用体验。 苹果官方表示：Apple 智能深度整合于用户日常使用的各种 App 与体验中，助力用户轻松书写、表达自我，并高效处理各项事务。 首批功能涵盖实时翻译、写作工具、视觉智能、照片消除工具、智绘表情、自然语言搜索和回忆影片等日常场景。 此外，Apple 与阿里巴巴达成合作， 在部分 Apple 智能体验中加入对千问的支持，让中国用户能直接在 Si",
         "dedupe_key": "https://www.ithome.com/1/041/823.htm"
       },
-      "days_on_board": 3,
+      "days_on_board": 4,
       "is_new": false,
-      "rank_delta": 6,
+      "rank_delta": 17,
       "cluster_id": "6b499604640c",
       "cluster_size": 1,
       "rank_history": [
@@ -357,12 +40,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 68
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 51
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 69,
+      "rank": 52,
       "title": "1.13.1",
       "title_zh": "1.13.1",
       "url": "https://github.com/scverse/scanpy/releases/tag/1.13.1",
@@ -378,16 +65,12 @@
         "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-1",
         "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.1"
       },
-      "days_on_board": 12,
+      "days_on_board": 13,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
+      "rank_delta": 17,
+      "cluster_id": "79ff1ea48dee",
       "cluster_size": 2,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 75
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 57
@@ -411,12 +94,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 69
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 52
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 70,
+      "rank": 53,
       "title": "scvi-tools 1.5.3",
       "title_zh": "scvi-tools 1.5.3",
       "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.3",
@@ -432,16 +119,12 @@
         "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
         "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.3"
       },
-      "days_on_board": 18,
+      "days_on_board": 19,
       "is_new": false,
-      "rank_delta": 6,
+      "rank_delta": 17,
       "cluster_id": "06e03bb5f6b6",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 79
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 58
@@ -465,12 +148,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 70
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 53
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 71,
+      "rank": 54,
       "title": "Version 6.0.1",
       "title_zh": "版本 6.0.1",
       "url": "https://github.com/satijalab/seurat/releases/tag/v6.0.1",
@@ -486,16 +173,12 @@
         "description": "Changes Fixes Fixed incorrect Atera segmentation coordinates when reading padded Zarr v2 chunks that could result in invalid polygons (reported at #10551 ) Fixed a compiler deprecation warning with Eigen 5 in pls.cpp",
         "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v6.0.1"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
       "cluster_size": 2,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 80
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 59
@@ -519,12 +202,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 71
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 54
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 72,
+      "rank": 55,
       "title": "1.12.5",
       "title_zh": "1.12.5",
       "url": "https://github.com/scverse/scanpy/releases/tag/1.12.5",
@@ -540,16 +227,12 @@
         "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-5",
         "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.12.5"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
       "cluster_size": 2,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 81
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 60
@@ -573,12 +256,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 72
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 55
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 73,
+      "rank": 56,
       "title": "1.13.0b1",
       "title_zh": "1.13.0b1",
       "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0b1",
@@ -594,16 +281,12 @@
         "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0b1",
         "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.0b1"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
+      "rank_delta": 17,
       "cluster_id": "e016cd8c0f7c",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 82
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 61
@@ -627,12 +310,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 73
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 56
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 74,
+      "rank": 57,
       "title": "1.12.6",
       "title_zh": "1.12.6",
       "url": "https://github.com/scverse/scanpy/releases/tag/1.12.6",
@@ -648,16 +335,12 @@
         "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-6",
         "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.12.6"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
       "cluster_size": 2,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 83
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 62
@@ -681,12 +364,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 74
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 57
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 75,
+      "rank": 58,
       "title": "1.13.0",
       "title_zh": "1.13.0",
       "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0",
@@ -702,16 +389,12 @@
         "description": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0",
         "dedupe_key": "https://github.com/scverse/scanpy/releases/tag/1.13.0"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
-      "cluster_size": 2,
+      "rank_delta": 17,
+      "cluster_id": "36f5754746dd",
+      "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 84
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 63
@@ -735,12 +418,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 75
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 58
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 76,
+      "rank": 59,
       "title": "Version 6.0.0",
       "title_zh": "版本6.0.0",
       "url": "https://github.com/satijalab/seurat/releases/tag/v6.0.0",
@@ -756,16 +443,12 @@
         "description": "Changes Additions Added scSLIDE (Single-cell Sample-Level Inference using Density Estimation) to Seurat, enabling sample-level analysis of single-cell data Added PrepareSampleObject to select landmark cells and map every cell to its nearest landmarks Added SketchDataByGroup to sketch cells within metadata groups using uniform or leverage-score sampling, with configurable cell counts per group and ",
         "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v6.0.0"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
       "cluster_size": 2,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 85
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 64
@@ -789,12 +472,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 76
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 59
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 77,
+      "rank": 60,
       "title": "scvi-tools 1.5.2",
       "title_zh": "scvi-tools 1.5.2",
       "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.2",
@@ -810,16 +497,12 @@
         "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
         "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.2"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
+      "rank_delta": 17,
       "cluster_id": "a4b844e40db0",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 86
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 65
@@ -843,12 +526,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 77
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 60
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 78,
+      "rank": 61,
       "title": "Version 5.6.0",
       "title_zh": "版本5.6.0",
       "url": "https://github.com/satijalab/seurat/releases/tag/v5.6.0",
@@ -864,16 +551,12 @@
         "description": "Changes Additions Added setThreads and getThreads to control threading in supported C++ kernels and uwot UMAP backends Updated NormalizeData to use threaded sparse log-normalization and reduce matrix-copying overhead Updated FindVariableFeatures to share a sparse VST implementation across assay versions with threaded standardized-variance calculations Updated ScaleData to center, scale, and clip d",
         "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.6.0"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
-      "cluster_id": "11f6d587426c",
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
       "cluster_size": 2,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 87
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 66
@@ -897,12 +580,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 78
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 61
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 79,
+      "rank": 62,
       "title": "scvi-tools 1.5.1",
       "title_zh": "scvi-tools 1.5.1",
       "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.1",
@@ -918,16 +605,12 @@
         "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
         "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.1"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 6,
+      "rank_delta": 17,
       "cluster_id": "92de253c91a7",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 88
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 67
@@ -951,11 +634,960 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 79
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 63,
+      "title": "稳定版发布进入最后倒计时，苹果 iOS / iPadOS 27 RC 推送",
+      "title_zh": "稳定版发布进入最后倒计时，苹果 iOS / iPadOS 27 RC 推送",
+      "url": "https://www.ithome.com/1/000/525.htm",
+      "hot_value": null,
+      "summary_zh": "感谢IT之家网友 吉茵珂絲 、 S K Y 、 这是我的破 、 Freddy123 、 牛肉番茄犟 、 大叔 、 肖战割割 的线索投递！ IT之家 9 月 10 日消息， 苹果公司今日正式推送了 iOS / iPad OS 27 RC ，这意味着新系统的稳定版发布已进入最后倒计时。 照既有节奏，iOS 27 候选版（RC）今日发布后，正式版会随 iPhone 18 Pro 和 iPhone 18 Pro Max 上市一同发布，预估本次更新以修复 Bug，提高系统稳定性为主。 在界面上，苹果 iOS / iPadOS 27 进一步打磨液态玻璃（IT之家注：Liquid Glass）设计，主要优化对比度，确保内容清晰易读；以及新增调节滑块，让用户随心调整 Liquid Glass 的外观效果。 速度方面，苹果表示 iOS / iPadOS 27 优化 App 启动速度，升级隔空投送，让其传输表",
+      "thumbnail": null,
+      "published_at": "2026-09-09T19:03:46+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "感谢IT之家网友 吉茵珂絲 、 S K Y 、 这是我的破 、 Freddy123 、 牛肉番茄犟 、 大叔 、 肖战割割 的线索投递！ IT之家 9 月 10 日消息， 苹果公司今日正式推送了 iOS / iPad OS 27 RC ，这意味着新系统的稳定版发布已进入最后倒计时。 照既有节奏，iOS 27 候选版（RC）今日发布后，正式版会随 iPhone 18 Pro 和 iPhone 18 Pro Max 上市一同发布，预估本次更新以修复 Bug，提高系统稳定性为主。 在界面上，苹果 iOS / iPadOS 27 进一步打磨液态玻璃（IT之家注：Liquid Glass）设计，主要优化对比度，确保内容清晰易读；以及新增调节滑块，让用户随心调整 Liquid Glass 的外观效果。 速度方面，苹果表示 iOS / iPadOS 27 优化 App 启动速度，升级隔空投送，让其传输表",
+        "dedupe_key": "https://www.ithome.com/1/000/525.htm"
+      },
+      "days_on_board": 4,
+      "is_new": false,
+      "rank_delta": 17,
+      "cluster_id": "fa209807cc80",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 68
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 85
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 89
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 86
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 80
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 64,
+      "title": "scvi-tools 1.5.0.post1",
+      "title_zh": "scvi-tools 1.5.0.post1",
+      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0.post1",
+      "hot_value": null,
+      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
+      "thumbnail": null,
+      "published_at": "2026-07-09T17:34:20+00:00",
+      "extra": {
+        "feed_name": "scvi-tools 发版",
+        "tab": "tools",
+        "route": "https://github.com/scverse/scvi-tools/releases.atom",
+        "translate": true,
+        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
+        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0.post1"
+      },
+      "days_on_board": 24,
+      "is_new": false,
+      "rank_delta": 17,
+      "cluster_id": "8a4eca2177ca",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 69
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 86
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 40
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 90
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 87
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 81
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 65,
+      "title": "scvi-tools 1.5.0",
+      "title_zh": "scvi-tools 1.5.0",
+      "url": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0",
+      "hot_value": null,
+      "summary_zh": "所有变更请见发布说明。此版本可通过PyPi获取：pip install scvi-tools。Conda版本将随后发布（通常不超过2天）。如有问题请在GitHub上报告。",
+      "thumbnail": null,
+      "published_at": "2026-07-09T08:06:25+00:00",
+      "extra": {
+        "feed_name": "scvi-tools 发版",
+        "tab": "tools",
+        "route": "https://github.com/scverse/scvi-tools/releases.atom",
+        "translate": true,
+        "description": "See the release notes for all changes. This release is available via PyPi: pip install scvi-tools Conda availability will follow (< 2 days typically) Please report any issues on GitHub .",
+        "dedupe_key": "https://github.com/scverse/scvi-tools/releases/tag/1.5.0"
+      },
+      "days_on_board": 24,
+      "is_new": false,
+      "rank_delta": 17,
+      "cluster_id": "8b146ac8159b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 70
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 87
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 41
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 91
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 88
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 82
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 65
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 66,
+      "title": "Version 5.5.1",
+      "title_zh": "版本5.5.1",
+      "url": "https://github.com/satijalab/seurat/releases/tag/v5.5.1",
+      "hot_value": null,
+      "summary_zh": "变更 新增 在RunUMAP中添加了uwot.init参数，可选自定义UMAP初始化方法（#10386）。修复 修复了PrepSCTFindMarkers在多模型情况下因theta过滤不当导致某些有效基因计数为零的问题（#10410）。修复了FindClusters在向resolution传递向量且使用自定义元数据时未正确设置元数据的问题。",
+      "thumbnail": null,
+      "published_at": "2026-06-26T13:14:06+00:00",
+      "extra": {
+        "feed_name": "seurat 发版",
+        "tab": "tools",
+        "route": "https://github.com/satijalab/seurat/releases.atom",
+        "translate": true,
+        "description": "Changes Additions Added uwot.init parameter to RunUMAP to optionally customize method of UMAP initialization ( #10386 ) Fixes Fixed bug in PrepSCTFindMarkers in the multi-model case that produced zero counts for some valid genes due to an incorrect filter for theta ( #10410 ) Fixed issue with FindClusters not setting metadata properly when a vector of resolutions is passed to resolution and a cust",
+        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.5.1"
+      },
+      "days_on_board": 24,
+      "is_new": false,
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 71
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 88
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 42
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 92
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 89
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 83
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 67,
+      "title": "苹果 WWDC26 主题演讲一文汇总：iOS 27 等新系统发布、Siri AI 登场，库克迎来生涯“最后一舞”",
+      "title_zh": "苹果 WWDC26 主题演讲一文汇总：iOS 27 等新系统发布、Siri AI 登场，库克迎来生涯“最后一舞”",
+      "url": "https://www.ithome.com/0/961/722.htm",
+      "hot_value": null,
+      "summary_zh": "Good morning！又是一年 WWDC，但这应当是咱们最后一次看到蒂姆 · 库克在发布会中发来早安问候了。 就在今天（北京时间 6 月 9 日）凌晨 1 点，苹果 WWDC26 全球开发者大会主题演讲如期而至，这是库克作为主讲人的“最后一舞”。 苹果此前已经官宣，自今年 9 月 1 日起，库克将出任苹果董事会执行董事长，CEO 的位置由约翰 · 特努斯接任。 既然是 WWDC，那重头戏自然是操作系统， iOS、 iPad OS、watchOS、tvOS、visionOS、macOS 新一代版本迎来发布。 根据克雷格 · 费德里吉的介绍，苹果今年将新系统的重点放在了三方面： 提升了各个平台的响应速度，强化了日常使用的便捷性 升级了可靠性和安全性，为儿童打造安全可靠的平台 在 Apple 智能上实现了巨大飞跃，采用创新架构为各个平台带来焕然一新的 Siri，并将众多实用功能整合到常用的各",
+      "thumbnail": null,
+      "published_at": "2026-06-08T22:50:57+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "Good morning！又是一年 WWDC，但这应当是咱们最后一次看到蒂姆 · 库克在发布会中发来早安问候了。 就在今天（北京时间 6 月 9 日）凌晨 1 点，苹果 WWDC26 全球开发者大会主题演讲如期而至，这是库克作为主讲人的“最后一舞”。 苹果此前已经官宣，自今年 9 月 1 日起，库克将出任苹果董事会执行董事长，CEO 的位置由约翰 · 特努斯接任。 既然是 WWDC，那重头戏自然是操作系统， iOS、 iPad OS、watchOS、tvOS、visionOS、macOS 新一代版本迎来发布。 根据克雷格 · 费德里吉的介绍，苹果今年将新系统的重点放在了三方面： 提升了各个平台的响应速度，强化了日常使用的便捷性 升级了可靠性和安全性，为儿童打造安全可靠的平台 在 Apple 智能上实现了巨大飞跃，采用创新架构为各个平台带来焕然一新的 Siri，并将众多实用功能整合到常用的各",
+        "dedupe_key": "https://www.ithome.com/0/961/722.htm"
+      },
+      "days_on_board": 4,
+      "is_new": false,
+      "rank_delta": 17,
+      "cluster_id": "a4f279e35d12",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 72
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 89
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 93
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 90
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 84
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 68,
+      "title": "Version 5.5.0",
+      "title_zh": "版本5.5.0",
+      "url": "https://github.com/satijalab/seurat/releases/tag/v5.5.0",
+      "hot_value": null,
+      "summary_zh": "变更 新增 在ScaleData.IterableMatrix（BPCells）中添加了对vars.to.regress和latent.data的支持（#10300）。在SCTransform中添加了警告，当指定参考SCT模型时，do.correct.umi被硬设为F（#10329，#10366）。在FindMarkers/FindAllMarkers中，当在列主存储顺序的IterableMatrix（BPCells）上运行时添加了警告（#10365）。添加了plot_typ...",
+      "thumbnail": null,
+      "published_at": "2026-04-22T14:06:49+00:00",
+      "extra": {
+        "feed_name": "seurat 发版",
+        "tab": "tools",
+        "route": "https://github.com/satijalab/seurat/releases.atom",
+        "translate": true,
+        "description": "Changes Additions Added support for vars.to.regress and latent.data in ScaleData.IterableMatrix (BPCells) ( #10300 ) Added warning to SCTransform to notify that do.correct.umi is hard set to F when a reference SCT model is specified ( #10329 , #10366 ) Added warning to FindMarkers / FindAllMarkers when running on an IterableMatrix (BPCells) with column-major storage order ( #10365 ) Added plot_typ",
+        "dedupe_key": "https://github.com/satijalab/seurat/releases/tag/v5.5.0"
+      },
+      "days_on_board": 24,
+      "is_new": false,
+      "rank_delta": 17,
+      "cluster_id": "2059a97eb446",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 73
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 90
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 43
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 94
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 91
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 85
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 12,
+      "title": "Meek Mill - AK47 (Official Video)",
+      "title_zh": "Meek Mill - AK47（官方视频）",
+      "url": "https://youtube.com/watch?v=hszft1Y5atQ",
+      "hot_value": "533550",
+      "summary_zh": "Meek Mill新歌AK47官方MV，嘻哈音乐粉丝向。",
+      "thumbnail": "https://i.ytimg.com/vi/hszft1Y5atQ/hqdefault.jpg",
+      "published_at": "2026-12-25T05:00:09Z",
+      "extra": {
+        "video_id": "hszft1Y5atQ",
+        "region": "US",
+        "channel": "Meek Mill",
+        "description": "Meek Mill - AK47\n\nDirected by Kid Art\n\nListen/Download 'AK47': https://dreamchasers.ffm.to/ak47\n\nSubscribe for more official content from Meek Mill:\nhttps://MeekMill.lnk.to/subscribe\n\nFollow Meek Mill\nOfficial Website: https://MeekMill.lnk.to/Official\nTwitter: https://MeekMill.lnk.to/Twitter\nInstagr"
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 13,
+      "cluster_id": "af7d493386fe",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 25
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 3,
+      "title": "工程管理项目主办（土建装修）",
+      "title_zh": "工程管理项目主办（土建装修）",
+      "url": "https://www.iguopin.com/job/detail?id=231978278808717451&source=social",
+      "hot_value": null,
+      "summary_zh": "(一)岗位职责 1.承担北京地铁既有运营线路、车站、场段实施的更新改造工程的土建专业类项目管理工作； 2.负责项目统筹项目手续办理、设计、安全、质量、进度、资料等全流程管理工作； 3.负责对参建单位进行履约管理； 4..负责工程实施过程中对内、外部的协调配合管理； 5.负责统筹协调更新改造工程多专业、多工序、多工程的总体实施、工序衔接的配合安排； 6.负责组织工程竣工验收、资产移交、资料移交、运营",
+      "thumbnail": null,
+      "published_at": "2026-12-18 17:50:52",
+      "extra": {
+        "subsource": "guopin",
+        "company": "北京地铁工程管理有限公司",
+        "city": "北京",
+        "education": "本科",
+        "company_type": "国企",
+        "recruitment_type": "社会招聘",
+        "keywords_hit": [
+          "管理",
+          "工程"
+        ],
+        "is_central_soe": false,
+        "is_state_owned": true
+      },
+      "days_on_board": 8,
+      "is_new": false,
+      "rank_delta": 12,
+      "cluster_id": "074c11cfc4b0",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 2
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 3
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 3
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 15
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
         }
       ]
     }
   ],
   "new_today": [
+    {
+      "source": "bilibili",
+      "rank": 1,
+      "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
+      "title_zh": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
+      "url": "https://b23.tv/BV1SDSGz8Emo",
+      "hot_value": "2989733",
+      "summary_zh": null,
+      "thumbnail": "http://i1.hdslb.com/bfs/archive/4b4631db0073119745d6caf2c9543fd6a905b90c.jpg",
+      "published_at": "2026-12-26T03:00:01+00:00",
+      "extra": {
+        "bvid": "BV1SDSGz8Emo",
+        "owner": "哔哩哔哩国创"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "6034c737f77e",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 1,
+      "title": "NBA首次上演詹姆斯父子对决",
+      "title_zh": "NBA首次上演詹姆斯父子对决",
+      "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
+      "hot_value": "11381807",
+      "summary_zh": null,
+      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQQevrIALBxOEg91kcQA8FEAzHDTYLLLifkPPC~noop.jpeg?lk3s=bfd515bb&x-expires=1798293600&x-signature=%2BLDVaVfV3kJtj9wYTyIkFkxw%2FOo%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2835827"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "1623f9ebe010",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 1,
+      "title": "济滨高铁开通运营，山东高铁运营里程突破 3500 公里、重回全国第一",
+      "title_zh": "济滨高铁开通运营，山东高铁运营里程突破 3500 公里、重回全国第一",
+      "url": "https://www.ithome.com/1/047/878.htm",
+      "hot_value": null,
+      "summary_zh": "IT之家 12 月 26 日消息，据中国铁路，12 月 26 日 10 时 28 分，G7000 次首发列车从滨州站开出，沿着新建天津至潍坊高速铁路济南联络线（以下简称济滨高铁）驶向济南东方向，标志着济滨高铁正式开通运营。 据山东省交通运输厅，济滨高铁，是继雄商高铁开通后，山东省今年开通的第二条高铁， 全省高铁运营里程突破 3500 公里，重回全国第一 。 当前，山东还有津潍、济枣、潍宿和青岛连接线等 5 条在建高铁正在加快建设，在建里程 926 公里。其中，津潍高铁将于 2027 年通车，济枣、潍宿高铁及青岛连接线将于 2028 年通车。这些高铁全部建成后，全省高铁运营里程将达到 4400 公里，实现“市市通高铁”，出省通道达到 7 个。 IT之家注：济滨高铁线路正线全长 145.3 公里，设计时速 350 公里，全线设济南东、遥墙机场、济阳、商河、惠民、滨州 6 座车站，其中济南东站、",
+      "thumbnail": null,
+      "published_at": "2026-12-26T06:34:40+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "IT之家 12 月 26 日消息，据中国铁路，12 月 26 日 10 时 28 分，G7000 次首发列车从滨州站开出，沿着新建天津至潍坊高速铁路济南联络线（以下简称济滨高铁）驶向济南东方向，标志着济滨高铁正式开通运营。 据山东省交通运输厅，济滨高铁，是继雄商高铁开通后，山东省今年开通的第二条高铁， 全省高铁运营里程突破 3500 公里，重回全国第一 。 当前，山东还有津潍、济枣、潍宿和青岛连接线等 5 条在建高铁正在加快建设，在建里程 926 公里。其中，津潍高铁将于 2027 年通车，济枣、潍宿高铁及青岛连接线将于 2028 年通车。这些高铁全部建成后，全省高铁运营里程将达到 4400 公里，实现“市市通高铁”，出省通道达到 7 个。 IT之家注：济滨高铁线路正线全长 145.3 公里，设计时速 350 公里，全线设济南东、遥墙机场、济阳、商河、惠民、滨州 6 座车站，其中济南东站、",
+        "dedupe_key": "https://www.ithome.com/1/047/878.htm"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "d76adc77abd5",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "github",
+      "rank": 1,
+      "title": "ccch1mneyyy/dsh-Go",
+      "title_zh": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "hot_value": "2,375 stars today",
+      "summary_zh": "手机本机运行AI编程代理，还能远程控制电脑，随身携带。",
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "e740b29947e1",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 1,
+      "title": "🔴 CVE Digest — 26 Dec 2026 1 critical vulnerability 🔴 CVE-2026-105084 · CVSS 9.1 translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing. #CVE #Critical #Vulnerability",
+      "title_zh": "🔴 CVE 摘要 — 2026年12月26日 1个严重漏洞 🔴 CVE-2026-105084 · CVSS 9.1 translate5 7.40.6之前版本启用了过时的后台处理 worker API 端点。#CVE #严重 #漏洞",
+      "url": "https://t.me/cyber_security_feed/38531",
+      "hot_value": "11",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-26T07:07:09+00:00",
+      "extra": {
+        "channel": "cyber_security_feed",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "2059a97eb446",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 1,
+      "title": "豆包反复提醒男子就医查出颅内出血",
+      "title_zh": "豆包反复提醒男子就医查出颅内出血",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23",
+      "hot_value": "1147070",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "3077e7a77fef",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 1,
+      "title": "Rod Wave - Heaven or Hell (Official Video)",
+      "title_zh": "Rod Wave - Heaven or Hell（官方视频）",
+      "url": "https://youtube.com/watch?v=3Wa68E2ZtnY",
+      "hot_value": "785990",
+      "summary_zh": "Rod Wave新歌《Heaven or Hell》官方MV，值得一听。",
+      "thumbnail": "https://i.ytimg.com/vi/3Wa68E2ZtnY/hqdefault.jpg",
+      "published_at": "2026-12-25T10:25:20Z",
+      "extra": {
+        "video_id": "3Wa68E2ZtnY",
+        "region": "US",
+        "channel": "RodWave",
+        "description": ""
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "2e701b69bbc3",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 2,
+      "title": "这节体育课，咱们上体育！！！",
+      "title_zh": "这节体育课，咱们上体育！！！",
+      "url": "https://b23.tv/BV1vfSazdEsD",
+      "hot_value": "604507",
+      "summary_zh": null,
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/3f41eeda36b83fd940cb31dffe5bbb7be1c3f823.jpg",
+      "published_at": "2026-12-25T05:09:20+00:00",
+      "extra": {
+        "bvid": "BV1vfSazdEsD",
+        "owner": "麻子蹲"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "013944a19eef",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 2,
+      "title": "王者荣耀S46新赛季优化汇总",
+      "title_zh": "王者荣耀S46新赛季优化汇总",
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB",
+      "hot_value": "11280113",
+      "summary_zh": null,
+      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYB7CXIkVMensu8LB4CdOvgIGeA8LJCfpC5WHI~noop.jpeg?lk3s=bfd515bb&x-expires=1798293600&x-signature=sbkTG7z9MJI0BzuPmG7JdhxCsH4%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2834708"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "4d2d1ea8c43e",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 2,
+      "title": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
+      "title_zh": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
+      "url": "https://www.ithome.com/1/047/867.htm",
+      "hot_value": null,
+      "summary_zh": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往美国任意一家苹果商店，办理退货或换货。通过苹果在线商店购买的商品，同样可以",
+      "thumbnail": null,
+      "published_at": "2026-12-26T05:28:13+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "IT之家 12 月 26 日消息，科技媒体 MacRumors 今天（12 月 26 日）发布博文，报道称苹果公司在美国开放礼品退货通道，用户如果在圣诞节期间收到不需要的苹果产品（ 购买渠道来自苹果官网 ）， 不需要通过送礼人代为退货，可以直接退回苹果换取礼品卡。 本次活动限于 11 月 6 日至 12 月 25 日期间购买或收到的礼物，最晚可在 1 月 8 日前退回。 IT之家访问苹果在美国专门设置的礼品退货页面，有产品序列号、订单号（或者包装盒上的 UPC 码），即可为通过苹果在线商店购买的大多数产品发起退货。 提交信息后，苹果会提供预付运费的运单。用户可自行打印，再预约快递公司上门取件，或把包裹送到快递网点。苹果收到退货后，会向用户发送电子 Apple 礼品卡邮件。 如果礼物购自苹果零售店，用户可以带着商品前往美国任意一家苹果商店，办理退货或换货。通过苹果在线商店购买的商品，同样可以",
+        "dedupe_key": "https://www.ithome.com/1/047/867.htm"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "9825807ea8e1",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 2,
+      "title": "⚡ SpaceX cut training a 3.6T AI model from over 6 months to 20 days, Musk says Elon Musk says SpaceX now trains a 3.6-trillion-parameter “looped” model on roughly 130 trillion tokens in about 20 days, running on 220,000 Nvidia GB300 chips. On its old JAX software stack, Musk wrote on X , the same ru",
+      "title_zh": "⚡ SpaceX 把训练 3.6T AI 模型从6个多月缩短到20天，马斯克说 埃隆·马斯克说 SpaceX 现在用约22万块 Nvidia GB300 芯片，在大约20天内用约130万亿 token 训练一个3.6万亿参数的“循环”模型。马斯克在 X 上写道，在旧的 JAX 软件栈上，同样的 ru",
+      "url": "https://t.me/aipost/9231",
+      "hot_value": "1.01K",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-26T07:04:01+00:00",
+      "extra": {
+        "channel": "aipost",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "e41ae23e5dba",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 2,
+      "title": "PEL春季赛公示期",
+      "title_zh": "PEL春季赛公示期",
+      "url": "https://s.weibo.com/weibo?q=%23PEL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%85%AC%E7%A4%BA%E6%9C%9F%23",
+      "hot_value": "834763",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "bcd69a1f76e2",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 2,
+      "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+      "title_zh": "Oswald | 官方预告 | 2 月 17 日 Disney+ 上线",
+      "url": "https://youtube.com/watch?v=RUEoBAXjhls",
+      "hot_value": "2275303",
+      "summary_zh": "迪士尼新动画《Oswald》预告，2月17日上线，经典幸运兔回归。",
+      "thumbnail": "https://i.ytimg.com/vi/RUEoBAXjhls/hqdefault.jpg",
+      "published_at": "2026-12-25T15:04:41Z",
+      "extra": {
+        "video_id": "RUEoBAXjhls",
+        "region": "US",
+        "channel": "Disney",
+        "description": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "836807d3737d",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 3,
+      "title": "侠客行",
+      "title_zh": "侠客行",
+      "url": "https://b23.tv/BV1TZSYzjENX",
+      "hot_value": "579335",
+      "summary_zh": null,
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/ff737a14f4b1e458de8141f7a35015b6f43065ad.jpg",
+      "published_at": "2026-12-25T01:32:11+00:00",
+      "extra": {
+        "bvid": "BV1TZSYzjENX",
+        "owner": "Xshan-AIGC"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "d940dc381847",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 3,
+      "title": "惠民生增后劲",
+      "title_zh": "惠民生增后劲",
+      "url": "https://www.douyin.com/search/%E6%83%A0%E6%B0%91%E7%94%9F%E5%A2%9E%E5%90%8E%E5%8A%B2",
+      "hot_value": "11100637",
+      "summary_zh": null,
+      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocB9MGfg8cLECCxeDAIeNIsAKi2ivAZ5IgEEJe~noop.jpeg?lk3s=bfd515bb&x-expires=1798293600&x-signature=0xBzX1J4ofs0Zr9JNN%2FqqNr3nMM%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2836551"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "ba7e57a3ceff",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 3,
+      "title": "99 元，给新的一年留一点惊喜",
+      "title_zh": "99 元，给新的一年留一点惊喜",
+      "url": "https://sspai.com/post/121563",
+      "hot_value": null,
+      "summary_zh": "几天前，我们把三款复古设备做成了盲盒。没想到喜欢这个玩法的朋友还挺多。 所以这一次我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。一共 400 份，每份 99 元包邮，少数派年度会员优惠 10 元，到手 89 元。 盲盒里有什么？ 这次我们一共准备了四款产品，每份盲盒随机包含其中一款。除此之外，我们还准备了一份适合新年假期的小彩蛋。 Quote/0 摘录墨水屏 可以把你写的那句新年祝福放到这块墨水屏上，也可以换成最近读到的一段话，或是订阅自己喜欢的 RSS 内容。 扭扭宝充电宝 内置 5000mAh 容量，支持最高 20W 有线快充和 15W 磁吸无线充电。它好玩的地方在于，你可以像装饰背包一样，给充电宝也别上一枚徽章。 查看更多产品介绍 这次我们给每个扭扭宝都配了一套专属徽章（款式随机），往机身上一扭就能装好。 口袋先知橙色限定版 想好问题，摇一摇，看看这块",
+      "thumbnail": null,
+      "published_at": "2026-12-26T04:01:08+00:00",
+      "extra": {
+        "feed_name": "少数派",
+        "tab": "tools",
+        "route": "/sspai/index",
+        "translate": false,
+        "description": "几天前，我们把三款复古设备做成了盲盒。没想到喜欢这个玩法的朋友还挺多。 所以这一次我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。一共 400 份，每份 99 元包邮，少数派年度会员优惠 10 元，到手 89 元。 盲盒里有什么？ 这次我们一共准备了四款产品，每份盲盒随机包含其中一款。除此之外，我们还准备了一份适合新年假期的小彩蛋。 Quote/0 摘录墨水屏 可以把你写的那句新年祝福放到这块墨水屏上，也可以换成最近读到的一段话，或是订阅自己喜欢的 RSS 内容。 扭扭宝充电宝 内置 5000mAh 容量，支持最高 20W 有线快充和 15W 磁吸无线充电。它好玩的地方在于，你可以像装饰背包一样，给充电宝也别上一枚徽章。 查看更多产品介绍 这次我们给每个扭扭宝都配了一套专属徽章（款式随机），往机身上一扭就能装好。 口袋先知橙色限定版 想好问题，摇一摇，看看这块",
+        "dedupe_key": "https://sspai.com/post/121563"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "3735ad766f36",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "nowcoder",
+      "rank": 3,
+      "title": "27校招国企offer帮选",
+      "title_zh": "27校招国企offer帮选",
+      "url": "https://www.nowcoder.com/feed/main/detail/6756739fed544a50831129f5a84df613",
+      "hot_value": "命中 1 个关键词",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "subsource": "rsshub",
+        "keyword_hit": [
+          "offer"
+        ],
+        "description": ""
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "54cfa5865eb3",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 3,
+      "title": "🔴 CVE Digest — 26 Dec 2026 2 critical vulnerabilities 🔴 CVE-2026-160131 · CVSS 9.8 @smenikdov /libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that... 🔴 CVE-2026-146900 · CVSS 9.9 In Solace Event Broker before 10.26.11.15216, an integer overflow ",
+      "title_zh": "🔴 CVE 摘要 — 2026年12月26日 2个严重漏洞 🔴 CVE-2026-160131 · CVSS 9.8 @smenikdov /libreoffice-convert 1.0.6之前版本在 convertWordFiles() 中存在 OS 命令注入漏洞，可... 🔴 CVE-2026-146900 · CVSS 9.9 Solace Event Broker 10.26.11.15216之前版本存在整数溢出",
+      "url": "https://t.me/cyber_security_feed/38530",
+      "hot_value": "17",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-26T05:07:09+00:00",
+      "extra": {
+        "channel": "cyber_security_feed",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "2059a97eb446",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 3,
+      "title": "财政加码投资于人厚植民生福祉",
+      "title_zh": "财政加码投资于人厚植民生福祉",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B4%A2%E6%94%BF%E5%8A%A0%E7%A0%81%E6%8A%95%E8%B5%84%E4%BA%8E%E4%BA%BA%E5%8E%9A%E6%A4%8D%E6%B0%91%E7%94%9F%E7%A6%8F%E7%A5%89%23",
+      "hot_value": "664350",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "abd04cdb3776",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 3,
+      "title": "Krillion But Every Plankton = Punishment",
+      "title_zh": "Krillion 但每个 Plankton = Punishment",
+      "url": "https://youtube.com/watch?v=Cu2Le1GsOzM",
+      "hot_value": "1779504",
+      "summary_zh": "搞笑游戏视频，Krillion玩法中每个浮游生物都变成惩罚。",
+      "thumbnail": "https://i.ytimg.com/vi/Cu2Le1GsOzM/hqdefault.jpg",
+      "published_at": "2026-12-25T13:42:16Z",
+      "extra": {
+        "video_id": "Cu2Le1GsOzM",
+        "region": "US",
+        "channel": "Joe Bart Games",
+        "description": "TRY OUT GAMER SUPPS AND USE CODE: Bart FOR 10% OFF AND FREE SHIPPING: https://gamersupps.gg/bart\n☆Socials:\n➥ Main Channel: https://www.youtube.com/@JoeBartolozzi\n➥ Philosophy Channel: https://www.youtube.com/@Joe-Bart-Philosophy\n➥ Vod Channel: https://www.youtube.com/channel/UC-lfGGqb5hHLBqVnVnWyrsw"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "2eeee27611f2",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 3
+        }
+      ]
+    }
+  ],
+  "dropped": [
     {
       "source": "bilibili",
       "rank": 1,
@@ -1038,6 +1670,43 @@
       ]
     },
     {
+      "source": "nowcoder",
+      "rank": 1,
+      "title": "一文讲清后端：28届找实习/秋招必学的10大核心知识点",
+      "title_zh": "一文讲清后端：28届找实习/秋招必学的10大核心知识点",
+      "url": "https://www.nowcoder.com/feed/main/detail/7466a4e63e274aaeb3e6856378903693",
+      "hot_value": "命中 1 个关键词",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "subsource": "rsshub",
+        "keyword_hit": [
+          "秋招"
+        ],
+        "description": ""
+      },
+      "days_on_board": 3,
+      "is_new": false,
+      "rank_delta": 0,
+      "cluster_id": "d9a218b11d19",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
       "source": "telegram",
       "rank": 1,
       "title": "🔴 CVE Digest — 25 Dec 2026 1 critical vulnerability 🔴 CVE-2026-143802 · CVSS 9.3 Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted... #CVE #Critical #Vulnerability",
@@ -1082,6 +1751,38 @@
       "cluster_id": "4baa39e13d1b",
       "cluster_size": 1,
       "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 1,
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "title_zh": "Travis Scott - Burn This Shit Down（出自 GTAVI: The Album）",
+      "url": "https://youtube.com/watch?v=vpx3xSFXfSo",
+      "hot_value": "5744972",
+      "summary_zh": "Travis Scott新歌《Burn This Shit Down》，GTA6",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
+      "published_at": "2026-12-23T20:00:07Z",
+      "extra": {
+        "video_id": "vpx3xSFXfSo",
+        "region": "US",
+        "channel": "Travis Scott",
+        "description": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 0,
+      "cluster_id": "e06ce496a9e0",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 1
+        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 1
@@ -1140,118 +1841,37 @@
       ]
     },
     {
-      "source": "feed",
+      "source": "nowcoder",
       "rank": 2,
-      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-      "title_zh": "城市漫步指南：如果在神户悠闲地「生活」一天",
-      "url": "https://sspai.com/post/121353",
-      "hot_value": null,
-      "summary_zh": "2026 年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份启程前往日本。我把这段旅行，当做是和太阳一起享受夏天的旅程。即使现在夏天早已过去，我依然觉得这段经历很值得分享。 我在关西前期的据点是神户，一方面是因为我有朋友在这里念书，另一方面是因为美利坚公园的几个海景酒店随便哪个住着都很舒服，很适合度假和旅居。 关西机场有直达神户三宫站的大巴，在机场 E 号门能找到上车点。大巴发车间隔约为 15 分钟，从关西机场到神户三宫站一小时左右。我四点半落地，六点就已经到达三宫站和朋友汇合了，整体时间比坐电车到大阪市区还要短。神户的交通也很便利，坐电车去关西的其他地方和大阪几乎一样方便。所以来关西旅居的话，神户是个不错的备选地。 2024 年我以一位游客的身份，",
-      "thumbnail": null,
-      "published_at": "2026-12-25T07:00:00+00:00",
-      "extra": {
-        "feed_name": "少数派",
-        "tab": "tools",
-        "route": "/sspai/index",
-        "translate": false,
-        "description": "2026 年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份启程前往日本。我把这段旅行，当做是和太阳一起享受夏天的旅程。即使现在夏天早已过去，我依然觉得这段经历很值得分享。 我在关西前期的据点是神户，一方面是因为我有朋友在这里念书，另一方面是因为美利坚公园的几个海景酒店随便哪个住着都很舒服，很适合度假和旅居。 关西机场有直达神户三宫站的大巴，在机场 E 号门能找到上车点。大巴发车间隔约为 15 分钟，从关西机场到神户三宫站一小时左右。我四点半落地，六点就已经到达三宫站和朋友汇合了，整体时间比坐电车到大阪市区还要短。神户的交通也很便利，坐电车去关西的其他地方和大阪几乎一样方便。所以来关西旅居的话，神户是个不错的备选地。 2024 年我以一位游客的身份，",
-        "dedupe_key": "https://sspai.com/post/121353"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "ad6bf87b65cf",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 2,
-      "title": "google-gemini/demolab",
-      "title_zh": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "hot_value": "560 stars today",
-      "summary_zh": "Gemini演示构建技能与脚本，可复现官方模型演示。",
+      "title": "27届秋招美团offer，全程经验与面经复盘",
+      "title_zh": "27届秋招美团offer，全程经验与面经复盘",
+      "url": "https://www.nowcoder.com/feed/main/detail/686c664e60754c69b0e3d0183842502e",
+      "hot_value": "命中 2 个关键词",
+      "summary_zh": null,
       "thumbnail": null,
       "published_at": null,
       "extra": {
-        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "language": "JavaScript"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "839c74bd3f62",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 2,
-      "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research",
-      "title_zh": "KRAKEN：一个用于多组学和健康研究的可溯源知识图谱",
-      "url": "https://doi.org/10.1093/nar/gkag1113",
-      "hot_value": null,
-      "summary_zh": "摘要 现有通用生物医学知识图谱往往聚焦疾病机制和药物重定位，多组学和健康相关内容代表性不足。KRAKEN（Knowledge Research & Analysis Kit for Evidence Networks）通过整合现有图谱（包括 Translator KG Open、RTX-KG2 和 ROBOKOP）与 RefMet、LIPID MAPS、NIH Common Data Elements、Polygenic Score Catalog 等专门来源，以及生物年龄和生物 BMI 等衍生健康指标来填补这一空白。生成的图谱横跨约2600万节点和约1.21亿条边，涵盖62种实体类型。KRAKEN 采用 Biolink Model 作为语义层，确保与 NIH NCATS Biomedical Data Translator 项目产出的标准化资源兼容。一个轻量模块化构建系统可重建全图（含实",
-      "thumbnail": null,
-      "published_at": "2026-12-22",
-      "extra": {
-        "subsource": "crossref",
-        "tier": "英文顶刊",
-        "journal": "Nucleic Acids Research",
-        "mode": "filter",
-        "issn": "1362-4962",
-        "doi": "10.1093/nar/gkag1113",
-        "description": "Abstract Existing general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types. KRAKEN adopts the Biolink Model as its semantic layer, ensuring compatibility with standardized resources emerging from the NIH NCATS Biomedical Data Translator program. A lightweight, modular build system rebuilds the full graph (including entity resolution), with peak memory consumption &lt;48 GB, and supports flexible inclusion or exclusion of sources, allowing the user to scope the graph to a domain of interest. Built-in analytical tools include multi-hop reasoning, subgraph extraction, text, vector and hybrid entity search, and enrichment analyses, all accessible through an interactive web interface, a REST API, and a Model Context Protocol server, the last enabling direct consumption by agentic and LLM-based systems. KRAKEN is freely available at https://app.krakenkg.com.",
-        "dedupe_key": "doi:10.1093/nar/gkag1113",
-        "topic_hit": [
-          "稀有细胞"
+        "subsource": "rsshub",
+        "keyword_hit": [
+          "秋招",
+          "offer"
         ],
-        "priority_rank": 1,
-        "keyword_hit": []
+        "description": ""
       },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "97202b33c945",
+      "days_on_board": 3,
+      "is_new": false,
+      "rank_delta": 0,
+      "cluster_id": "11d03e7360d8",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 3
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
           "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 2,
-      "title": "🛡 AI Hack Suspected in Korea Customs Leak South Korea 's customs agency says a hack exposed the data of about 860,000 people , and it suspects AI was involved. For anyone caught in it, that means personal details may be in the wrong hands. The AI part is still only a suspicion, so treat it with some",
-      "title_zh": "🛡 韩国海关泄露疑似涉及AI 韩国海关称一次黑客攻击泄露了约86万人的数据，并怀疑涉及AI。对受影响的人来说，这意味着个人信息可能落入坏人之手。AI那部分目前还只是怀疑，先当个参考",
-      "url": "https://t.me/tech/4249",
-      "hot_value": "467",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-25T09:04:15+00:00",
-      "extra": {
-        "channel": "technology",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3dcb2758dae4",
-      "cluster_size": 2,
-      "rank_history": [
+        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 2
@@ -1365,63 +1985,29 @@
       ]
     },
     {
-      "source": "jobs",
+      "source": "github",
       "rank": 3,
-      "title": "工程物流业务岗-专员岗（2027校招）",
-      "title_zh": "工程物流业务岗-专员岗（2027校招）",
-      "url": "https://www.iguopin.com/job/detail?id=232835945844443536&source=campus",
-      "hot_value": null,
-      "summary_zh": "【岗位职责】 1.参与工程物流方案设计，包含大件运输、多式联运方案编制，协同开展项目风险评估，保障方案合规落地。 2.跟进项目现场交付管理，统筹资源调配，监督装卸、仓储、运输作业，及时处置运输各类突发问题，保障设备交付。 3.负责项目成本核算与商务支持，测算物流项目费用、参与报价与商务谈判，跟踪项目成本并推动降本优化。 4.开展客户开发与维护，统筹营销资源，拜访大客户，搭建客户评价与分级管理体系，",
-      "thumbnail": null,
-      "published_at": "2026-12-24 17:06:15",
-      "extra": {
-        "subsource": "guopin",
-        "company": "中远海运工程物流有限公司",
-        "city": "北京",
-        "education": "硕士",
-        "company_type": "国企",
-        "recruitment_type": "校园招聘",
-        "keywords_hit": [
-          "工程"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "52bb7fde692b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "nowcoder",
-      "rank": 3,
-      "title": "offer选择",
-      "title_zh": "offer选择",
-      "url": "https://www.nowcoder.com/feed/main/detail/44366bbb0fcd475f9318c02bc945c2f1",
-      "hot_value": "命中 1 个关键词",
-      "summary_zh": null,
+      "title": "google/skills",
+      "title_zh": "google/skills",
+      "url": "https://github.com/google/skills",
+      "hot_value": "267 stars today",
+      "summary_zh": "谷歌官方代理技能，覆盖谷歌产品与技术。",
       "thumbnail": null,
       "published_at": null,
       "extra": {
-        "subsource": "rsshub",
-        "keyword_hit": [
-          "offer"
-        ],
-        "description": ""
+        "description": "Agent Skills for Google products and technologies",
+        "language": "Python"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "4d55540e2b2c",
+      "cluster_id": "537aa762aeae",
       "cluster_size": 1,
       "rank_history": [
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 4
+        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 3
@@ -1480,573 +2066,91 @@
       ]
     },
     {
-      "source": "youtube",
-      "rank": 3,
-      "title": "🔴LIVE | CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE",
-      "title_zh": "🔴直播 | 圣诞派对游戏特辑 | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE",
-      "url": "https://youtube.com/watch?v=8cbSFm5uvUE",
-      "hot_value": "1085503",
-      "summary_zh": "鹅鸭杀圣诞派对游戏直播，适合喜欢派对游戏的观众。",
-      "thumbnail": "https://i.ytimg.com/vi/8cbSFm5uvUE/hqdefault.jpg",
-      "published_at": "2026-12-25T07:35:16Z",
+      "source": "bilibili",
+      "rank": 4,
+      "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+      "title_zh": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+      "url": "https://b23.tv/BV1p5SbzFEJP",
+      "hot_value": "457885",
+      "summary_zh": null,
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/67b77fce1ee643ce3916eeec9e356ed114e3747f.jpg",
+      "published_at": "2026-12-25T03:00:01+00:00",
       "extra": {
-        "video_id": "8cbSFm5uvUE",
-        "region": "US",
-        "channel": "TheBurntPeanut",
-        "description": ""
+        "bvid": "BV1p5SbzFEJP",
+        "owner": "哔哩哔哩国创"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "12060eda9b4d",
+      "cluster_id": "089a90f9d3ec",
       "cluster_size": 1,
       "rank_history": [
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 3
-        }
-      ]
-    }
-  ],
-  "dropped": [
-    {
-      "source": "bilibili",
-      "rank": 1,
-      "title": "年度最好笑！拦一群演员在台上折磨！声乐老师解析周深&群星《小美满+好运来》！",
-      "title_zh": "年度最好笑！拦一群演员在台上折磨！声乐老师解析周深&群星《小美满+好运来》！",
-      "url": "https://b23.tv/BV1xkUrzvEMm",
-      "hot_value": "404010",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/b9bf60cbe5d4cefa35343b3fef0e65fb56865aa3.jpg",
-      "published_at": "2026-12-22T12:53:45+00:00",
-      "extra": {
-        "bvid": "BV1xkUrzvEMm",
-        "owner": "椰子老师yez"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "b3b95c3627dc",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 1,
-      "title": "俄乌节日停火正式启动",
-      "title_zh": "俄乌节日停火正式启动",
-      "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8",
-      "hot_value": "12101325",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0BC9qDyLpGfSp9YYLZZDetEC8rFIArJAQgAVS~noop.jpeg?lk3s=bfd515bb&x-expires=1798124400&x-signature=TTEbTGHnnrwllBciMeFDueB7Aqw%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2830678"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "5b9e4df758ab",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
+          "rank": 4
         }
       ]
     },
     {
       "source": "feed",
-      "rank": 1,
-      "title": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
-      "title_zh": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
-      "url": "https://www.ithome.com/1/047/002.htm",
+      "rank": 4,
+      "title": "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1",
+      "title_zh": "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1",
+      "url": "https://www.ithome.com/1/047/450.htm",
       "hot_value": null,
-      "summary_zh": "IT之家 12 月 24 日消息，今日，针对网传「优图实验室将进行裁撤」一事，腾讯方面回应鞭牛士称，大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求， 优图实验室将进行组织调整 ，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。 公开资料显示， 腾讯优图实验室成立于 2012 年 ，是腾讯旗下人工智能实验室，早期聚焦计算机视觉领域，涵盖人脸识别、图像识别、OCR 等技术方向，后期研究方向逐步拓展至多模态大模型和智能体。 据媒体此前报道，优图实验室负责人吴运声于 2007 年加入腾讯，先后负责 QQ 影音、QQ 旋风、QQ 浏览器、天天 P 图等产品；2012 年从零开始组建优图实验室，2022 年全面负责腾讯企点的产品研发与商业化工作。2026 年 3 月 22 日，腾讯云决定将吴运声辖下划归腾讯副总裁、腾讯云 CTO 王慧星负责。 I",
+      "summary_zh": "OpenAI 又走一员虎将！ Transformer 八子之一，同时也是核心贡献者的 Lukasz Kaiser 已确认离职 OpenAI。 有网友发现，他在 LinkedIn 上的 OpenAI 任职经历已经截止到今年 3 月。 随后，Kaiser 本人也下场确认，并调侃道：「我已经没有内部模型的访问权限了，现在和大家站在了同一起跑线上。」 AI 先驱，从 Transformer 到 o1 在 OpenAI 工作的近五年间，Kaiser 先后参与了 ChatGPT、GPT-4、GPT-5 等模型的研发，尤其深度参与了 OpenAI 推理模型的技术突破。 他还深度参与了 OpenAI 推理模型的研发。 在 OpenAI 公布的 o1 贡献名单中，他被列入七人推理研究领导团队；在 o3 贡献名单中，他也名列其中。 截至今年 12 月 1 日，Kaiser 的论文累计被引次数已超过 45 万",
       "thumbnail": null,
-      "published_at": "2026-12-24T08:47:01+00:00",
+      "published_at": "2026-12-25T06:34:27+00:00",
       "extra": {
         "feed_name": "IT之家",
         "tab": "ai",
         "route": "/ithome/it",
         "translate": false,
-        "description": "IT之家 12 月 24 日消息，今日，针对网传「优图实验室将进行裁撤」一事，腾讯方面回应鞭牛士称，大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求， 优图实验室将进行组织调整 ，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。 公开资料显示， 腾讯优图实验室成立于 2012 年 ，是腾讯旗下人工智能实验室，早期聚焦计算机视觉领域，涵盖人脸识别、图像识别、OCR 等技术方向，后期研究方向逐步拓展至多模态大模型和智能体。 据媒体此前报道，优图实验室负责人吴运声于 2007 年加入腾讯，先后负责 QQ 影音、QQ 旋风、QQ 浏览器、天天 P 图等产品；2012 年从零开始组建优图实验室，2022 年全面负责腾讯企点的产品研发与商业化工作。2026 年 3 月 22 日，腾讯云决定将吴运声辖下划归腾讯副总裁、腾讯云 CTO 王慧星负责。 I",
-        "dedupe_key": "https://www.ithome.com/1/047/002.htm"
+        "description": "OpenAI 又走一员虎将！ Transformer 八子之一，同时也是核心贡献者的 Lukasz Kaiser 已确认离职 OpenAI。 有网友发现，他在 LinkedIn 上的 OpenAI 任职经历已经截止到今年 3 月。 随后，Kaiser 本人也下场确认，并调侃道：「我已经没有内部模型的访问权限了，现在和大家站在了同一起跑线上。」 AI 先驱，从 Transformer 到 o1 在 OpenAI 工作的近五年间，Kaiser 先后参与了 ChatGPT、GPT-4、GPT-5 等模型的研发，尤其深度参与了 OpenAI 推理模型的技术突破。 他还深度参与了 OpenAI 推理模型的研发。 在 OpenAI 公布的 o1 贡献名单中，他被列入七人推理研究领导团队；在 o3 贡献名单中，他也名列其中。 截至今年 12 月 1 日，Kaiser 的论文累计被引次数已超过 45 万 ",
+        "dedupe_key": "https://www.ithome.com/1/047/450.htm"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "9aad7bcaac38",
+      "cluster_id": "38efac3bae5f",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 4
         }
       ]
     },
     {
       "source": "github",
-      "rank": 1,
-      "title": "mlflow/mlflow",
-      "title_zh": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "hot_value": "14 stars today",
-      "summary_zh": "MLflow：开源AI工程平台，助团队调试评估监控优化AI应用并控成本。",
+      "rank": 4,
+      "title": "NVIDIA/NOCA",
+      "title_zh": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "hot_value": "1,669 stars today",
+      "summary_zh": "英伟达开源桌面代理工具，可操控浏览器与终端，值得关注。",
       "thumbnail": null,
       "published_at": null,
       "extra": {
-        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python"
       },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "e4f96b33690e",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 1,
-      "title": "Socket traced malicious pyxcp releases to repository credential theft and malicious GitHub assets, finding the same executable in 49 of 52 examined repositories and more than 40 related UCX loader samples. Attribution remains unresolved. 🔗 https://cyber.hendryadrian.com/article/22542/socket-links-py",
-      "title_zh": "Socket追踪到恶意pyxcp发布到仓库凭据窃取和恶意GitHub资产，在检查的52个仓库中有49个发现同一可执行文件，还有40多个相关UCX加载器样本。归因仍未解决。🔗 https://cyber.hendryadrian.com/article/22542/socket-links-py",
-      "url": "https://t.me/cybernotif/40558",
-      "hot_value": "3",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-24T08:36:04+00:00",
-      "extra": {
-        "channel": "cybernotif",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "910538db64f8",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 1,
-      "title": "Anthropic破坏性扫描书籍",
-      "title_zh": "Anthropic破坏性扫描书籍",
-      "url": "https://s.weibo.com/weibo?q=%23Anthropic%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E4%B9%A6%E7%B1%8D%23",
-      "hot_value": "1095681",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "383c142f9281",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 2,
-      "title": "今晚24时油价将下调",
-      "title_zh": "今晚24时油价将下调",
-      "url": "https://www.douyin.com/search/%E4%BB%8A%E6%99%9A24%E6%97%B6%E6%B2%B9%E4%BB%B7%E5%B0%86%E4%B8%8B%E8%B0%83",
-      "hot_value": "11249521",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMC79YDiII4frPRmjk6GexzEBkhFEAraEIwAvf~noop.jpeg?lk3s=bfd515bb&x-expires=1798124400&x-signature=FTllgaqTIZe8nMbsW8%2BO18j7ipA%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2831190"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "e4bd66d6f480",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 2,
-      "title": "商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费",
-      "title_zh": "商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费",
-      "url": "https://www.ithome.com/1/046/999.htm",
-      "hot_value": null,
-      "summary_zh": "IT之家 12 月 24 日消息，今日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了明年扩内需的相关举措。 黄玲表示，商品消费方面， 商务部将加快智能产品推广应用，全链条扩大汽车消费 ，大力发展入境消费，实施零售业创新提升工程，推动商品消费持续扩容升级。服务消费方面，我们将深入实施服务消费提质惠民行动，推进新业态新模式新场景试点，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，更好满足不同群体的消费需求。 关于消费品以旧换新政策，今年，商务部扎实有序推进， 带动相关商品销售超 2.4 万亿元，惠及超 3 亿人次 ，有效推动消费提质升级。明年，我们将会同相关部门，进一步优化实施机制，更好发挥政策效能。 IT之家查询获悉，1-11 月，我国社会消费品零售总额 46.1 万亿元，增长 1.0%，其中，除汽车以外的消费品零售额增长 2.8%。 1-11 月，消费品以旧换新带动相",
-      "thumbnail": null,
-      "published_at": "2026-12-24T08:36:25+00:00",
-      "extra": {
-        "feed_name": "IT之家",
-        "tab": "ai",
-        "route": "/ithome/it",
-        "translate": false,
-        "description": "IT之家 12 月 24 日消息，今日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了明年扩内需的相关举措。 黄玲表示，商品消费方面， 商务部将加快智能产品推广应用，全链条扩大汽车消费 ，大力发展入境消费，实施零售业创新提升工程，推动商品消费持续扩容升级。服务消费方面，我们将深入实施服务消费提质惠民行动，推进新业态新模式新场景试点，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，更好满足不同群体的消费需求。 关于消费品以旧换新政策，今年，商务部扎实有序推进， 带动相关商品销售超 2.4 万亿元，惠及超 3 亿人次 ，有效推动消费提质升级。明年，我们将会同相关部门，进一步优化实施机制，更好发挥政策效能。 IT之家查询获悉，1-11 月，我国社会消费品零售总额 46.1 万亿元，增长 1.0%，其中，除汽车以外的消费品零售额增长 2.8%。 1-11 月，消费品以旧换新带动相",
-        "dedupe_key": "https://www.ithome.com/1/046/999.htm"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "0593f39d0f35",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 2,
-      "title": "pydantic/pydantic",
-      "title_zh": "pydantic/pydantic",
-      "url": "https://github.com/pydantic/pydantic",
-      "hot_value": "34 stars today",
-      "summary_zh": "Pydantic：用Python类型提示做数据校验，简洁可靠。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "Data validation using Python type hints",
-        "language": "Python"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "d5459698b741",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 2,
-      "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research.",
-      "title_zh": "KRAKEN：一个用于多组学和健康研究的可溯源知识图谱。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225927/",
-      "hot_value": null,
-      "summary_zh": "现有通用生物医学知识图谱往往聚焦疾病机制和药物重定位，多组学和健康相关内容代表性不足。KRAKEN（Knowledge Research & Analysis Kit for Evidence Networks）通过整合现有图谱（包括Translator KG Open、RTX-KG2和ROBOKOP）与RefMet、LIPID MAPS、NIH Common Data Elements、Polygenic Score Catalog等专门来源，以及生物年龄和生物BMI等衍生健康指标来填补这一空白。所得图谱覆盖约2600万个节点和约1.21亿条边、62种实体类型。KRAKEN采用Biolink Model作为语义层，确保与NIH NCATS Biomedical Data Translator项目推出的标准化资源兼容。轻量模块化构建系统可重建完整图谱（含实体解析），峰值内存<48 GB，并",
-      "thumbnail": null,
-      "published_at": "2026-12-22",
-      "extra": {
-        "subsource": "pubmed",
-        "journal": "Nucleic acids research",
-        "doi": "10.1093/nar/gkag1113",
-        "tier": "英文顶刊",
-        "mode": "filter",
-        "description": "Existing general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types. KRAKEN adopts the Biolink Model as its semantic layer, ensuring compatibility with standardized resources emerging from the NIH NCATS Biomedical Data Translator program. A lightweight, modular build system rebuilds the full graph (including entity resolution), with peak memory consumption <48 GB, and supports flexible inclusion or exclusion of sources, allowing the user to scope the graph to a domain of interest. Built-in analytical tools include multi-hop reasoning, subgraph extraction, text, vector and hybrid entity search, and enrichment analyses, all accessible through an interactive web interface, a REST API, and a Model Context Protocol server, the last enabling direct consumption by agentic and LLM-based systems. KRAKEN is freely available at https://app.krakenkg.com.",
-        "identifier": "43225927",
-        "dedupe_key": "doi:10.1093/nar/gkag1113",
-        "topic_hit": [
-          "稀有细胞"
-        ],
-        "priority_rank": 1,
-        "keyword_hit": []
-      },
-      "days_on_board": 2,
+      "days_on_board": 3,
       "is_new": false,
-      "rank_delta": 0,
-      "cluster_id": "97202b33c945",
+      "rank_delta": 14,
+      "cluster_id": "bc4e80306fb7",
       "cluster_size": 1,
       "rank_history": [
         {
           "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 2
+          "rank": 1
         },
         {
           "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 2,
-      "title": "🚀 AI agents built a 2-minute Voyager 1 film from raw C++ with no game engine Perplexity CEO Aravind Srinivas shared a 120-second film recreating Voyager 1's 1977 trip to interstellar space — built by Perplexity Computer using raw C++ and Vulkan, without a game engine. A swarm of Astra 6.3 and Opus 5",
-      "title_zh": "🚀 AI代理用原生C++做出了2分钟Voyager 1影片，没用游戏引擎 Perplexity CEO Aravind Srinivas分享了一部120秒影片，重现Voyager 1在1977年前往星际空间的旅程——由Perplexity Computer用原生C++和Vulkan制作，没有游戏引擎。一群Astra 6.3和Opus 5",
-      "url": "https://t.me/aipost/9211",
-      "hot_value": "1.46K",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-24T06:21:01+00:00",
-      "extra": {
-        "channel": "aipost",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "4e53357bb8d2",
-      "cluster_size": 1,
-      "rank_history": [
+          "rank": 18
+        },
         {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 2,
-      "title": "Anthropic收书85万公斤",
-      "title_zh": "Anthropic收书85万公斤",
-      "url": "https://s.weibo.com/weibo?q=%23Anthropic%E6%94%B6%E4%B9%A685%E4%B8%87%E5%85%AC%E6%96%A4%23",
-      "hot_value": "1032644",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "9a0d526b6be1",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 3,
-      "title": "2026年全年粮食收购量达4亿吨",
-      "title_zh": "2026年全年粮食收购量达4亿吨",
-      "url": "https://www.douyin.com/search/2026%E5%B9%B4%E5%85%A8%E5%B9%B4%E7%B2%AE%E9%A3%9F%E6%94%B6%E8%B4%AD%E9%87%8F%E8%BE%BE4%E4%BA%BF%E5%90%A8",
-      "hot_value": "11106172",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ogXZ8iAQIRGAsItLlsEEhsLfyjeC2DI3Qzese5~noop.jpeg?lk3s=bfd515bb&x-expires=1798124400&x-signature=j%2F8FEgi%2FIG33T4rvSRl1Saa0QDQ%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2831141"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3475b91f401a",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 3,
-      "title": "apache/kafka",
-      "title_zh": "apache/kafka",
-      "url": "https://github.com/apache/kafka",
-      "hot_value": "17 stars today",
-      "summary_zh": "Apache Kafka：分布式事件流平台，高吞吐实时数据处理首选。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "Apache Kafka - A distributed event streaming platform",
-        "language": "Java"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3b9286112dee",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 3,
-      "title": "Gen Threat Labs traced a Japan intrusion it attributes to Lazarus, linking a service-hosted stager to a rewritten BLINDINGCAN backdoor, DLL-sideloading loaders, a keylogger and browser-secret tools. Initial access remains unknown. 🔗 https://cyber.hendryadrian.com/article/22538/gen-digital-details-in",
-      "title_zh": "Gen Threat Labs追踪到一次它归因于Lazarus的日本入侵，把服务托管的stager与重写过的BLINDINGCAN后门、DLL侧加载加载器、键盘记录器和浏览器密钥工具联系起来。初始访问仍未知。🔗 https://cyber.hendryadrian.com/article/22538/gen-digital-details-in",
-      "url": "https://t.me/cybernotif/40557",
-      "hot_value": "13",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-24T04:00:04+00:00",
-      "extra": {
-        "channel": "cybernotif",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "1eb4080d8eaa",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 3,
-      "title": "何以中国长城脊梁",
-      "title_zh": "何以中国长城脊梁",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E9%95%BF%E5%9F%8E%E8%84%8A%E6%A2%81%23",
-      "hot_value": "619956",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "b576a52642a9",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "youtube",
-      "rank": 3,
-      "title": "Chasing My Monkey Friends Around as a Monkey",
-      "title_zh": "当猴子追我的猴子朋友",
-      "url": "https://youtube.com/watch?v=SZQ571WLAXU",
-      "hot_value": "1381925",
-      "summary_zh": "SMii7Y游戏视频：扮猴子追猴子，趣味标签游戏实况。",
-      "thumbnail": "https://i.ytimg.com/vi/SZQ571WLAXU/hqdefault.jpg",
-      "published_at": "2026-12-23T20:13:23Z",
-      "extra": {
-        "video_id": "SZQ571WLAXU",
-        "region": "US",
-        "channel": "SMii7Y",
-        "description": "Shout out Burg Tag for making a tag game about monkeys\n\nMERCH Available now! https://smii7y.store/\n\nUse code S7 on Gamer Supps for 10% OFF your order\nGet my GamerSupps flavor, GOOD here!: https://gamersupps.gg/s7\n\nCheck out my other channels!\nSolo Let's Play Channel: https://www.youtube.com/@SMii7Yp"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "eb2b652739b3",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 4,
-      "title": "当豌豆射手模仿寒冰?【动画】",
-      "title_zh": "当豌豆射手模仿寒冰?【动画】",
-      "url": "https://b23.tv/BV19oU2z8Efz",
-      "hot_value": "577711",
-      "summary_zh": null,
-      "thumbnail": "http://i2.hdslb.com/bfs/archive/ffd350f978b383599a667d0a02f9e40e0f308ad1.jpg",
-      "published_at": "2026-12-23T03:50:00+00:00",
-      "extra": {
-        "bvid": "BV19oU2z8Efz",
-        "owner": "青默ya"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "f5b4f80de2b5",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 4,
-      "title": "杜兰特率火箭大胜76人",
-      "title_zh": "杜兰特率火箭大胜76人",
-      "url": "https://www.douyin.com/search/%E6%9D%9C%E5%85%B0%E7%89%B9%E7%8E%87%E7%81%AB%E7%AE%AD%E5%A4%A7%E8%83%9C76%E4%BA%BA",
-      "hot_value": "10954769",
-      "summary_zh": null,
-      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/a18995c8b6fa4c02aac7774ec202ca03~noop.jpeg?lk3s=bfd515bb&x-expires=1798124400&x-signature=V4oLX9FuQZ0Ebh0UgHE3qL2HFjc%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2831072"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "9ce6b192a5f6",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "feed",
-      "rank": 4,
-      "title": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
-      "title_zh": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
-      "url": "https://www.36kr.com/p/4125655567159817",
-      "hot_value": null,
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-24T03:31:27+00:00",
-      "extra": {
-        "feed_name": "36Kr 热榜",
-        "tab": "ai",
-        "route": "/36kr/hot-list",
-        "translate": false,
-        "description": "",
-        "dedupe_key": "https://www.36kr.com/p/4125655567159817"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "c579261f69ff",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 4
         }
       ]
@@ -2059,7 +2163,7 @@
       "title": "ACL 2027 截止",
       "title_zh": "ACL 2027 截止",
       "url": "https://2027.aclweb.org/",
-      "hot_value": "距截止 12 天",
+      "hot_value": "距截止 11 天",
       "summary_zh": "Annual Meeting of the Association for Computational Linguistics · Kyoto, Japan · 官网",
       "thumbnail": null,
       "published_at": "2027-01-05T11:59:59+00:00",
@@ -2067,21 +2171,17 @@
         "subsource": "ai-deadlines",
         "conference": "ACL",
         "deadline": "2027-01-05T11:59:59+00:00",
-        "days_left": 12,
+        "days_left": 11,
         "link": "https://2027.aclweb.org/",
         "full_name": "Annual Meeting of the Association for Computational Linguistics",
         "location": "Kyoto, Japan"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "416521fdefd2",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 1
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 1
@@ -2104,6 +2204,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 1
         }
       ]
@@ -2114,7 +2218,7 @@
       "title": "ISMB 2027 截止",
       "title_zh": "ISMB 2027 截止",
       "url": "https://www.iscb.org/ismbeccb2027/",
-      "hot_value": "距截止 22 天",
+      "hot_value": "距截止 21 天",
       "summary_zh": "International Conference on Intelligent Systems for Molecular Biology · Copenhagen, Denmark · 官网",
       "thumbnail": null,
       "published_at": "2027-01-15T11:59:00+00:00",
@@ -2122,21 +2226,17 @@
         "subsource": "ai-deadlines",
         "conference": "ISMB",
         "deadline": "2027-01-15T11:59:00+00:00",
-        "days_left": 22,
+        "days_left": 21,
         "link": "https://www.iscb.org/ismbeccb2027/",
         "full_name": "International Conference on Intelligent Systems for Molecular Biology",
         "location": "Copenhagen, Denmark"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "ef8a16b9d93b",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 2
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 2
@@ -2159,6 +2259,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 2
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 2
         }
       ]
@@ -2169,7 +2273,7 @@
       "title": "ICML 2027 截止",
       "title_zh": "ICML 2027 截止",
       "url": "https://icml.cc/Conferences/2027",
-      "hot_value": "距截止 30 天",
+      "hot_value": "距截止 29 天",
       "summary_zh": "International Conference on Machine Learning · Riocentro, Rio de Janeiro, Brazil · 官网",
       "thumbnail": null,
       "published_at": "2027-01-23T11:59:59+00:00",
@@ -2177,21 +2281,17 @@
         "subsource": "ai-deadlines",
         "conference": "ICML",
         "deadline": "2027-01-23T11:59:59+00:00",
-        "days_left": 30,
+        "days_left": 29,
         "link": "https://icml.cc/Conferences/2027",
         "full_name": "International Conference on Machine Learning",
         "location": "Riocentro, Rio de Janeiro, Brazil"
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "4474d4863f59",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 3
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 3
@@ -2214,6 +2314,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 3
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 3
         }
       ]
@@ -2246,16 +2350,12 @@
           "deep learning"
         ]
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 1,
+      "rank_delta": 0,
       "cluster_id": "88e2afc407fe",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 9
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 10
@@ -2278,6 +2378,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 11
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 11
         }
       ]
@@ -2311,16 +2415,12 @@
           "机器学习"
         ]
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "21f183cb244e",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 22
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 22
@@ -2343,6 +2443,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 22
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 22
         }
       ]
@@ -2375,16 +2479,12 @@
           "智能体"
         ]
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "275b1142e536",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 23
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 23
@@ -2407,6 +2507,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 23
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 23
         }
       ]
@@ -2437,16 +2541,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "0f3899815dcb",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 25
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 24
@@ -2469,6 +2569,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 24
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 24
         }
       ]
@@ -2499,16 +2603,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "e3b383e32d83",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 26
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 25
@@ -2531,6 +2631,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 25
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 25
         }
       ]
@@ -2561,16 +2665,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "88d128bf6e20",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 27
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 26
@@ -2593,6 +2693,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 26
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 26
         }
       ]
@@ -2624,16 +2728,12 @@
           "deep learning"
         ]
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "a4f4bfe19170",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 28
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 27
@@ -2656,6 +2756,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 27
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 27
         }
       ]
@@ -2685,16 +2789,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "324c9bd85a8a",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 33
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 32
@@ -2717,6 +2817,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 32
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 32
         }
       ]
@@ -2746,16 +2850,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "310a944b177c",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 35
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 33
@@ -2778,6 +2878,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 33
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 33
         }
       ]
@@ -2807,17 +2911,13 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "bc134d4c6565",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 36
-        },
-        {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 34
         },
@@ -2840,55 +2940,9 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 34
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 34,
-      "title": "Nato jets down drone that entered Lithuanian airspace Nato fighter pilots have shot down a drone that entered Lithuania's airspace overnight, the Lithuanian president said. Authorities said the drone likely entered southern Lithuania, near the second-largest city of Kaunas, from neighbouring Belarus",
-      "title_zh": "北约战机击落进入立陶宛领空的无人机 立陶宛总统表示，北约战斗机飞行员夜间击落了一架进入立陶宛领空的无人机。当局称，该无人机很可能从邻国白俄罗斯进入立陶宛南部，靠近第二大城市考纳斯",
-      "url": "https://t.me/BBCWorld/83852",
-      "hot_value": "18.7K",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-09-15T10:00:02+00:00",
-      "extra": {
-        "channel": "BBCWorld",
-        "translate": true
-      },
-      "days_on_board": 23,
-      "is_new": false,
-      "rank_delta": 1,
-      "cluster_id": "e312e329d219",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 34
         },
         {
-          "run_at": "2026-12-20T08:22:39.433084+00:00",
-          "rank": 35
-        },
-        {
-          "run_at": "2026-12-21T09:08:55.499052+00:00",
-          "rank": 34
-        },
-        {
-          "run_at": "2026-12-22T09:09:24.687092+00:00",
-          "rank": 35
-        },
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 34
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 35
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 34
         }
       ]
@@ -2918,16 +2972,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "078fda71ed78",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 37
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 35
@@ -2950,6 +3000,10 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 35
         }
       ]
@@ -2957,50 +3011,109 @@
     {
       "source": "telegram",
       "rank": 35,
-      "title": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More",
-      "title_zh": "关于今天更新的所有信息以及Telegram 13年功能回顾——请查看我们的博客：https://telegram.org/blog/welcome-messages-buttons-TG-13 八月功能 1 • 2 • 3 • 4 • 5 • 更多",
-      "url": "https://t.me/telegram/460",
-      "hot_value": "3.41M",
+      "title": "Nato jets down drone that entered Lithuanian airspace Nato fighter pilots have shot down a drone that entered Lithuania's airspace overnight, the Lithuanian president said. Authorities said the drone likely entered southern Lithuania, near the second-largest city of Kaunas, from neighbouring Belarus",
+      "title_zh": "北约战机击落进入立陶宛领空的无人机 立陶宛总统表示，北约战斗机飞行员夜间击落了一架进入立陶宛领空的无人机。当局称，该无人机很可能从邻国白俄罗斯进入立陶宛南部，靠近第二大城市考纳斯",
+      "url": "https://t.me/BBCWorld/83852",
+      "hot_value": "18.8K",
       "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-08-26T19:12:34+00:00",
+      "published_at": "2026-09-15T10:00:02+00:00",
       "extra": {
-        "channel": "telegram",
+        "channel": "BBCWorld",
         "translate": true
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 1,
-      "cluster_id": "11f6d587426c",
-      "cluster_size": 2,
+      "rank_delta": -1,
+      "cluster_id": "e312e329d219",
+      "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 35
-        },
-        {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
-          "rank": 36
+          "rank": 35
         },
         {
           "run_at": "2026-12-21T09:08:55.499052+00:00",
-          "rank": 35
+          "rank": 34
         },
         {
           "run_at": "2026-12-22T09:09:24.687092+00:00",
-          "rank": 36
+          "rank": 35
         },
         {
           "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 35
+          "rank": 34
         },
         {
           "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 36
+          "rank": 35
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 34
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 35
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 36,
+      "title": "技术工程师",
+      "title_zh": "技术工程师",
+      "url": "https://www.iguopin.com/job/detail?id=229657760407490739&source=social",
+      "hot_value": null,
+      "summary_zh": "工作内容 1、负责工程车辆发动机系统、传动系统、结构件等各部分研究设计和开发设计计算，图纸设计以及相应的技术文档的编制。 2、熟悉加工工艺、具备机械设计计算、结构件受力分析能力。 3、处理公司其他业务模块关于整机各部分问题的技术支持。 4、了解并调查研究国内外最新的整机结构特点及技术发展方向。 5、上级领导交办的其他工作。 任职要求 1、机电、车辆、采矿、软件类相关专业本科及以上学历，具备所学专业",
+      "thumbnail": null,
+      "published_at": "2026-12-02 18:46:09",
+      "extra": {
+        "subsource": "guopin",
+        "company": "北京安期生技术有限公司",
+        "city": "北京-顺义区",
+        "education": "本科",
+        "company_type": "国企",
+        "recruitment_type": "社会招聘",
+        "keywords_hit": [
+          "技术"
+        ],
+        "is_central_soe": false,
+        "is_state_owned": true
+      },
+      "days_on_board": 24,
+      "is_new": false,
+      "rank_delta": 2,
+      "cluster_id": "1bb95b9dac93",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 32
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 37
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 33
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 33
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 41
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 38
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 36
         }
       ]
     },
@@ -3029,16 +3142,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "7865cd95892f",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 38
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 36
@@ -3061,6 +3170,60 @@
         },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 36
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 36,
+      "title": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More",
+      "title_zh": "关于今天更新的所有信息以及Telegram 13年功能回顾——请查看我们的博客：https://telegram.org/blog/welcome-messages-buttons-TG-13 八月功能 1 • 2 • 3 • 4 • 5 • 更多",
+      "url": "https://t.me/telegram/460",
+      "hot_value": "3.44M",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-08-26T19:12:34+00:00",
+      "extra": {
+        "channel": "telegram",
+        "translate": true
+      },
+      "days_on_board": 24,
+      "is_new": false,
+      "rank_delta": -1,
+      "cluster_id": "79ff1ea48dee",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-20T08:22:39.433084+00:00",
+          "rank": 36
+        },
+        {
+          "run_at": "2026-12-21T09:08:55.499052+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-22T09:09:24.687092+00:00",
+          "rank": 36
+        },
+        {
+          "run_at": "2026-12-23T08:55:21.502206+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-24T09:00:45.362873+00:00",
+          "rank": 36
+        },
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
           "rank": 36
         }
       ]
@@ -3068,65 +3231,6 @@
     {
       "source": "jobs",
       "rank": 38,
-      "title": "技术工程师",
-      "title_zh": "技术工程师",
-      "url": "https://www.iguopin.com/job/detail?id=229657760407490739&source=social",
-      "hot_value": null,
-      "summary_zh": "工作内容 1、负责工程车辆发动机系统、传动系统、结构件等各部分研究设计和开发设计计算，图纸设计以及相应的技术文档的编制。 2、熟悉加工工艺、具备机械设计计算、结构件受力分析能力。 3、处理公司其他业务模块关于整机各部分问题的技术支持。 4、了解并调查研究国内外最新的整机结构特点及技术发展方向。 5、上级领导交办的其他工作。 任职要求 1、机电、车辆、采矿、软件类相关专业本科及以上学历，具备所学专业",
-      "thumbnail": null,
-      "published_at": "2026-12-02 18:46:09",
-      "extra": {
-        "subsource": "guopin",
-        "company": "北京安期生技术有限公司",
-        "city": "北京-顺义区",
-        "education": "本科",
-        "company_type": "国企",
-        "recruitment_type": "社会招聘",
-        "keywords_hit": [
-          "技术"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": true
-      },
-      "days_on_board": 23,
-      "is_new": false,
-      "rank_delta": 3,
-      "cluster_id": "1bb95b9dac93",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 33
-        },
-        {
-          "run_at": "2026-12-20T08:22:39.433084+00:00",
-          "rank": 32
-        },
-        {
-          "run_at": "2026-12-21T09:08:55.499052+00:00",
-          "rank": 37
-        },
-        {
-          "run_at": "2026-12-22T09:09:24.687092+00:00",
-          "rank": 33
-        },
-        {
-          "run_at": "2026-12-23T08:55:21.502206+00:00",
-          "rank": 33
-        },
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 41
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 38
-        }
-      ]
-    },
-    {
-      "source": "jobs",
-      "rank": 40,
       "title": "生物制品销售经理",
       "title_zh": "生物制品销售经理",
       "url": "https://www.iguopin.com/job/detail?id=229500252313358330&source=social",
@@ -3147,16 +3251,12 @@
         "is_central_soe": false,
         "is_state_owned": true
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 3,
+      "rank_delta": 2,
       "cluster_id": "aec39fc1264b",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 36
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 35
@@ -3180,12 +3280,16 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 40
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 38
         }
       ]
     },
     {
       "source": "jobs",
-      "rank": 46,
+      "rank": 44,
       "title": "区块链特别研究助理",
       "title_zh": "区块链特别研究助理",
       "url": "https://www.iguopin.com/job/detail?id=228929459833802741&source=social",
@@ -3206,16 +3310,12 @@
         "is_central_soe": false,
         "is_state_owned": false
       },
-      "days_on_board": 23,
+      "days_on_board": 24,
       "is_new": false,
-      "rank_delta": 3,
+      "rank_delta": 2,
       "cluster_id": "c72f8e6ed70b",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-19T08:05:14.810569+00:00",
-          "rank": 42
-        },
         {
           "run_at": "2026-12-20T08:22:39.433084+00:00",
           "rank": 39
@@ -3239,6 +3339,10 @@
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 46
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 44
         }
       ]
     }
