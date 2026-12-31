@@ -1,556 +1,1496 @@
 {
-  "generated_at": "2026-12-30T09:32:49.018886+00:00",
+  "generated_at": "2026-12-31T09:36:37.122761+00:00",
   "rising": [
     {
-      "source": "papers",
-      "rank": 47,
-      "title": "Teaching Large Language Models Spatial Intercellular Regulatory Relationships",
-      "title_zh": "教大语言模型空间细胞间调控关系",
-      "url": "http://arxiv.org/abs/2612.33516v2",
+      "source": "jobs",
+      "rank": 59,
+      "title": "Data Science Intern (Data Analytics & AI) 108216",
+      "title_zh": "Data Science Intern (Data Analytics & AI) 108216",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern--Data-Analytics---AI-_R108216",
       "hot_value": null,
-      "summary_zh": "多细胞组织中的细胞处于空间组织的微环境中，细胞间交互塑造基因表达和细胞功能。因此解析细胞状态-生态位关系是理解调控组织发育、稳态和疾病的调控网络的基础。然而现有方法通常需要数据集特定训练，架构上对未见细胞类型和基因的泛化能力受限，这些关系跨基因面板、细胞类型和组织的可迁移性 largely 未探索。这里我们提出CS2（Cell Sentence Spatial），一个空间后训练的大语言模型，用于学习和预测细胞间调控关系。CS2把细胞的生态位表示为一组句子，每个句子编码邻近细胞的基因表达谱、空间位置和细胞类型，并预测目标基因相对其细胞类型特异表达基线是上调还是下调。我们组装了基于成像的人类空间转录组数据集，涵盖412个组织切片、三种成像技术的1150万个细胞。后训练结合了8.987亿直接问答对和4.238亿成对比较，处理了$7.6 \\times 10^{10}$个token。在覆盖未见器官、",
+      "summary_zh": "Business Unit WeiXin Group(WXG) is responsible for the construction and operation of the Weixin ecosystem and leveraging Weixin's open platforms such as Official Accounts, Mini Programs, Weixin Pay, W",
       "thumbnail": null,
-      "published_at": "2026-12-20T17:49:18Z",
+      "published_at": "2026年10月05日",
       "extra": {
-        "subsource": "arxiv",
-        "field": "q-bio.GN",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "all",
-        "description": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions. Deciphering cell state-niche relationships is therefore fundamental to understanding the regulatory networks governing tissue development, homeostasis, and disease. However, existing methods typically require dataset-specific training and are architecturally constrained in their ability to generalize to unseen cell types and genes, leaving the transferability of these relationships across gene panels, cell types, and tissues largely unexplored. Here, we introduce CS2 (Cell Sentence Spatial), a spatially post-trained large language model for learning and predicting intercellular regulatory relationships. CS2 represents a cell's niche as a collection of sentences, each encoding a neighboring cell's gene expression profile, spatial location, and cell type, and predicts whether a target gene is up- or downregulated relative to its cell-type-specific expression baseline. We assembled human imaging-based spatial transcriptomics datasets comprising 11.5 million cells across 412 tissue sections and three imaging technologies. Post-training combined 898.7 million direct question--answer pairs with 423.8 million pairwise comparisons and processed $7.6 \\times 10^{10}$ tokens. Through zero-shot evaluation on held-out datasets spanning unseen organs, genes, and cell types across all three imaging technologies, we demonstrate that CS2 predicts niche-associated gene expression changes without fine-tuning. Together, CS2 establishes a generalizable framework for learning spatial intercellular regulatory relationships using LLMs and demonstrates the transferability of cell state-niche relationships across diverse human tissues and spatial transcriptomics datasets.",
-        "identifier": "2612.33516",
-        "dedupe_key": "arxiv:2612.33516",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": []
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 4,
-      "cluster_id": "128b026917ef",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 51
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 47
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 42,
-      "title": "Towards Image-Oriented Supervision via Gene Expression Deconvolution",
-      "title_zh": "走向面向图像的监督：通过基因表达反卷积",
-      "url": "http://arxiv.org/abs/2612.40632v1",
-      "hot_value": null,
-      "summary_zh": "分析H&E染色全切片图像中的细胞组成通常需要费力的细胞级标注。为了实现无标注估计，我们用空间转录组学结合单细胞RNA测序反卷积作为弱监督，直接从H&E图像块预测细胞类型比例。但分子身份和视觉外观之间的差异带来了大量标签噪声。我们用两个关键组件解决这个问题：1）基因到图像的类别映射，把形态上无法区分的类型聚合成视觉上一致的类别；2）稳健的训练方案，包含一致性正则器和比例感知集成。在三个公开数据集上的实验表明，我们的方法优于改造过的SOTA基线，消融实验衡量了两个组件在弱监督、连续监督和不平衡监督下的贡献。",
-      "thumbnail": null,
-      "published_at": "2026-12-24T09:07:21Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "cs.CV",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "filter",
-        "description": "Analyzing cellular composition in H&E-stained whole-slide images typically requires laborious cell-level annotations. To achieve annotation-free estimation, we use spatial transcriptomics with single cell RNA sequencing deconvolution as weak supervision to predict cell-type proportions directly from H\\&E patches. However, the discrepancy between molecular identity and visual appearance introduces substantial label noise. We address this with two key components: 1) a gene-to-image category mapping that aggregates morphologically indistinguishable types into visually coherent categories, and 2) a robust training scheme featuring a consistency regularizer and a proportion-aware ensemble. Experiments on three public datasets show that our method outperforms adapted state-of-the-art baselines, and ablations measure the contribution of both components under weak, continuous, and imbalanced supervision.",
-        "identifier": "2612.40632",
-        "dedupe_key": "arxiv:2612.40632",
-        "topic_hit": [
-          "稀有细胞",
-          "生物信息"
-        ],
-        "priority_rank": 1,
-        "keyword_hit": []
-      },
-      "days_on_board": 6,
-      "is_new": false,
-      "rank_delta": 3,
-      "cluster_id": "1c8d665e179b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 42
-        },
-        {
-          "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 42
-        },
-        {
-          "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 42
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 42
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 45
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 42
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 43,
-      "title": "Endogenous negative controls resolve missing-control bias in human atlases",
-      "title_zh": "内源性阴性对照解决人类图谱中缺失对照的偏差",
-      "url": "http://arxiv.org/abs/2612.40173v1",
-      "hot_value": null,
-      "summary_zh": "把人类单细胞图谱转化到临床医学面临一个普遍悖论：大多数患者活检缺乏匹配的局部健康对照。活检的伦理障碍、死后生物样本库的差异以及肿瘤邻近正常组织的场癌化，迫使人们依赖外部图谱或基础模型，而这些会把疾病生物学与队列和处理偏移混在一起。在六个器官（>2,000名供体）中，外部参照产生高达64.6%的生物学零假设假发现，在参照互换时逆转高达39.1%的小胶质细胞疾病方向，并使1亿细胞的基础模型对队列偏移的敏感度比对阿尔茨海默病生物学的敏感度高1.92-2.46倍。这里我们提出证据约束神经参照学习（ENRL），利用每次活检中共同采样的非目标细胞类型作为内部阴性对照，在四条操作规则和校准的95%置信界下消除队列偏移。在五个器官中，ENRL将零假设假阳性降低3.8-4.4倍，将置信界收窄43.7%，在1,228名脑供体中以蛋白质组学确认减少了虚假的跨疾病收敛（比值比3.01），无需重新训练就能标记跨器官",
-      "thumbnail": null,
-      "published_at": "2026-12-24T02:02:41Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "q-bio.QM",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "all",
-        "description": "Translating human single-cell atlases into clinical medicine faces a pervasive paradox: most patient biopsies lack matched local healthy controls. Ethical barriers to biopsy, post-mortem biobank divergence and field cancerization in tumour-adjacent normal tissue force reliance on external atlases or foundation models that confound disease biology with cohort and processing shifts. Across six organs (>2,000 donors), external referencing produces up to 64.6% biological-null false discoveries, reverses up to 39.1% of microglial disease directions across reference swaps and leaves 100-million-cell foundation models 1.92-2.46-fold more sensitive to cohort shifts than to Alzheimer's biology. Here we introduce Evidence-Constrained Neural Reference Learning (ENRL), using co-sampled non-target cell types per biopsy as internal negative controls to remove cohort shifts under four operating rules with calibrated 95% confidence bounds. Across five organs, ENRL cuts null false positives 3.8-4.4-fold and narrows confidence bounds 43.7%, reduces spurious cross-disorder convergence across 1,228 brain donors with proteomic confirmation (odds ratio 3.01), flags cross-organ single-cell versus single-nucleus capture artefacts without retraining (11.4-fold enrichment) and exposes macrophage-enriched immune-checkpoint inversion in lung cancer. By recasting co-sampled bystander cell types as endogenous negative controls, this work shifts reference-based genomics from heuristic batch correction to principled inference.",
-        "identifier": "2612.40173",
-        "dedupe_key": "arxiv:2612.40173",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "foundation model"
+        "company": "腾讯",
+        "city": "新加坡",
+        "keywords_hit": [
+          "AI for Science"
         ]
       },
-      "days_on_board": 6,
+      "days_on_board": 29,
       "is_new": false,
-      "rank_delta": 3,
-      "cluster_id": "0405bf4c17ee",
+      "rank_delta": 15,
+      "cluster_id": "5af75ecaf321",
       "cluster_size": 1,
       "rank_history": [
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 44
+          "rank": 63
         },
         {
           "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 44
+          "rank": 59
         },
         {
           "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 44
+          "rank": 66
         },
         {
           "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 44
+          "rank": 61
         },
         {
           "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 46
+          "rank": 71
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 43
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 44,
-      "title": "A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics",
-      "title_zh": "简单邻域基线难以超越：空间转录组中掩码基因预测的防泄漏、患者留出评估",
-      "url": "http://arxiv.org/abs/2612.37767v1",
-      "hot_value": null,
-      "summary_zh": "从已测基因预测未测基因在空间转录组中很常见，邻域条件模型据称能从空间上下文获益。但当目标在相邻 spot 中仍可见、数据按 spot 划分、且缺少简单基线时，这类报告难以解读。我们在透明细胞肾细胞癌（两个 12 例队列和一个独立的 8 供体研究）和前列腺癌（44 名患者）的 Visium 数据上评估掩码基因预测，在每个 spot 中隐藏目标、留出整个患者、并预先指定决策规则。最大的捷径使结果变化达到真实空间效应的数倍：按 spot 划分使误差降低 8-10%；在样本内协议下运行我们实现的先前多视图模型（树更少）使其准确率提高 14%，从比我们的基线差变为好 6-9%。无泄漏时，对邻居均值做岭回归在肾癌中比仅用 spot 的模型平均降低约 1.5% 的均方根误差，每个留出病例都有改善，在前列腺癌中降低 1.1%。在肾癌中，它优于图神经网络和三个现有模型。增益需要真实邻居；166 个可测基因中",
-      "thumbnail": null,
-      "published_at": "2026-12-22T16:26:26Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "q-bio.GN",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "all",
-        "description": "Predicting unmeasured genes from measured ones is common in spatial transcriptomics, and neighbor-conditioned models are reported to benefit from spatial context. Such reports are hard to interpret when targets remain visible in neighboring spots, data are split by spot, and simple baselines are absent. We evaluated masked-gene prediction on Visium data from clear-cell renal cell carcinoma (two 12-case cohorts and an independent eight-donor study) and prostate cancer (44 patients), hiding targets in every spot, holding out whole patients, and pre-specifying decision rules. The largest shortcuts changed results by several times the true spatial effect: splitting by spot lowered error by 8-10%, and running our implementation of a prior multiview model under a within-sample protocol (with fewer trees) made it 14% more accurate, from worse than our baseline to 6-9% better. Without leakage, ridge regression on neighbor averages lowered root-mean-square error over a spot-only model by about 1.5% on average in kidney cancer, improving every held-out case, and by 1.1% in prostate cancer. In kidney cancer, it outperformed graph neural networks and three existing models. The gain required real neighbors; 124 of 166 testable genes improved significantly (FDR 10%) and none worsened significantly. The gain held across normalizations and after depth residualization, although a depth-covariate test was not significant in one cohort. Only ~15% of within-section variance was reproducible at half depth. Spatial imputation methods should be tested on held-out patients with targets hidden everywhere; for cohorts of this size, a simple linear model is a sufficient default.",
-        "identifier": "2612.37767",
-        "dedupe_key": "arxiv:2612.37767",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "graph neural network"
-        ]
-      },
-      "days_on_board": 7,
-      "is_new": false,
-      "rank_delta": 3,
-      "cluster_id": "4a75c95a4da4",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 46
+          "rank": 74
         },
         {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 45
-        },
-        {
-          "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 45
-        },
-        {
-          "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 44
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 45,
-      "title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
-      "title_zh": "高斯混合模型的可扩展监督最优传输",
-      "url": "http://arxiv.org/abs/2612.37146v1",
-      "hot_value": null,
-      "summary_zh": "概率分布之间的最优传输（OT）距离关键取决于地面度量，它定义了观测之间移动质量的成本。在高维设置中，固定的地面度量（如欧氏距离）可能使OT距离反映任务无关的变化而非低维类别结构，限制了OT在分类和聚类等任务中的应用。监督OT通过学习参数化地面度量来解决这一问题，使诱导的OT距离反映类别结构。然而，现有针对点云的方法随观测数量呈二次至三次方扩展。我们提出一个针对高斯混合模型（GMM）的可扩展监督OT框架，将地面度量学习从观测提升到混合分量，用较小的分量级问题替代大型点云OT问题，其传输成本具有闭式解。我们定义GMM之间可学习的Wasserstein型距离，其地面度量为高斯分量之间的广义Bures-Wasserstein（GBW）距离，参数化为分量到低维潜在空间的投影。为进一步提高可扩展性，我们引入GBW度量的对角近似，将比较分量协方差的成本从潜在维度的三次方降至线性。我们用潜在互信息和学习映",
-      "thumbnail": null,
-      "published_at": "2026-12-22T14:20:24Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "cs.LG",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "filter",
-        "description": "Optimal Transport (OT) distances between probability distributions depend critically on the ground metric, which defines the cost of moving mass between observations. In high-dimensional settings, fixed ground metrics like the Euclidean distance can make OT distances reflect task-irrelevant variation rather than low-dimensional class structure, limiting OT in tasks such as classification and clustering. Supervised OT addresses this by learning a parameterized ground metric such that the induced OT distance reflects class structure. However, existing approaches for point clouds scale quadratically to cubically with the number of observations. We propose a scalable supervised OT framework for Gaussian Mixture Models (GMMs) that lifts ground metric learning from observations to mixture components, replacing large point-cloud OT problems with smaller component-level problems whose transport costs admit closed forms. We define a learnable Wasserstein-type distance between GMMs whose ground metric is the Generalized Bures-Wasserstein (GBW) distance between Gaussian components, parameterized as a projection of the components into a low-dimensional latent space. For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension. We bound the resulting approximation error by the latent mutual information and the Frobenius norm of the learned map. Regularizing both terms controls this error, and the mutual information term reduces the rotational ambiguity of the latent axes, which supports interpretability. Across synthetic and scRNA-seq benchmarks, our method with the diagonal approximation significantly improves classification and clustering over fixed-metric GMM-based OT and performs competitively with point-cloud baselines at substantially lower OT computation time.",
-        "identifier": "2612.37146",
-        "dedupe_key": "arxiv:2612.37146",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "benchmark"
-        ]
-      },
-      "days_on_board": 8,
-      "is_new": false,
-      "rank_delta": 3,
-      "cluster_id": "cee5101c5e04",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 46
-        },
-        {
-          "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 46
-        },
-        {
-          "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 48
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 48
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 48
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 45
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 46,
-      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-      "title_zh": "用结构曲率分解建模未见数据可准确预测多种情境下的基因表达",
-      "url": "http://arxiv.org/abs/2612.31348v1",
-      "hot_value": null,
-      "summary_zh": "具有涌现行为的自然系统常沿高维空间的低维非线性流形组织。例如，尽管人类基因组有数万个基因，基因组学的系统性研究仍然富有成效，因为细胞依赖协调的基因程序产生低维表型。为从数据中揭示这种组织，许多非线性降维技术通过沿低维空间保留测量高维数据的结构来构建模型。然而，非线性会产生过度扭曲，导致模型参数难以解释，并对来自先前未见条件的新的分布外（OOD）数据预测不准确。我们通过称为结构曲率分解（SCD）的过程解决这些局限。SCD对降维中的所有扭曲产生数学上完整的分解，并选择性正则化它们，以建模和外推不仅数据本身、还有生成数据的底层物理过程的结构，从而实现准确的OOD预测。为展示其效用，我们将SCD应用于单细胞RNA测序（scRNA-seq）和批量RNA-seq数据集，涵盖发育、细胞分化和癌症基因表达，发现SCD在预测未见条件和时间点的基因表达谱方面优于其他方法，更重要的是它提供一致的潜在嵌入，同时保",
-      "thumbnail": null,
-      "published_at": "2026-12-18T18:54:15Z",
-      "extra": {
-        "subsource": "arxiv",
-        "field": "cs.LG",
-        "doi": null,
-        "tier": "预印本",
-        "mode": "filter",
-        "description": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
-        "identifier": "2612.31348",
-        "dedupe_key": "arxiv:2612.31348",
-        "topic_hit": [
-          "生物信息"
-        ],
-        "priority_rank": 2,
-        "keyword_hit": [
-          "dimensionality reduction"
-        ]
-      },
-      "days_on_board": 10,
-      "is_new": false,
-      "rank_delta": 3,
-      "cluster_id": "2ab3d0d212ae",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 48
-        },
-        {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 47
-        },
-        {
-          "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 49
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 49
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 49
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 46
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 2,
-      "title": "BitterSecurity/Decepticon",
-      "title_zh": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "hot_value": "2,508 stars today",
-      "summary_zh": "面向红队的自主黑客智能体，安全攻防研究与演练可关注。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "68598f67b64d",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 4
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 7,
-      "title": "Panniantong/Agent-Reach",
-      "title_zh": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "hot_value": "1,676 stars today",
-      "summary_zh": "Agent-Reach：让AI用命令行读搜全网，零API费，扩展视野利器。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python"
-      },
-      "days_on_board": 3,
-      "is_new": false,
-      "rank_delta": 2,
-      "cluster_id": "8dd87a9fef63",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 3
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 9
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 7
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 59
         }
       ]
     },
     {
       "source": "jobs",
-      "rank": 5,
-      "title": "核安保、核材料及国际合作管理岗",
-      "title_zh": "核安保、核材料及国际合作管理岗",
-      "url": "https://www.iguopin.com/job/detail?id=233575711883922143&source=social",
+      "rank": 60,
+      "title": "Data Science Intern 108312",
+      "title_zh": "Data Science Intern 108312",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern_R108312",
       "hot_value": null,
-      "summary_zh": "【工作内容】 负责核安保技术审评及监督检查工作；负责安全保卫管理技术支持工作；负责核材料管制技术审评及监督检查工作；负责国际公约履约、国际合作策略研究及对外技术合作项目管理等工作。 【任职条件】 1.大学英语六级，具备较强的英语听说读写能力； 2.具备较强的沟通协调能力、公文写作能力； 3.专业（代码）：仪器科学与技术（0804）、电气工程（0808）、信息与通信工程（0810）、控制科学与工程（",
+      "summary_zh": "About the Hiring Team Level Infinite is Tencent’s global gaming brand. It is a global game publisher offering a comprehensive network of services for games, development teams, and studios around the w",
       "thumbnail": null,
-      "published_at": "2026-12-29 21:48:41",
+      "published_at": "2026年12月18日",
       "extra": {
-        "subsource": "guopin",
-        "company": "国家核安保技术中心",
-        "city": "北京-房山区",
-        "education": "硕士",
-        "company_type": "事业单位",
-        "recruitment_type": "社会招聘",
+        "company": "腾讯",
+        "city": "新加坡",
         "keywords_hit": [
-          "技术"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": false
+          "AI for Science"
+        ]
       },
-      "days_on_board": 2,
+      "days_on_board": 13,
       "is_new": false,
-      "rank_delta": 1,
-      "cluster_id": "d0a97d555bb6",
+      "rank_delta": 15,
+      "cluster_id": "00ed262a6a26",
       "cluster_size": 1,
       "rank_history": [
         {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 64
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 60
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 67
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 62
+        },
+        {
           "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 6
+          "rank": 72
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 75
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 60
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 61,
+      "title": "Data Science Intern 108213",
+      "title_zh": "Data Science Intern 108213",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
+      "hot_value": null,
+      "summary_zh": "About the Hiring Team Level Infinite is Tencent’s global gaming brand. It is a global game publisher offering a comprehensive network of services for games, development teams, and studios around the w",
+      "thumbnail": null,
+      "published_at": "2026年12月01日",
+      "extra": {
+        "company": "腾讯",
+        "city": "帕罗奥多",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "e1f14cba32ec",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 65
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 61
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 68
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 63
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 73
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 76
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 62,
+      "title": "腾讯云-AgentRuntime研发高级工程师for AI产品",
+      "title_zh": "腾讯云-AgentRuntime研发高级工程师for AI产品",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2124695003434496000",
+      "hot_value": null,
+      "summary_zh": "1.深入 WorkBuddy、ima、企业微信、小微等腾讯核心 Agent 业务，与业务团队联合完成 AgentRuntime 的方案设计、研发接入、性能优化和生产落地； 2.围绕对话式 Agent、常驻 Agent、长任务及多 Agent 等运行模式，持续建设生命周期管理、状态持久化、暂停恢复、弹性扩缩容、工具执行和网络访问等 Runtime 能力； 3.解决核心业务生产环境中的复杂系统问题，能",
+      "thumbnail": null,
+      "published_at": "2026年11月23日",
+      "extra": {
+        "company": "腾讯",
+        "city": "深圳",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "bda4c8495936",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 66
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 62
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 69
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 64
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 74
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 77
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 63,
+      "title": "Data Science Intern 107974",
+      "title_zh": "Data Science Intern 107974",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern--Analytics---6-month-internship_R107974",
+      "hot_value": null,
+      "summary_zh": "Business Unit Tencent Games was established in 2003. We are a leading global platform for game development, operations and publishing, and the largest online game community in China. Tencent Games has",
+      "thumbnail": null,
+      "published_at": "2026年09月03日",
+      "extra": {
+        "company": "腾讯",
+        "city": "新加坡",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "e5794d9db6eb",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 67
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 63
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 70
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 65
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 75
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 78
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 63
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 64,
+      "title": "Data Science Intern",
+      "title_zh": "Data Science Intern",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Game-Engine-R-D-Specialist_R106237-1",
+      "hot_value": null,
+      "summary_zh": "About the Hiring Team Level Infinite is Tencent’s global gaming brand. It is a global game publisher offering a comprehensive network of services for games, development teams, and studios around the w",
+      "thumbnail": null,
+      "published_at": "2026年02月24日",
+      "extra": {
+        "company": "腾讯",
+        "city": "新加坡",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "58f9c55a2a00",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 68
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 64
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 71
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 66
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 76
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 79
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 65,
+      "title": "Data Science Intern 107259",
+      "title_zh": "Data Science Intern 107259",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern_R107259-2",
+      "hot_value": null,
+      "summary_zh": "About the Hiring Team Level Infinite is Tencent’s global gaming brand. It is a global game publisher offering a comprehensive network of services for games, development teams, and studios around the w",
+      "thumbnail": null,
+      "published_at": "2026年05月06日",
+      "extra": {
+        "company": "腾讯",
+        "city": "新加坡",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "93dd669d01c2",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 69
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 65
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 72
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 67
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 77
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 80
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 65
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 66,
+      "title": "Data Science Intern 107361",
+      "title_zh": "Data Science Intern 107361",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern_R107361-1",
+      "hot_value": null,
+      "summary_zh": "About the Hiring Team Level Infinite is Tencent’s global gaming brand. It is a global game publisher offering a comprehensive network of services for games, development teams, and studios around the w",
+      "thumbnail": null,
+      "published_at": "2026年04月22日",
+      "extra": {
+        "company": "腾讯",
+        "city": "新加坡",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "b781642bb044",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 70
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 66
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 73
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 68
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 78
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 81
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 67,
+      "title": "Tencent Cloud International -AI & LLM Solution Architect",
+      "title_zh": "Tencent Cloud International -AI & LLM Solution Architect",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2114921880401129472",
+      "hot_value": null,
+      "summary_zh": "1. Partner with enterprise customers to understand business challenges, identify AI transformation opportunities, and design end-to-end AI and LLM solutions leveraging Tencent Cloud TokenHub, Tencent ",
+      "thumbnail": null,
+      "published_at": "2026年10月29日",
+      "extra": {
+        "company": "腾讯",
+        "city": "中国香港",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "ae0b372996f8",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 71
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 67
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 74
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 69
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 79
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 82
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 68,
+      "title": "AI for Systems 算法工程师（北京/深圳/上海/杭州）-智能调度与性能优化",
+      "title_zh": "AI for Systems 算法工程师（北京/深圳/上海/杭州）-智能调度与性能优化",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2118244734064570368",
+      "hot_value": null,
+      "summary_zh": "1.性能画像与预测：建模不同硬件、并行配置和资源布局下的吞吐、时延、显存及扩展效率，开展负载与资源需求预测； 2.资源方案推荐：优化资源数量、硬件类型、并行方案及多角色配比，综合考虑业务目标、资源约束和变更成本； 3.调度策略优化：运用运筹优化、启发式搜索、机器学习等方法，优化资源布局、弹性分配、容量池化与复用； 4.实验与落地：结合仿真平台、线上数据和真实测试环境，完成算法评估、工程化及上线验证",
+      "thumbnail": null,
+      "published_at": "2026年11月05日",
+      "extra": {
+        "company": "腾讯",
+        "city": "北京",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "9503f4559ff1",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 72
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 68
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 75
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 70
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 80
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 83
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 69,
+      "title": "Tencent Cloud-Senior Channel Sales Manager",
+      "title_zh": "Tencent Cloud-Senior Channel Sales Manager",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2112025433406091264",
+      "hot_value": null,
+      "summary_zh": "1. Drive channel partner revenue through cooperative selling; achieve/exceed quotas and own pipeline, forecasting, and account expansion. 2. Manage the full partner lifecycle — recruitment, onboarding",
+      "thumbnail": null,
+      "published_at": "2026年11月03日",
+      "extra": {
+        "company": "腾讯",
+        "city": "中国香港",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "fc21b84e9a45",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 73
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 69
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 76
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 71
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 81
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 84
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 69
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 70,
+      "title": "腾讯云-大数据产品客户成功经理-for 海外",
+      "title_zh": "腾讯云-大数据产品客户成功经理-for 海外",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2124717022301564928",
+      "hot_value": null,
+      "summary_zh": "1.负责大数据产品国内及海外大项目交付管理，按合同约定完成产品交付，对产品交付的范围、进度、质量负责； 2.负责交付后客户维护和深耕，客户全生命周期管理，能够根据客户业务特点和需求，引导客户使用产品并进行深层价值落地，对客户大数据产品系统的健康度、使用深度负责，周期性拜访客户，维护客户关系； 3.据客户业务需求撰写方案，提供产品培训，解决用户关于产品的各种使用问题，持续挖掘客户业务场景，并为客户提",
+      "thumbnail": null,
+      "published_at": "2026年11月23日",
+      "extra": {
+        "company": "腾讯",
+        "city": "深圳",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "97af6ca01a6b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 74
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 70
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 77
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 72
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 82
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 85
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 70
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 71,
+      "title": "光子 AI-AI Infra工程师",
+      "title_zh": "光子 AI-AI Infra工程师",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2066702542833893376",
+      "hot_value": null,
+      "summary_zh": "1.模型训练和推理平台开发； 2.研究并应用模型优化技术到训练流程和在线服务中，提高运行时性能，降低资源占用； 3.业务侧模型部署和评测； 4.团队 gpu 资源管理与调度。",
+      "thumbnail": null,
+      "published_at": "2026年12月14日",
+      "extra": {
+        "company": "腾讯",
+        "city": "深圳",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "9f84d3c11ab6",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 75
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 71
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 78
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 73
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 83
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 86
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 72,
+      "title": "AI Infra Agent 研究员/研究工程师",
+      "title_zh": "AI Infra Agent 研究员/研究工程师",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2125787337215623168",
+      "hot_value": null,
+      "summary_zh": "根据个人专长，重点承担以下一个或多个方向：； 1.Agentic Infra 与 RSI：构建面向 AI Infra 的 Agent，研究任务规划、代码生成、工具调用及基于执行反馈的自我改进机制，提升 Agent 的策略、工具与任务求解能力； 2.Kernel 与并行框架的性能优化：研发 Kernel Agent、并行框架 Agent 与性能优化 Agent，覆盖算子生成与调优、并行策略与通信调度",
+      "thumbnail": null,
+      "published_at": "2026年11月26日",
+      "extra": {
+        "company": "腾讯",
+        "city": "北京",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "0e5493c88437",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 76
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 72
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 79
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 74
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 84
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 87
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 72
+        }
+      ]
+    },
+    {
+      "source": "jobs",
+      "rank": 73,
+      "title": "光子 AI-AI应用开发工程师",
+      "title_zh": "光子 AI-AI应用开发工程师",
+      "url": "http://careers.tencent.com/jobdesc.html?postId=2008789833664847872",
+      "hot_value": null,
+      "summary_zh": "1.负责游戏场景下 AI 应用的后台研发，包括 AI Agent、AIGC 工具等业务模块； 2.参与 AI 服务通用能力建设，包括模型接入、任务编排、上下文管理与记忆机制、工具调用、数据处理等； 3.负责 AI 服务工程化与线上稳定性建设，包括部署发布、监控告警、限流降级、故障排查、性能与成本优化。",
+      "thumbnail": null,
+      "published_at": "2026年12月09日",
+      "extra": {
+        "company": "腾讯",
+        "city": "深圳",
+        "keywords_hit": [
+          "AI for Science"
+        ]
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 15,
+      "cluster_id": "26f809b3b4f2",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 77
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 73
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 80
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 75
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 85
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 88
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "source": "nowcoder",
+      "rank": 10,
+      "title": "字节agent已上岸，我的个人学习路线",
+      "title_zh": "字节agent已上岸，我的个人学习路线",
+      "url": "https://www.nowcoder.com/feed/main/detail/3daac340a4594a1a9586c7cbbfe1c0fa",
+      "hot_value": null,
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "subsource": "rsshub",
+        "keyword_hit": [],
+        "description": ""
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 8,
+      "cluster_id": "8fe973a43f5d",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 18
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "source": "nowcoder",
+      "rank": 8,
+      "title": "后端➕agent日常实习求助",
+      "title_zh": "后端➕agent日常实习求助",
+      "url": "https://www.nowcoder.com/feed/main/detail/6f1b8d08070f4772a739f2f42610f85b",
+      "hot_value": null,
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "subsource": "rsshub",
+        "keyword_hit": [],
+        "description": ""
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 6,
+      "cluster_id": "9b23ccd1b53b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 14
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "source": "github",
+      "rank": 3,
+      "title": "mattpocock/skills",
+      "title_zh": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "hot_value": "1,689 stars today",
+      "summary_zh": "真实工程师技能集，直接可用。",
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell"
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 5,
+      "cluster_id": "5963f5c06b20",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 8
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "github",
+      "rank": 5,
+      "title": "pbakaus/impeccable",
+      "title_zh": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "hot_value": "1,065 stars today",
+      "summary_zh": "AI设计词汇工具，帮编码代理审查并优化设计。",
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust"
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 4,
+      "cluster_id": "0d87ecfe7eff",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 9
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 5
         }
       ]
     },
     {
-      "source": "jobs",
-      "rank": 6,
-      "title": "核安保人员管理岗",
-      "title_zh": "核安保人员管理岗",
-      "url": "https://www.iguopin.com/job/detail?id=233576347220314848&source=social",
+      "source": "feed",
+      "rank": 50,
+      "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+      "title_zh": "吱吱作响的运动鞋和一只大薛定谔猫——2026 年 Nature 播客精选",
+      "url": "https://www.nature.com/articles/d41586-026-03924-0",
       "hot_value": null,
-      "summary_zh": "【工作内容】 负责核安保从业人员管理，培训认证评估的技术支持工作。 【任职条件】 1.大学英语六级，具备较强的英语听说读写能力； 2.具备较强的沟通协调能力、公文写作能力； 3.专业（代码）：核科学与技术（0827）、公安技术（0838）、国家安全学（1402）、心理学（0402）； 4.具有岗位相关高级专业技术职务的年龄可放宽至40周岁（1987年1月1日后出生）。",
+      "summary_zh": "Nature，在线发表：2026 年 12 月 23 日；doi:10.1038/d41586-026-03924-0 团队挑选过去 12 个月的一些突出故事。",
       "thumbnail": null,
-      "published_at": "2026-12-29 21:48:20",
+      "published_at": "2026-12-23T00:00:00+00:00",
       "extra": {
-        "subsource": "guopin",
-        "company": "国家核安保技术中心",
-        "city": "北京-房山区",
-        "education": "硕士",
-        "company_type": "事业单位",
-        "recruitment_type": "社会招聘",
-        "keywords_hit": [
-          "技术"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": false
+        "feed_name": "Nature",
+        "tab": "papers",
+        "route": "https://www.nature.com/nature.rss",
+        "translate": true,
+        "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
+        "dedupe_key": "https://www.nature.com/articles/d41586-026-03924-0"
       },
       "days_on_board": 2,
       "is_new": false,
-      "rank_delta": 1,
-      "cluster_id": "b1d4c089801c",
+      "rank_delta": 3,
+      "cluster_id": "6dac5231302a",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 7
-        },
-        {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 6
-        }
-      ]
-    },
-    {
-      "source": "jobs",
-      "rank": 21,
-      "title": "合同管理工程师(000723)",
-      "title_zh": "合同管理工程师(000723)",
-      "url": "https://www.iguopin.com/job/detail?id=231970999006922896&source=campus",
-      "hot_value": null,
-      "summary_zh": "岗位职责: 1、负责项目经营合同的合同管理工作，包括变更、索赔管理等 2、负责项目分包合同的合同管理工作 3、负责组织项目分包请购、合同编制、合同谈判等工作 任职要求: 1、2027年应届硕士研究生学历毕业生 2、工业工程、工程管理、工程类相关专业 3、大学英语六级426分及以上，或雅思6.5分及以上，或托福90分及以上 投递提醒：为确保您的资质顺利通过初筛，申请时请将个人简历、本硕成绩单及英语等",
-      "thumbnail": null,
-      "published_at": "2026-12-18 17:53:19",
-      "extra": {
-        "subsource": "guopin",
-        "company": "中国天辰工程有限公司",
-        "city": "天津",
-        "education": "硕士",
-        "company_type": "国企",
-        "recruitment_type": "校园招聘",
-        "keywords_hit": [
-          "工程"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": true
-      },
-      "days_on_board": 12,
-      "is_new": false,
-      "rank_delta": 1,
-      "cluster_id": "ba400b7db2d2",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 16
+          "rank": 53
         },
         {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 10
-        },
-        {
-          "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 11
-        },
-        {
-          "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 11
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 10
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 22
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 21
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 50
         }
       ]
     }
   ],
   "new_today": [
+    {
+      "source": "bilibili",
+      "rank": 1,
+      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+      "title_zh": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+      "url": "https://b23.tv/BV1s52gziE71",
+      "hot_value": "1020224",
+      "summary_zh": null,
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/1219953b4cc38b422065ce361d2a9313799af70e.jpg",
+      "published_at": "2026-12-29T15:56:50+00:00",
+      "extra": {
+        "bvid": "BV1s52gziE71",
+        "owner": "星可_xike"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "9c55ca96739a",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 1,
+      "title": "2027全国两会召开时间",
+      "title_zh": "2027全国两会召开时间",
+      "url": "https://www.douyin.com/search/2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4",
+      "hot_value": "11398013",
+      "summary_zh": null,
+      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQAAWBI9ICD5A1AeIRoBC4l2eaFS7b7EK7kxfg~noop.jpeg?lk3s=bfd515bb&x-expires=1798729200&x-signature=kvGNyJNhnIgLFoTvgPw%2BHR1Bemc%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2848925"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "599ee9d6c409",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 1,
+      "title": "2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务将由阿里通信承接运营",
+      "title_zh": "2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务将由阿里通信承接运营",
+      "url": "https://www.ithome.com/1/050/510.htm",
+      "hot_value": null,
+      "summary_zh": "感谢IT之家网友 xxy171070 、 海绵宝宝捡的 的线索投递！ IT之家 12 月 31 日消息，阿里通信今日发布公告， 自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营 。 IT之家附公告原文如下： 关于承接优酷移动转售业务的公告 尊敬的用户： 为进一步优化业务资源配置、提升用户服务体验，自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营。 业务承接期间，阿里通信与优酷将全力做好服务衔接工作，用户号码、套餐及各项业务服务的使用不受影响，广大用户的各项权益将得到切实保障。 如有疑问，可通过优酷通信及阿里通信官方旗舰店咨询，或拨打客服热线 10029。 感谢您一直以来的信任与支持。 延伸阅读 阿里通信是阿里巴巴集团旗下的虚拟运营商品牌，2014 年 5 月推出“亲心”品牌并开放 1709 号段预约，其客服热线 1",
+      "thumbnail": null,
+      "published_at": "2026-12-31T09:20:52+00:00",
+      "extra": {
+        "feed_name": "IT之家",
+        "tab": "ai",
+        "route": "/ithome/it",
+        "translate": false,
+        "description": "感谢IT之家网友 xxy171070 、 海绵宝宝捡的 的线索投递！ IT之家 12 月 31 日消息，阿里通信今日发布公告， 自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营 。 IT之家附公告原文如下： 关于承接优酷移动转售业务的公告 尊敬的用户： 为进一步优化业务资源配置、提升用户服务体验，自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营。 业务承接期间，阿里通信与优酷将全力做好服务衔接工作，用户号码、套餐及各项业务服务的使用不受影响，广大用户的各项权益将得到切实保障。 如有疑问，可通过优酷通信及阿里通信官方旗舰店咨询，或拨打客服热线 10029。 感谢您一直以来的信任与支持。 延伸阅读 阿里通信是阿里巴巴集团旗下的虚拟运营商品牌，2014 年 5 月推出“亲心”品牌并开放 1709 号段预约，其客服热线 1",
+        "dedupe_key": "https://www.ithome.com/1/050/510.htm"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "7573c95fa9f4",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "github",
+      "rank": 1,
+      "title": "cursor/plugins",
+      "title_zh": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "hot_value": "2,574 stars today",
+      "summary_zh": "Cursor插件规范与官方插件，扩展编辑器能力。",
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "fb7f8e976cb0",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "nowcoder",
+      "rank": 1,
+      "title": "27双非鼠游戏客户端秋招完结篇喵",
+      "title_zh": "27双非鼠游戏客户端秋招完结篇喵",
+      "url": "https://www.nowcoder.com/feed/main/detail/2dc1e6b97a114d6e8c37fca467d6b162",
+      "hot_value": "命中 1 个关键词",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "subsource": "rsshub",
+        "keyword_hit": [
+          "秋招"
+        ],
+        "description": ""
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "6442ce948b04",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 1,
+      "title": "📰 BleepingComputer Vim flaw lets a crafted text file run commands when opened A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...] #CyberNews #In",
+      "title_zh": "📰 BleepingComputer Vim漏洞：打开特制文本文件即可执行命令 Linux及其他类Unix系统的终端Vim文本编辑器存在漏洞，用户打开特制文本文件时攻击者可执行任意操作系统命令。[...] #CyberNews #In",
+      "url": "https://t.me/cyber_security_feed/38615",
+      "hot_value": "6",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-31T09:07:03+00:00",
+      "extra": {
+        "channel": "cyber_security_feed",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "be30c01c9380",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 1,
+      "title": "跨年节目单",
+      "title_zh": "跨年节目单",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%23",
+      "hot_value": "1305610",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "f508c85a3efd",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 1,
+      "title": "Te Me Vas",
+      "title_zh": "Te Me Vas",
+      "url": "https://youtube.com/watch?v=JS-V6iylMWk",
+      "hot_value": "141189",
+      "summary_zh": "Los Farmerz《Te Me Vas》自动生成歌词视频，适合该曲爱好者。",
+      "thumbnail": "https://i.ytimg.com/vi/JS-V6iylMWk/hqdefault.jpg",
+      "published_at": "2026-12-30T05:00:19Z",
+      "extra": {
+        "video_id": "JS-V6iylMWk",
+        "region": "US",
+        "channel": "Los Farmerz - Topic",
+        "description": "Provided to YouTube by AdShare for a Third party\n\nTe Me Vas · Los Farmerz\n\nTe Me Vas\n\n℗ Rancho Humilde\n\nProducer: Jimmy Humilde\nProducer: Juan Carlos Cisneros\nComposer: Cristobal Mejia Solis\nLyricist: Cristobal Mejia Solis\n\nAuto-generated by YouTube."
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "281d0d6ee233",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 2,
+      "title": "在你首页上躺一会",
+      "title_zh": "在你首页上躺一会",
+      "url": "https://b23.tv/BV1Yw22znEgh",
+      "hot_value": "2584594",
+      "summary_zh": null,
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg",
+      "published_at": "2026-12-30T13:34:23+00:00",
+      "extra": {
+        "bvid": "BV1Yw22znEgh",
+        "owner": "逗比的雀巢"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "43cf094d18e1",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 2,
+      "title": "2026年最后一天",
+      "title_zh": "2026年最后一天",
+      "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9",
+      "hot_value": "11298887",
+      "summary_zh": null,
+      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oIhFwACpE59CAlAK5fpfzIzRrUAO0DpGMAEgAA~noop.jpeg?lk3s=bfd515bb&x-expires=1798729200&x-signature=3A%2BI%2FjEvfRQfKBrZy%2F1amyoWh00%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2847170"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "abec2b4e4b5d",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 2,
+      "title": "告别 2026，用这些数据回顾这一年",
+      "title_zh": "告别 2026，用这些数据回顾这一年",
+      "url": "https://sspai.com/post/121840",
+      "hot_value": null,
+      "summary_zh": "时光飞逝，岁月如梭。我们又要迎接全新的一年了，在这最后一个月，各个 App 和平台陆续推出了年度总结报告。今年在 Vibe Coding 的加持下，年度报告们都开始卷了起来，不仅是早早竞相上线，而且在设计与数据方面都异常丰富。一起来看看你在这些数字载体上留下的痕迹吧。 音乐、书籍和影视 Apple Music 音乐回忆 2026 「音乐回忆」已经成了 Apple Music 首页的常驻栏目。平时可以按月查看最常听的艺人、歌曲和专辑，也能翻出历年的回忆歌单。12 月 1 日，Apple 率先推出「音乐回忆 2026」。打开「音乐」App 的「新发现」，或者访问 Apple Music 音乐回忆 ⁠，就能查看今年的完整回顾。年度歌单可以加入资料库，并继续每周更新。 今年重新设计的「精彩回放」，一开场就把艺人照片和专辑封面裁成几道横条，拼成欢迎页。往下翻，动态设计的网页将一年回顾页页展开。首先是",
+      "thumbnail": null,
+      "published_at": "2026-12-31T07:58:46+00:00",
+      "extra": {
+        "feed_name": "少数派",
+        "tab": "tools",
+        "route": "/sspai/index",
+        "translate": false,
+        "description": "时光飞逝，岁月如梭。我们又要迎接全新的一年了，在这最后一个月，各个 App 和平台陆续推出了年度总结报告。今年在 Vibe Coding 的加持下，年度报告们都开始卷了起来，不仅是早早竞相上线，而且在设计与数据方面都异常丰富。一起来看看你在这些数字载体上留下的痕迹吧。 音乐、书籍和影视 Apple Music 音乐回忆 2026 「音乐回忆」已经成了 Apple Music 首页的常驻栏目。平时可以按月查看最常听的艺人、歌曲和专辑，也能翻出历年的回忆歌单。12 月 1 日，Apple 率先推出「音乐回忆 2026」。打开「音乐」App 的「新发现」，或者访问 Apple Music 音乐回忆 ⁠，就能查看今年的完整回顾。年度歌单可以加入资料库，并继续每周更新。 今年重新设计的「精彩回放」，一开场就把艺人照片和专辑封面裁成几道横条，拼成欢迎页。往下翻，动态设计的网页将一年回顾页页展开。首先是",
+        "dedupe_key": "https://sspai.com/post/121840"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "bf753f82dcfe",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 2,
+      "title": "📊 Half of potential OpenAI customers only wanted Anthropic’s AI Earlier this fall, OpenAI’s salespeople told colleagues that half of their prospective customers would consider only Anthropic’s models. Among the other half, only about 16% agreed to speak with an OpenAI salesperson, The Information re",
+      "title_zh": "📊 一半的潜在OpenAI客户只想要Anthropic的AI 今年秋天早些时候，OpenAI的销售人员告诉同事，一半的潜在客户只会考虑Anthropic的模型。在另一半中，只有约16%同意与OpenAI销售人员交谈，据The Information报",
+      "url": "https://t.me/aipost/9289",
+      "hot_value": "954",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-31T08:10:23+00:00",
+      "extra": {
+        "channel": "aipost",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "01f799c58a98",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 2,
+      "title": "跨年吃12颗葡萄许愿",
+      "title_zh": "跨年吃12颗葡萄许愿",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E5%90%8312%E9%A2%97%E8%91%A1%E8%90%84%E8%AE%B8%E6%84%BF%23",
+      "hot_value": "1302928",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "8127b063ac72",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 2,
+      "title": "Star Wars Ahsoka Season 2 | Official Trailer 3 | Disney+",
+      "title_zh": "星球大战 阿索卡 第二季 | 官方预告 3 | Disney+",
+      "url": "https://youtube.com/watch?v=VempHC-Tb3Q",
+      "hot_value": "683507",
+      "summary_zh": "《星球大战：阿索卡》第二季官方预告， stakes更高，值得星战迷看。",
+      "thumbnail": "https://i.ytimg.com/vi/VempHC-Tb3Q/hqdefault.jpg",
+      "published_at": "2026-12-30T14:50:57Z",
+      "extra": {
+        "video_id": "VempHC-Tb3Q",
+        "region": "US",
+        "channel": "Star Wars Coffee",
+        "description": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "3bb5bccc2364",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "rank": 3,
+      "title": "《猫咪代码详解》",
+      "title_zh": "《猫咪代码详解》",
+      "url": "https://b23.tv/BV1xV2yzNEgS",
+      "hot_value": "741116",
+      "summary_zh": null,
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/e5432e19dc3f0da272ea9ed956a288e6e8bbed6d.jpg",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "extra": {
+        "bvid": "BV1xV2yzNEgS",
+        "owner": "龙馍馍"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "139c1fb5ca8f",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "douyin",
+      "rank": 3,
+      "title": "节前消费市场热起来了",
+      "title_zh": "节前消费市场热起来了",
+      "url": "https://www.douyin.com/search/%E8%8A%82%E5%89%8D%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E8%B5%B7%E6%9D%A5%E4%BA%86",
+      "hot_value": "11175822",
+      "summary_zh": null,
+      "thumbnail": "https://p11-sign.douyinpic.com/tos-cn-p-0015/ocI1vKgNfAIL6U47CD9rgTB4BEADFACeVQUIgt~noop.jpeg?lk3s=bfd515bb&x-expires=1798729200&x-signature=%2FCU%2FilJf2VbnsSvS9KQeyXLcfNQ%3D&from=3218412987",
+      "published_at": null,
+      "extra": {
+        "sentence_id": "2848771"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "477477d15d8b",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "feed",
+      "rank": 3,
+      "title": "2627赛季NBA常规赛火箭 105:106 勇士，如何评价这场比赛？",
+      "title_zh": "2627赛季NBA常规赛火箭 105:106 勇士，如何评价这场比赛？",
+      "url": "https://www.zhihu.com/question/2121927099485262379",
+      "hot_value": null,
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-31T03:14:04+00:00",
+      "extra": {
+        "feed_name": "知乎热榜",
+        "tab": "hot",
+        "route": "/zhihu/hot",
+        "translate": false,
+        "description": "",
+        "dedupe_key": "https://www.zhihu.com/question/2121927099485262379"
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "c0cf3bb6f4ff",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 3,
+      "title": "🔴 CVE Digest — 31 Dec 2026 21 critical vulnerabilities 🔴 CVE-2026-162739 · CVSS 10.0 A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2 . Affected by this vulnerability is the function... 🔴 CVE-2026-152453 · CVSS 9.3 Improper Neutralization of Special Elements used in an SQL Command ('SQL ",
+      "title_zh": "🔴 CVE摘要 — 2026年12月31日 21个严重漏洞 🔴 CVE-2026-162739 · CVSS 10.0 ICP DAS UA-2200 1.5.6.5/1.5.9.2中发现漏洞。受影响的是该功能... 🔴 CVE-2026-152453 · CVSS 9.3 SQL命令中特殊元素的不当中和（'SQL",
+      "url": "https://t.me/cyber_security_feed/38614",
+      "hot_value": "11",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-12-31T08:07:09+00:00",
+      "extra": {
+        "channel": "cyber_security_feed",
+        "translate": true
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "a954d2ef3197",
+      "cluster_size": 2,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "weibo",
+      "rank": 3,
+      "title": "没什么能阻挡中国科技创新的脚步",
+      "title_zh": "没什么能阻挡中国科技创新的脚步",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B2%A1%E4%BB%80%E4%B9%88%E8%83%BD%E9%98%BB%E6%8C%A1%E4%B8%AD%E5%9B%BD%E7%A7%91%E6%8A%80%E5%88%9B%E6%96%B0%E7%9A%84%E8%84%9A%E6%AD%A5%23",
+      "hot_value": "1268074",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "category": null
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "bd040ef2b84e",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 3,
+      "title": "🔴LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
+      "title_zh": "🔴直播 | TARKOV 新赛季 | 我们回来了宝贝 | 新 Boss 100% | CLOAKZY X JOHN | #BUNGULATE",
+      "url": "https://youtube.com/watch?v=KfYjb4PwxHQ",
+      "hot_value": "1191341",
+      "summary_zh": "《逃离塔科夫》新赛季直播，新Boss挑战，适合硬核玩家。",
+      "thumbnail": "https://i.ytimg.com/vi/KfYjb4PwxHQ/hqdefault.jpg",
+      "published_at": "2026-12-31T08:35:30Z",
+      "extra": {
+        "video_id": "KfYjb4PwxHQ",
+        "region": "US",
+        "channel": "TheBurntPeanut",
+        "description": ""
+      },
+      "days_on_board": 1,
+      "is_new": true,
+      "rank_delta": "new",
+      "cluster_id": "6497a3fa2977",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 3
+        }
+      ]
+    }
+  ],
+  "dropped": [
     {
       "source": "bilibili",
       "rank": 1,
@@ -633,75 +1573,6 @@
       ]
     },
     {
-      "source": "nowcoder",
-      "rank": 1,
-      "title": "签了不满意的 offer，也没心气再继续找了",
-      "title_zh": "签了不满意的 offer，也没心气再继续找了",
-      "url": "https://www.nowcoder.com/feed/main/detail/3a69ed7e348e451fb17a04636474707b",
-      "hot_value": "命中 1 个关键词",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "subsource": "rsshub",
-        "keyword_hit": [
-          "offer"
-        ],
-        "description": ""
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "d4ef079d6934",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "papers",
-      "rank": 1,
-      "title": "scUSALT: A Unified Structure- and Alignment-Aware Framework for scRNA-seq to scATAC-seq Label Transfer.",
-      "title_zh": "scUSALT：用于 scRNA-seq 到 scATAC-seq 标签转移的统一结构和比对感知框架。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252589/",
-      "hot_value": null,
-      "summary_zh": "单细胞 ATAC 测序 (scATAC-seq) 数据的准确细胞类型注释由于其固有的极度稀疏性和高维性，仍然是一个长期存在的挑战。相比之下，scRNA-seq细胞类型注释相对成熟，有丰富且注释良好的参考图谱支持。因此，将注释从这些高质量的 scRNA-seq 参考转移到未标记的 scATAC-seq 细胞成为一种非常实用且有前途的策略。我们提出了 scUSALT，这是一个专门为从 scRNA-seq 到 scATAC-seq 的跨模式标签转移而定制的统一结构和比对感知框架。 scUSALT 通过联合集成嵌入正则化、两级跨模式锚对齐、域对抗对齐、ATAC 细胞聚焦图对比学习和参考标签引导的 scRNA 嵌入优化来学习共享潜在空间。对配对、未配对和跨平台数据集的大量实验表明，与六个代表性的最先进基线相比，scUSALT 实现了有竞争力或优越的性能。 scUSALT 的源代码可在 https:/",
-      "thumbnail": null,
-      "published_at": "2026-12-29",
-      "extra": {
-        "subsource": "pubmed",
-        "journal": "Bioinformatics (Oxford, England)",
-        "doi": "10.1093/bioinformatics/btag982",
-        "tier": "英文顶刊",
-        "mode": "filter",
-        "description": "Accurate cell-type annotation of single-cell ATAC sequencing (scATAC-seq) data remains a long-standing challenge due to its inherent extreme sparsity and high dimensionality. In contrast, scRNA-seq cell-type annotation is comparatively mature, supported by abundant well-annotated reference atlases. Transferring annotations from these high-quality scRNA-seq references to unlabeled scATAC-seq cells therefore emerges as a highly practical and promising strategy. We propose scUSALT, a unified structure- and alignment-aware framework tailored explicitly for cross-modal label transfer from scRNA-seq to scATAC-seq. scUSALT learns a shared latent space by jointly integrating embedding regularization, two-level cross-modal anchor alignment, domain-adversarial alignment, ATAC-cell focused graph contrastive learning, and reference-label guided scRNA embeddings optimization. Extensive experiments on paired, unpaired, and cross-platform datasets demonstrate that scUSALT achieves competitive or superior performance compared with six representative state-of-the-art baselines. The source code of scUSALT is available at https://github.com/chenxin1232/scUSALT and https://doi.org/10.5281/zenodo.24136541.",
-        "identifier": "43252589",
-        "dedupe_key": "doi:10.1093/bioinformatics/btag982",
-        "topic_hit": [
-          "单细胞聚类",
-          "生物信息"
-        ],
-        "priority_rank": 0,
-        "keyword_hit": [
-          "contrastive learning"
-        ]
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "7aaa0fcad681",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
       "source": "telegram",
       "rank": 1,
       "title": "📰 BleepingComputer New BunkerBuster Linux kernel flaw lets attackers bypass firewalls A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall expli",
@@ -753,34 +1624,6 @@
       ]
     },
     {
-      "source": "youtube",
-      "rank": 1,
-      "title": "SZA - Low (Official Video) ft. Travis Scott",
-      "title_zh": "SZA - Low（官方视频）ft. Travis Scott",
-      "url": "https://youtube.com/watch?v=4kdaKZnRtLQ",
-      "hot_value": "1020183",
-      "summary_zh": "SZA新歌MV，Travis Scott合作，全平台上线。",
-      "thumbnail": "https://i.ytimg.com/vi/4kdaKZnRtLQ/hqdefault.jpg",
-      "published_at": "2026-12-29T17:00:01Z",
-      "extra": {
-        "video_id": "4kdaKZnRtLQ",
-        "region": "US",
-        "channel": "SZA",
-        "description": "SZA’s ‘SOS Deluxe: LANA’ // Available Everywhere Now!\nListen Here // https://sza.lnk.to/Lana\n\nShop SZA’s official merch store: https://shop.szasos.com/\n\nFollow SZA:\nhttp://szasos.com\nhttps://www.tiktok.com/@sza\nhttp://instagram.com/sza\nhttp://twitter.com/sza\nhttp://facebook.com/sza\n\nCREDITS: \n• Dire"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "ca7c92d55449",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
       "source": "bilibili",
       "rank": 2,
       "title": "《原神》特别EP -「雪落」MV",
@@ -798,31 +1641,6 @@
       "is_new": true,
       "rank_delta": "new",
       "cluster_id": "779907f9870b",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 2,
-      "title": "过年气氛组炒货已就位",
-      "title_zh": "过年气氛组炒货已就位",
-      "url": "https://www.douyin.com/search/%E8%BF%87%E5%B9%B4%E6%B0%94%E6%B0%9B%E7%BB%84%E7%82%92%E8%B4%A7%E5%B7%B2%E5%B0%B1%E4%BD%8D",
-      "hot_value": "11338988",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocBSIUtQQyznCyMNSAaWicATiBaP7sIUYizIP~noop.jpeg?lk3s=bfd515bb&x-expires=1798642800&x-signature=W6XuDb7RJ4Xqxf2Ya9X5rkZlANc%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2845545"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "6598c052ccfb",
       "cluster_size": 1,
       "rank_history": [
         {
@@ -892,32 +1710,6 @@
       ]
     },
     {
-      "source": "telegram",
-      "rank": 2,
-      "title": "💰 $1B Pledged by the OpenAI Foundation The OpenAI Foundation has promised $1 billion to more than 200 organizations , reportedly reaching that goal in December, three months early. The causes include healthcare, AI safety and digital education. About a third of the money has been paid out so far. 📊 ",
-      "title_zh": "💰 OpenAI基金会承诺捐款10亿美元OpenAI基金会已承诺向200多家组织捐款10亿美元，据报道，该基金会在12月提前三个月实现了这一目标。捐款用途包括医疗保健、人工智能安全和数字教育。迄今为止，约有三分之一的资金已拨付。📊",
-      "url": "https://t.me/tech/4267",
-      "hot_value": "802",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-30T09:01:01+00:00",
-      "extra": {
-        "channel": "technology",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "5ab07f1d076f",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
       "source": "weibo",
       "rank": 2,
       "title": "央视跨年阵容官宣",
@@ -936,6 +1728,38 @@
       "cluster_id": "075c93096b7d",
       "cluster_size": 1,
       "rank_history": [
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "rank": 2,
+      "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+      "title_zh": "复仇者联盟秘密战争开场戏和预告片解析",
+      "url": "https://youtube.com/watch?v=o3p5dkuFtxI",
+      "hot_value": "613716",
+      "summary_zh": "复仇者联盟秘密战争开场与预告解析，含末日博士新线索。",
+      "thumbnail": "https://i.ytimg.com/vi/o3p5dkuFtxI/hqdefault.jpg",
+      "published_at": "2026-12-29T00:30:59Z",
+      "extra": {
+        "video_id": "o3p5dkuFtxI",
+        "region": "US",
+        "channel": "Emergency Awesome",
+        "description": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
+      },
+      "days_on_board": 2,
+      "is_new": false,
+      "rank_delta": 0,
+      "cluster_id": "fa122d59d179",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 2
+        },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 2
@@ -1024,6 +1848,40 @@
       ]
     },
     {
+      "source": "github",
+      "rank": 3,
+      "title": "Thysrael/Horizon",
+      "title_zh": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "hot_value": "1,197 stars today",
+      "summary_zh": "AI新闻雷达项目，用AI过滤噪音，值得关注。",
+      "thumbnail": null,
+      "published_at": null,
+      "extra": {
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python"
+      },
+      "days_on_board": 4,
+      "is_new": false,
+      "rank_delta": -1,
+      "cluster_id": "9c5c169db237",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 2
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 3
+        }
+      ]
+    },
+    {
       "source": "nowcoder",
       "rank": 3,
       "title": "好纠结，求帮选offer，感谢uu们！",
@@ -1102,291 +1960,31 @@
           "rank": 3
         }
       ]
-    }
-  ],
-  "dropped": [
-    {
-      "source": "bilibili",
-      "rank": 1,
-      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-      "title_zh": "《原神》安娜丝塔夏 动画MV -「雪落」",
-      "url": "https://b23.tv/BV1QE1ZzLEP7",
-      "hot_value": "876213",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg",
-      "published_at": "2026-12-29T04:00:00+00:00",
-      "extra": {
-        "bvid": "BV1QE1ZzLEP7",
-        "owner": "原神"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3cb52e8bd8ad",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 1,
-      "title": "晒晒我的年度妆容盘点",
-      "title_zh": "晒晒我的年度妆容盘点",
-      "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9",
-      "hot_value": "12109344",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYeBh62Oi4JCIFiw1CNA41Gfgl7eCbAmwEEGCV~noop.jpeg?lk3s=bfd515bb&x-expires=1798556400&x-signature=AAeMHzV0CfF8VlQnGt4D%2Fd8yrfA%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2840982"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 1,
-      "cluster_id": "08bcc7632f8c",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 2
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 1,
-      "title": "📰 BleepingComputer Citrix discloses breach, urges customers to rotate credentials Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...] #CyberNews #Infosec",
-      "title_zh": "📰 BleepingComputer Citrix 披露数据泄露，敦促客户轮换凭据 Citrix 警告客户，平安夜入侵其 Endpoint Management 云服务的攻击者窃取了敏感数据，包括凭据和 API 密钥。[...] #CyberNews #Infosec",
-      "url": "https://t.me/cyber_security_feed/38572",
-      "hot_value": "11",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-29T09:07:03+00:00",
-      "extra": {
-        "channel": "cyber_security_feed",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "06c831cab4b8",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 1,
-      "title": "警方回应网传南大碎尸案告破",
-      "title_zh": "警方回应网传南大碎尸案告破",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4%23",
-      "hot_value": "2739929",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "8f064b5142b2",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 2,
-      "title": "Молчание",
-      "title_zh": "Молчание",
-      "url": "https://b23.tv/BV16J1fzYEg1",
-      "hot_value": "1420389",
-      "summary_zh": null,
-      "thumbnail": "http://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg",
-      "published_at": "2026-12-28T06:34:53+00:00",
-      "extra": {
-        "bvid": "BV16J1fzYEg1",
-        "owner": "没劲做饭"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "42aa8ab9ac9a",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 2,
-      "title": "跨年夜跟着烟花环游世界",
-      "title_zh": "跨年夜跟着烟花环游世界",
-      "url": "https://www.douyin.com/search/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%B7%9F%E7%9D%80%E7%83%9F%E8%8A%B1%E7%8E%AF%E6%B8%B8%E4%B8%96%E7%95%8C",
-      "hot_value": "12021357",
-      "summary_zh": null,
-      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oMWiYAB2ID9N4ek7ufyTgIJLr60nmBDPIIigAA~noop.jpeg?lk3s=bfd515bb&x-expires=1798556400&x-signature=D%2B2srty8OQMdREjj4ADV0iVqJbM%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2841275"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "5cfc401affdd",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 2,
-      "title": "白小纯听到青稚名字巨反应",
-      "title_zh": "白小纯听到青稚名字巨反应",
-      "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E5%B7%A8%E5%8F%8D%E5%BA%94%23",
-      "hot_value": "1042807",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "53bdd3277d26",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 2
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 3,
-      "title": "回顾2026中国航天高燃瞬间",
-      "title_zh": "回顾2026中国航天高燃瞬间",
-      "url": "https://www.douyin.com/search/%E5%9B%9E%E9%A1%BE2026%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E9%AB%98%E7%87%83%E7%9E%AC%E9%97%B4",
-      "hot_value": "11976380",
-      "summary_zh": null,
-      "thumbnail": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o47CWLBwBJ1eIfZuuWEiAeEyGQIBIzFHGOcSIA~noop.jpeg?lk3s=bfd515bb&x-expires=1798556400&x-signature=rc6iq9RNjw5D4FOQETnvnhwUVUY%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2843147"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "910435881539",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 3,
-      "title": "Citrix said attackers exploited CVE-2026-90436 to breach its Endpoint Management cloud service on Dec. 24 and copy customer data, including credentials, tokens and device details. Citrix rebuilt and patched the service and urged customers to rotate secrets. 🔗 https://cyber.hendryadrian.com/article/2",
-      "title_zh": "Citrix 称攻击者利用 CVE-2026-90436 于 12 月 24 日入侵其 Endpoint Management 云服务，复制了客户数据，包括凭据、令牌和设备详情。Citrix 已重建并修补该服务，敦促客户轮换密钥。🔗 https://cyber.hendryadrian.com/article/2",
-      "url": "https://t.me/cybernotif/40663",
-      "hot_value": "5",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-29T09:00:06+00:00",
-      "extra": {
-        "channel": "cybernotif",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "dbb9ee9a4a26",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 3
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 3,
-      "title": "多措并举做实民生保障",
-      "title_zh": "多措并举做实民生保障",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E6%8E%AA%E5%B9%B6%E4%B8%BE%E5%81%9A%E5%AE%9E%E6%B0%91%E7%94%9F%E4%BF%9D%E9%9A%9C%23",
-      "hot_value": "888873",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "3ebb2e14a058",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 3
-        }
-      ]
     },
     {
       "source": "youtube",
       "rank": 3,
-      "title": "Scawy Game - Christmas",
-      "title_zh": "吓人游戏 - 圣诞节",
-      "url": "https://youtube.com/watch?v=vBON_WusvUw",
-      "hot_value": "644907",
-      "summary_zh": "CaseOh玩恐怖游戏《Scawy Game》，圣诞主题实况。",
-      "thumbnail": "https://i.ytimg.com/vi/vBON_WusvUw/hqdefault.jpg",
-      "published_at": "2026-12-28T23:00:01Z",
+      "title": "I Got A Job At A Pawn Shop…",
+      "title_zh": "我在当铺找到了一份工作……",
+      "url": "https://youtube.com/watch?v=Dtv7eBPUbIY",
+      "hot_value": "566637",
+      "summary_zh": "游戏直播， pawn shop体验，折扣商品。",
+      "thumbnail": "https://i.ytimg.com/vi/Dtv7eBPUbIY/hqdefault.jpg",
+      "published_at": "2026-12-29T23:00:21Z",
       "extra": {
-        "video_id": "vBON_WusvUw",
+        "video_id": "Dtv7eBPUbIY",
         "region": "US",
         "channel": "CaseOh",
-        "description": "Starforge  https://starforgepc.com/CaseOh \nGamerSupps -10% off Code CaseOh -  https://gamersupps.gg/\nMerch - https://caseohgames.com/\nCheeky - https://usecheeky.com/caseoh\n_________________________________________________________________\nGame: Scawy Game\n_____________________________________________"
+        "description": "Starforge  https://starforgepc.com/CaseOh \nGamerSupps -10% off Code CaseOh -  https://gamersupps.gg/\nMerch - https://caseohgames.com/\nCheeky - https://usecheeky.com/caseoh\n_________________________________________________________________\nGame: Pawn Shift\n_____________________________________________"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "72f193b5e8cd",
+      "cluster_id": "c42835ea3b31",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 3
         }
       ]
@@ -1394,25 +1992,25 @@
     {
       "source": "bilibili",
       "rank": 4,
-      "title": "【模组预告】什么叫万丈高楼平地起？！！",
-      "title_zh": "【模组预告】什么叫万丈高楼平地起？！！",
-      "url": "https://b23.tv/BV1rHSJzYE16",
-      "hot_value": "419691",
+      "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
+      "title_zh": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
+      "url": "https://b23.tv/BV14PSKzBEpX",
+      "hot_value": "339703",
       "summary_zh": null,
-      "thumbnail": "http://i0.hdslb.com/bfs/archive/47fc60230a9d90e548462068c2efdb9f62589721.jpg",
-      "published_at": "2026-12-27T02:00:00+00:00",
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/d0aedcf4d3a1efabea440f667f4750d0a519416e.png",
+      "published_at": "2026-12-30T03:00:01+00:00",
       "extra": {
-        "bvid": "BV1rHSJzYE16",
-        "owner": "栗子爱mc"
+        "bvid": "BV14PSKzBEpX",
+        "owner": "哔哩哔哩国创"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "e869bb4814f3",
+      "cluster_id": "bbfda987eead",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 4
         }
       ]
@@ -1420,212 +2018,25 @@
     {
       "source": "douyin",
       "rank": 4,
-      "title": "47岁大叔把砍柴拍成武侠片",
-      "title_zh": "47岁大叔把砍柴拍成武侠片",
-      "url": "https://www.douyin.com/search/47%E5%B2%81%E5%A4%A7%E5%8F%94%E6%8A%8A%E7%A0%8D%E6%9F%B4%E6%8B%8D%E6%88%90%E6%AD%A6%E4%BE%A0%E7%89%87",
-      "hot_value": "11785116",
+      "title": "明年哪些消费能享“国补”",
+      "title_zh": "明年哪些消费能享“国补”",
+      "url": "https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E5%93%AA%E4%BA%9B%E6%B6%88%E8%B4%B9%E8%83%BD%E4%BA%AB%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D",
+      "hot_value": "11170071",
       "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-p-0015/okbiATItzJAszNIQKIzc9A0Fv2x8ILpB0yaPi~noop.jpeg?lk3s=bfd515bb&x-expires=1798556400&x-signature=zBRm%2BOvwSTbapmryCQNn%2BL2MoWs%3D&from=3218412987",
+      "thumbnail": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQAACVqzxjrIfBcU5oB6aIesNMo9iEigEFJAnJ~noop.jpeg?lk3s=bfd515bb&x-expires=1798642800&x-signature=bXLIu4bEdiWU1%2F8m9fNPRDfLnm4%3D&from=3218412987",
       "published_at": null,
       "extra": {
-        "sentence_id": "2841425"
+        "sentence_id": "2844333"
       },
       "days_on_board": 1,
       "is_new": true,
       "rank_delta": "new",
-      "cluster_id": "a140da87cf76",
+      "cluster_id": "f29fc848e0d4",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 4,
-      "title": "Lantern’s December breach exposed Android direct-download, Linux package, and Spark signing keys. The Android key remains in use; Linux and Spark keys were rotated. A forum-reported account-data theft claim remains unverified, and no fake update is publicly known. 🔗 https://cyber.hendryadrian.com/ar",
-      "title_zh": "Lantern 12 月的数据泄露暴露了 Android 直接下载、Linux 软件包和 Spark 签名密钥。Android 密钥仍在使用；Linux 和 Spark 密钥已轮换。论坛上有人声称账户数据被盗，但尚未证实，目前也没有公开的假更新。🔗 https://cyber.hendryadrian.com/ar",
-      "url": "https://t.me/cybernotif/40662",
-      "hot_value": "6",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-29T08:36:04+00:00",
-      "extra": {
-        "channel": "cybernotif",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "39607819b501",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 4,
-      "title": "2027春晚分会场发布",
-      "title_zh": "2027春晚分会场发布",
-      "url": "https://s.weibo.com/weibo?q=%232027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%23",
-      "hot_value": "862268",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "5a241dc807de",
-      "cluster_size": 2,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 4
-        }
-      ]
-    },
-    {
-      "source": "bilibili",
-      "rank": 5,
-      "title": "你好，格斗家",
-      "title_zh": "你好，格斗家",
-      "url": "https://b23.tv/BV1QK2NziEDW",
-      "hot_value": "104260",
-      "summary_zh": null,
-      "thumbnail": "http://i1.hdslb.com/bfs/archive/8e8752a62cc32ffa927710f3e5b0b28d11de5cea.jpg",
-      "published_at": "2026-12-29T04:00:00+00:00",
-      "extra": {
-        "bvid": "BV1QK2NziEDW",
-        "owner": "早安太太"
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "c844a6941e29",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 5
-        }
-      ]
-    },
-    {
-      "source": "douyin",
-      "rank": 5,
-      "title": "晒出你写的年终总结",
-      "title_zh": "晒出你写的年终总结",
-      "url": "https://www.douyin.com/search/%E6%99%92%E5%87%BA%E4%BD%A0%E5%86%99%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
-      "hot_value": "11040503",
-      "summary_zh": null,
-      "thumbnail": "https://p26-sign.douyinpic.com/tos-cn-i-jm8ajry58r/4f5f9d26a5e74e198288d5b97625641f~noop.jpeg?lk3s=bfd515bb&x-expires=1798556400&x-signature=B9wiWT5RFlEtcREv%2BeKoDHkpvcw%3D&from=3218412987",
-      "published_at": null,
-      "extra": {
-        "sentence_id": "2840936"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 10,
-      "cluster_id": "f3aafed3f5f9",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 15
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 5
-        }
-      ]
-    },
-    {
-      "source": "github",
-      "rank": 5,
-      "title": "NVIDIA/warp",
-      "title_zh": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "hot_value": "680 stars today",
-      "summary_zh": "英伟达GPU加速仿真与机器人框架，值得开发者关注。",
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "language": "Python"
-      },
-      "days_on_board": 2,
-      "is_new": false,
-      "rank_delta": 7,
-      "cluster_id": "80b9925da593",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 12
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 5
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 5,
-      "title": "Vega says its Cyber Defense Factory uses goal-driven bots and agents to coordinate detection, triage, investigation, and response. The vendor describes human approval controls and operation across existing enterprise data sources. 🔗 https://cyber.hendryadrian.com/article/22732/vega-introduces-goal-b",
-      "title_zh": "Vega 称其 Cyber Defense Factory 用目标驱动的机器人和智能体来协调检测、分诊、调查和响应。厂商描述了人工审批控制，以及跨现有企业数据源运行。🔗 https://cyber.hendryadrian.com/article/22732/vega-introduces-goal-b",
-      "url": "https://t.me/cybernotif/40661",
-      "hot_value": "8",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-12-29T08:24:04+00:00",
-      "extra": {
-        "channel": "cybernotif",
-        "translate": true
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "fe3aea55bc4a",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 5
-        }
-      ]
-    },
-    {
-      "source": "weibo",
-      "rank": 5,
-      "title": "南大碎尸案代理律师发声",
-      "title_zh": "南大碎尸案代理律师发声",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E4%BB%A3%E7%90%86%E5%BE%8B%E5%B8%88%E5%8F%91%E5%A3%B0%23",
-      "hot_value": "680491",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": null,
-      "extra": {
-        "category": null
-      },
-      "days_on_board": 1,
-      "is_new": true,
-      "rank_delta": "new",
-      "cluster_id": "6208eb4e8996",
-      "cluster_size": 1,
-      "rank_history": [
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 5
         }
       ]
     }
@@ -1637,7 +2048,7 @@
       "title": "ACL 2027 截止",
       "title_zh": "ACL 2027 截止",
       "url": "https://2027.aclweb.org/",
-      "hot_value": "距截止 7 天",
+      "hot_value": "距截止 6 天",
       "summary_zh": "Annual Meeting of the Association for Computational Linguistics · Kyoto, Japan · 官网",
       "thumbnail": null,
       "published_at": "2027-01-05T11:59:59+00:00",
@@ -1645,21 +2056,17 @@
         "subsource": "ai-deadlines",
         "conference": "ACL",
         "deadline": "2027-01-05T11:59:59+00:00",
-        "days_left": 7,
+        "days_left": 6,
         "link": "https://2027.aclweb.org/",
         "full_name": "Annual Meeting of the Association for Computational Linguistics",
         "location": "Kyoto, Japan"
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "416521fdefd2",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 1
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 1
@@ -1682,6 +2089,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 1
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 1
         }
       ]
@@ -1692,7 +2103,7 @@
       "title": "ISMB 2027 截止",
       "title_zh": "ISMB 2027 截止",
       "url": "https://www.iscb.org/ismbeccb2027/",
-      "hot_value": "距截止 17 天",
+      "hot_value": "距截止 16 天",
       "summary_zh": "International Conference on Intelligent Systems for Molecular Biology · Copenhagen, Denmark · 官网",
       "thumbnail": null,
       "published_at": "2027-01-15T11:59:00+00:00",
@@ -1700,21 +2111,17 @@
         "subsource": "ai-deadlines",
         "conference": "ISMB",
         "deadline": "2027-01-15T11:59:00+00:00",
-        "days_left": 17,
+        "days_left": 16,
         "link": "https://www.iscb.org/ismbeccb2027/",
         "full_name": "International Conference on Intelligent Systems for Molecular Biology",
         "location": "Copenhagen, Denmark"
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "ef8a16b9d93b",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 2
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 2
@@ -1737,6 +2144,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 2
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 2
         }
       ]
@@ -1747,7 +2158,7 @@
       "title": "ICML 2027 截止",
       "title_zh": "ICML 2027 截止",
       "url": "https://icml.cc/Conferences/2027",
-      "hot_value": "距截止 25 天",
+      "hot_value": "距截止 24 天",
       "summary_zh": "International Conference on Machine Learning · Riocentro, Rio de Janeiro, Brazil · 官网",
       "thumbnail": null,
       "published_at": "2027-01-23T11:59:59+00:00",
@@ -1755,21 +2166,17 @@
         "subsource": "ai-deadlines",
         "conference": "ICML",
         "deadline": "2027-01-23T11:59:59+00:00",
-        "days_left": 25,
+        "days_left": 24,
         "link": "https://icml.cc/Conferences/2027",
         "full_name": "International Conference on Machine Learning",
         "location": "Riocentro, Rio de Janeiro, Brazil"
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "4474d4863f59",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 3
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 3
@@ -1792,6 +2199,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 3
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 3
         }
       ]
@@ -1824,16 +2235,12 @@
           "deep learning"
         ]
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
-      "rank_delta": -2,
+      "rank_delta": 0,
       "cluster_id": "88e2afc407fe",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 12
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 11
@@ -1856,6 +2263,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 14
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 14
         }
       ]
@@ -1889,16 +2300,12 @@
           "机器学习"
         ]
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "21f183cb244e",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 22
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 22
@@ -1921,6 +2328,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 22
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 22
         }
       ]
@@ -1953,16 +2364,12 @@
           "智能体"
         ]
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "275b1142e536",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 23
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 23
@@ -1985,6 +2392,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 23
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 23
         }
       ]
@@ -2015,16 +2426,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "0f3899815dcb",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 24
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 24
@@ -2047,6 +2454,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 24
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 24
         }
       ]
@@ -2077,16 +2488,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "e3b383e32d83",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 25
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 25
@@ -2109,6 +2516,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 25
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 25
         }
       ]
@@ -2139,16 +2550,12 @@
         "priority_rank": 0,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "88d128bf6e20",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 26
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 26
@@ -2171,6 +2578,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 26
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 26
         }
       ]
@@ -2202,16 +2613,12 @@
           "deep learning"
         ]
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "a4f4bfe19170",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 27
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 27
@@ -2234,6 +2641,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 27
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 27
         }
       ]
@@ -2263,16 +2674,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "324c9bd85a8a",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 32
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 32
@@ -2295,6 +2702,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 32
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 32
         }
       ]
@@ -2324,16 +2735,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "310a944b177c",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 33
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 33
@@ -2356,6 +2763,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 33
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 33
         }
       ]
@@ -2385,16 +2796,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "bc134d4c6565",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 34
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 34
@@ -2417,6 +2824,60 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 34
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "source": "telegram",
+      "rank": 34,
+      "title": "Nato jets down drone that entered Lithuanian airspace Nato fighter pilots have shot down a drone that entered Lithuania's airspace overnight, the Lithuanian president said. Authorities said the drone likely entered southern Lithuania, near the second-largest city of Kaunas, from neighbouring Belarus",
+      "title_zh": "北约战机击落进入立陶宛领空的无人机 立陶宛总统表示，北约战斗机飞行员夜间击落了一架进入立陶宛领空的无人机。当局称，该无人机很可能从邻国白俄罗斯进入立陶宛南部，靠近第二大城市考纳斯",
+      "url": "https://t.me/BBCWorld/83852",
+      "hot_value": "19.6K",
+      "summary_zh": null,
+      "thumbnail": null,
+      "published_at": "2026-09-15T10:00:02+00:00",
+      "extra": {
+        "channel": "BBCWorld",
+        "translate": true
+      },
+      "days_on_board": 29,
+      "is_new": false,
+      "rank_delta": 1,
+      "cluster_id": "e312e329d219",
+      "cluster_size": 1,
+      "rank_history": [
+        {
+          "run_at": "2026-12-25T09:12:06.987378+00:00",
+          "rank": 34
+        },
+        {
+          "run_at": "2026-12-26T08:48:47.959247+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-27T09:00:19.225854+00:00",
+          "rank": 34
+        },
+        {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-29T09:45:18.671166+00:00",
+          "rank": 34
+        },
+        {
+          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 34
         }
       ]
@@ -2446,16 +2907,12 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "078fda71ed78",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 35
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 35
@@ -2478,6 +2935,10 @@
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 35
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 35
         }
       ]
@@ -2485,49 +2946,49 @@
     {
       "source": "telegram",
       "rank": 35,
-      "title": "Nato jets down drone that entered Lithuanian airspace Nato fighter pilots have shot down a drone that entered Lithuania's airspace overnight, the Lithuanian president said. Authorities said the drone likely entered southern Lithuania, near the second-largest city of Kaunas, from neighbouring Belarus",
-      "title_zh": "北约战机击落进入立陶宛领空的无人机 立陶宛总统表示，北约战斗机飞行员夜间击落了一架进入立陶宛领空的无人机。当局称，该无人机很可能从邻国白俄罗斯进入立陶宛南部，靠近第二大城市考纳斯",
-      "url": "https://t.me/BBCWorld/83852",
-      "hot_value": "19.5K",
+      "title": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More",
+      "title_zh": "关于今天更新的所有信息以及Telegram 13年功能回顾——请查看我们的博客：https://telegram.org/blog/welcome-messages-buttons-TG-13 八月功能 1 • 2 • 3 • 4 • 5 • 更多",
+      "url": "https://t.me/telegram/460",
+      "hot_value": "3.54M",
       "summary_zh": null,
       "thumbnail": null,
-      "published_at": "2026-09-15T10:00:02+00:00",
+      "published_at": "2026-08-26T19:12:34+00:00",
       "extra": {
-        "channel": "BBCWorld",
+        "channel": "telegram",
         "translate": true
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
-      "rank_delta": -1,
-      "cluster_id": "e312e329d219",
-      "cluster_size": 1,
+      "rank_delta": 1,
+      "cluster_id": "79ff1ea48dee",
+      "cluster_size": 2,
       "rank_history": [
         {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 35
-        },
-        {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 34
+          "rank": 35
         },
         {
           "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 35
+          "rank": 36
         },
         {
           "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 34
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
           "rank": 35
         },
         {
+          "run_at": "2026-12-28T09:57:59.202107+00:00",
+          "rank": 36
+        },
+        {
           "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 34
+          "rank": 35
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "rank": 36
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 35
         }
       ]
@@ -2557,17 +3018,13 @@
         "priority_rank": 2,
         "keyword_hit": []
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
       "rank_delta": 0,
       "cluster_id": "7865cd95892f",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 36
-        },
-        {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 36
         },
@@ -2590,62 +3047,16 @@
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 36
-        }
-      ]
-    },
-    {
-      "source": "telegram",
-      "rank": 36,
-      "title": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More",
-      "title_zh": "关于今天更新的所有信息以及Telegram 13年功能回顾——请查看我们的博客：https://telegram.org/blog/welcome-messages-buttons-TG-13 八月功能 1 • 2 • 3 • 4 • 5 • 更多",
-      "url": "https://t.me/telegram/460",
-      "hot_value": "3.52M",
-      "summary_zh": null,
-      "thumbnail": null,
-      "published_at": "2026-08-26T19:12:34+00:00",
-      "extra": {
-        "channel": "telegram",
-        "translate": true
-      },
-      "days_on_board": 28,
-      "is_new": false,
-      "rank_delta": -1,
-      "cluster_id": "79ff1ea48dee",
-      "cluster_size": 2,
-      "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 36
         },
         {
-          "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 35
-        },
-        {
-          "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 36
-        },
-        {
-          "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 35
-        },
-        {
-          "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 36
-        },
-        {
-          "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 35
-        },
-        {
-          "run_at": "2026-12-30T09:32:49.018886+00:00",
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
           "rank": 36
         }
       ]
     },
     {
       "source": "jobs",
-      "rank": 53,
+      "rank": 54,
       "title": "技术工程师",
       "title_zh": "技术工程师",
       "url": "https://www.iguopin.com/job/detail?id=229657760407490739&source=social",
@@ -2666,16 +3077,12 @@
         "is_central_soe": false,
         "is_state_owned": true
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
-      "rank_delta": -6,
+      "rank_delta": -1,
       "cluster_id": "1bb95b9dac93",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 41
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 38
@@ -2699,6 +3106,10 @@
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 53
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 54
         }
       ]
     },
@@ -2725,16 +3136,12 @@
         "is_central_soe": false,
         "is_state_owned": true
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
-      "rank_delta": -6,
+      "rank_delta": 0,
       "cluster_id": "aec39fc1264b",
       "cluster_size": 1,
       "rank_history": [
-        {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 43
-        },
         {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
           "rank": 40
@@ -2758,65 +3165,63 @@
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
           "rank": 56
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 56
         }
       ]
     },
     {
       "source": "jobs",
-      "rank": 60,
-      "title": "区块链特别研究助理",
-      "title_zh": "区块链特别研究助理",
-      "url": "https://www.iguopin.com/job/detail?id=228929459833802741&source=social",
+      "rank": 59,
+      "title": "Data Science Intern (Data Analytics & AI) 108216",
+      "title_zh": "Data Science Intern (Data Analytics & AI) 108216",
+      "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern--Data-Analytics---AI-_R108216",
       "hot_value": null,
-      "summary_zh": "【岗位职责】 1.从事区块链底层技术和应用系统研发工作； 2.在课题组负责人指导与带领下，从事区块链技术与研发的各项工作，申请并执行国家级、省部级等科研项目； 3.作为项目核心骨干，完成从需求到实施的全过程，并最终产出各项高质量学术成果。 【任职条件】 1.博士学历学位，有计算机、计算机体系结构，数学等相关研究经验； 2.理论扎实，具有很强的独立科研能力，至少有1篇CCF A类以上一作文章。 3.",
+      "summary_zh": "Business Unit WeiXin Group(WXG) is responsible for the construction and operation of the Weixin ecosystem and leveraging Weixin's open platforms such as Official Accounts, Mini Programs, Weixin Pay, W",
       "thumbnail": null,
-      "published_at": "2026-11-30 18:47:40",
+      "published_at": "2026年10月05日",
       "extra": {
-        "subsource": "guopin",
-        "company": "中国科学院计算技术研究所",
-        "city": "北京-海淀区",
-        "education": "博士",
-        "company_type": "其他",
-        "recruitment_type": "社会招聘",
+        "company": "腾讯",
+        "city": "新加坡",
         "keywords_hit": [
-          "研究"
-        ],
-        "is_central_soe": false,
-        "is_state_owned": false
+          "AI for Science"
+        ]
       },
-      "days_on_board": 28,
+      "days_on_board": 29,
       "is_new": false,
-      "rank_delta": -4,
-      "cluster_id": "c72f8e6ed70b",
+      "rank_delta": 15,
+      "cluster_id": "5af75ecaf321",
       "cluster_size": 1,
       "rank_history": [
         {
-          "run_at": "2026-12-24T09:00:45.362873+00:00",
-          "rank": 49
-        },
-        {
           "run_at": "2026-12-25T09:12:06.987378+00:00",
-          "rank": 46
+          "rank": 63
         },
         {
           "run_at": "2026-12-26T08:48:47.959247+00:00",
-          "rank": 44
+          "rank": 59
         },
         {
           "run_at": "2026-12-27T09:00:19.225854+00:00",
-          "rank": 51
+          "rank": 66
         },
         {
           "run_at": "2026-12-28T09:57:59.202107+00:00",
-          "rank": 48
+          "rank": 61
         },
         {
           "run_at": "2026-12-29T09:45:18.671166+00:00",
-          "rank": 56
+          "rank": 71
         },
         {
           "run_at": "2026-12-30T09:32:49.018886+00:00",
-          "rank": 60
+          "rank": 74
+        },
+        {
+          "run_at": "2026-12-31T09:36:37.122761+00:00",
+          "rank": 59
         }
       ]
     }
